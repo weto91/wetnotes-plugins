@@ -1,15 +1,15 @@
 {
   "id": "arbol",
   "name": "Árbol JSON",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "JSON, JSON Lines y YAML como árbol desplegable, con búsqueda y edición, aunque el archivo ocupe cientos de megas.",
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
-  "minApp": "0.3.0",
   "shots": [
     "El documento como árbol, aunque pese cientos de megas",
     "Busca una clave o un valor y ve su ruta completa",
     "Cambia un valor en el árbol y el texto se actualiza"
-  ]
+  ],
+  "minApp": "0.4.0"
 }

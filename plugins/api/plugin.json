@@ -1,12 +1,11 @@
 {
   "id": "api",
   "name": "Cliente de APIs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Prueba APIs REST, GraphQL, WebSocket y gRPC con colecciones, entornos e historial. También ejecuta archivos .http.",
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
-  "minApp": "0.3.0",
   "shots": [
     "Peticiones REST guardadas en carpetas, con variables por entorno",
     "GraphQL: lee el esquema del servidor y te escribe la consulta",
@@ -20,5 +19,6 @@
       "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
       "size": 2994611
     }
-  ]
+  ],
+  "minApp": "0.4.0"
 }

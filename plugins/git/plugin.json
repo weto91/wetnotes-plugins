@@ -1,12 +1,11 @@
 {
   "id": "git",
   "name": "Git",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, reordenar commits y conflictos sin salir del editor.",
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
-  "minApp": "0.3.0",
   "tools": [
     {
       "name": "git",
@@ -21,5 +20,6 @@
     "El historial con todas sus ramas",
     "Suelta una rama sobre otra para unirlas",
     "Reordena, une o cambia el mensaje de los commits"
-  ]
+  ],
+  "minApp": "0.4.0"
 }

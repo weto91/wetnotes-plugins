@@ -1,12 +1,11 @@
 {
   "id": "contenedores",
   "name": "Docker y Kubernetes",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Contenedores, imágenes, pods y despliegues en el lateral: registros en directo, órdenes, consumo y edición de manifiestos.",
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
-  "minApp": "0.3.0",
   "shots": [
     "Registro en directo de un contenedor, con sus colores",
     "Pods y despliegues de tu clúster, junto al manifiesto",
@@ -20,5 +19,6 @@
       "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
       "size": 2994611
     }
-  ]
+  ],
+  "minApp": "0.4.0"
 }

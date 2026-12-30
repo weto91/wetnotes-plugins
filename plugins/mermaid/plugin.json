@@ -1,15 +1,15 @@
 {
   "id": "mermaid",
   "name": "Mermaid",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Dibuja los diagramas Mermaid de tus notas en Markdown y los archivos .mmd, con zoom y exportación.",
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
-  "minApp": "0.3.0",
   "shots": [
     "Los diagramas de Markdown, en la vista previa",
     "En grande, con zoom, para copiar o guardar como imagen",
     "Un archivo .mmd con un calendario de Gantt"
-  ]
+  ],
+  "minApp": "0.4.0"
 }
