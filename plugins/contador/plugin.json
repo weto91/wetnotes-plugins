@@ -1,7 +1,7 @@
 {
   "id": "contador",
   "name": "Contador de palabras",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Palabras, caracteres y tiempo de lectura en la barra de estado, del documento o de la selección.",
   "author": "WetNotes",
   "main": "main.lua",
