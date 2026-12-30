@@ -92,4 +92,4 @@ Los plugins que hablan con otros equipos (APIs, servidores remotos, contenedores
 
 [MIT con autoría a la vista](LICENSE), la misma que WetNotes: úsalo, cámbialo y compártelo para lo que quieras, también para venderlo. Si lo metes, entero o en parte, en otra aplicación, esa aplicación tiene que enseñar mi nombre, **Álvaro Rubio Adán**, y un enlace a este repositorio.
 
-Los plugins de otras personas conservan la suya: si publicas uno aquí, di cuál es en su carpeta.
+Los plugins de otras personas conservan la suya: si publicas uno aquí, di cuál es en su carpeta. Las licencias de las bibliotecas que llevan dentro los plugins y el puente están en [THIRD-PARTY.txt](THIRD-PARTY.txt).
