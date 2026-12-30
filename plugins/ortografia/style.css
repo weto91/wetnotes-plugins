@@ -1,0 +1,6 @@
+.ort { text-decoration: underline wavy 1px; text-underline-offset: 3px; text-decoration-skip-ink: none; }
+.ort-spell { text-decoration-color: var(--del); } .ort-style { text-decoration-color: var(--c-number); } .ort-grammar { text-decoration-color: #4d9bff; }
+.ort-tip { padding: 8px; font: 13px var(--ui-font); max-width: 380px; } .ort-tip p { margin: 2px 6px 7px; line-height: 1.4; }
+.ort-fixes { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; } .ort-fixes button { border: 0; border-radius: 7px; padding: 4px 10px; background: var(--c-accent-soft); font-weight: 600; } .ort-fixes button:hover { background: var(--c-accent); color: var(--c-accent-fg); }
+.ort-more { display: flex; gap: 14px; margin: 8px 6px 2px; font-size: 12px; }
+.ort-chip { color: var(--del); }

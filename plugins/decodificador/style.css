@@ -1,0 +1,8 @@
+.dec-in { margin: 12px 14px 4px; width: auto; height: 110px; min-height: 60px; flex: none; resize: vertical; padding: 10px 12px; font-family: var(--editor-font); line-height: 1.5; }
+.dec-out { flex: 1; overflow: auto; padding: 8px 14px 24px; display: flex; flex-direction: column; gap: 4px; }
+.dec-tip { margin: 4px 0; }
+.dec-card { border-bottom: 1px solid var(--c-border); padding: 8px 0 12px; }
+.dec-card header { display: flex; align-items: center; gap: 10px; min-height: 28px; flex-wrap: wrap; }
+.dec-note { color: var(--c-fg-muted); font-size: 12.5px; }
+.dec-note.bad { color: var(--del); }
+.dec-card pre { margin: 6px 0 0; max-height: 340px; overflow: auto; }

@@ -1,0 +1,24 @@
+{
+  "id": "ia",
+  "name": "Asistente de IA",
+  "version": "1.0.0",
+  "description": "Chat, cambios en el código y autocompletado con el modelo que elijas: Ollama, llama.cpp o LM Studio en tu equipo, o cualquier API.",
+  "author": "WetNotes",
+  "main": "main.js",
+  "style": "style.css",
+  "minApp": "0.3.0",
+  "shots": [
+    "Pregunta sobre lo que tienes seleccionado",
+    "Pide un cambio con tus palabras",
+    "Míralo en su sitio y decide si lo aceptas",
+    "El modelo que quieras, de tu equipo o de fuera"
+  ],
+  "tools": [
+    {
+      "name": "puente",
+      "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.0.0/puente-1.0.0-windows-x64.zip",
+      "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
+      "size": 2994611
+    }
+  ]
+}

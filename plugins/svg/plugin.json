@@ -1,0 +1,15 @@
+{
+  "id": "svg",
+  "name": "SVG",
+  "version": "1.0.0",
+  "description": "Vista de archivos SVG con zoom, cambio de colores, optimización y exportación a PNG.",
+  "author": "WetNotes",
+  "main": "main.js",
+  "style": "style.css",
+  "minApp": "0.3.0",
+  "shots": [
+    "El dibujo al lado de su código",
+    "Cambia un color y se cambia en el código",
+    "Quita lo que sobra con Optimizar"
+  ]
+}

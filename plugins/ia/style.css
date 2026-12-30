@@ -1,0 +1,13 @@
+.ia { display: flex; flex-direction: column; height: calc(100% - 42px); min-height: 0; }
+.ia-top { display: flex; align-items: center; gap: 5px; padding: 0 8px 8px 12px; } .ia-model { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.ia-log { flex: 1; min-height: 0; overflow: auto; padding: 0 14px 10px; }
+.ia-msg { padding: 10px 0; } .ia-msg .pl-md { font-size: 13px; }
+.ia-msg.user .pl-md { background: var(--c-accent-soft); border-radius: 12px 12px 3px 12px; padding: 8px 12px; margin-left: 24px; width: fit-content; max-width: calc(100% - 24px); margin-left: auto; }
+.ia-code { display: flex; flex-wrap: wrap; gap: 2px 12px; white-space: nowrap; margin-bottom: -6px; font-size: 12px; }
+.ia-foot { padding: 8px 12px 12px; display: flex; flex-direction: column; gap: 7px; border-top: 1px solid var(--c-border); }
+.ia-box { width: 100%; resize: none; border: 1px solid var(--c-border); border-radius: 11px; background: var(--c-bg); color: var(--c-fg); padding: 9px 11px; font: 13px/1.45 var(--ui-font); outline: none; user-select: text; } .ia-box:focus { border-color: var(--c-accent); }
+.ia-chips { display: flex; gap: 6px; flex-wrap: wrap; } .ia-chip { display: flex; align-items: center; gap: 5px; max-width: 100%; height: 22px; padding: 0 9px 0 6px; border-radius: 11px; font-size: 11.5px; color: var(--c-fg-muted); background: var(--c-hover); overflow: hidden; white-space: nowrap; } .ia-chip.on { color: var(--c-fg); background: var(--c-accent-soft); } .ia-chip input { width: 12px; height: 12px; margin: 0; accent-color: var(--c-accent); }
+.ia-ghost { color: var(--c-fg-muted); opacity: .75; white-space: pre-wrap; }
+.ia-new { background: color-mix(in srgb, var(--add) 14%, transparent); }
+.ia-bar { display: flex; align-items: center; gap: 7px; margin: 3px 0 3px 4px; padding: 5px 7px 5px 12px; border-radius: 9px; background: var(--c-bg-elev); border: 1px solid var(--c-border); font: 12.5px var(--ui-font); color: var(--c-fg-muted); max-width: 760px; }
+.ia-busy { animation: blink 1s infinite alternate; color: var(--c-accent); }

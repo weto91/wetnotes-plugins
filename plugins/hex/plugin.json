@@ -1,0 +1,15 @@
+{
+  "id": "hex",
+  "name": "Hexadecimal",
+  "version": "1.0.0",
+  "description": "Ve y cambia cualquier archivo byte a byte, de cualquier tamaño, con búsqueda, inspector de valores y deshacer.",
+  "author": "WetNotes",
+  "main": "main.js",
+  "style": "style.css",
+  "minApp": "0.3.0",
+  "shots": [
+    "Cada byte, y su valor como número, fecha o texto",
+    "Busca texto o bytes sueltos",
+    "Escribe encima; lo cambiado queda marcado"
+  ]
+}

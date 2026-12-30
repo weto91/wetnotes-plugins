@@ -1,0 +1,15 @@
+.arbol-row { display: flex; align-items: center; gap: 6px; height: 24px; padding-right: 12px; font: 12.5px var(--editor-font); white-space: nowrap; cursor: default; }
+.arbol-row:hover { background: var(--c-hover); }
+.arbol-row.sel { background: var(--c-accent-soft); }
+.arbol-row.hit .arbol-key, .arbol-row.hit .arbol-val, .arbol-row.hit .arbol-ix { background: color-mix(in srgb, var(--c-number) 32%, transparent); border-radius: 3px; }
+.arbol-tw { width: 16px; height: 16px; display: grid; place-items: center; color: var(--c-fg-muted); flex: none; }
+.arbol-tw svg { width: 13px; height: 13px; }
+.arbol-key { color: var(--c-property); }
+.arbol-key::after { content: ':'; color: var(--c-fg-muted); }
+.arbol-key.root { color: var(--c-fg); font-weight: 600; }
+.arbol-ix { color: var(--c-fg-muted); min-width: 1.5em; }
+.arbol-count { color: var(--c-fg-muted); }
+.arbol-val { overflow: hidden; text-overflow: ellipsis; max-width: 120ch; }
+.v-string { color: var(--c-string); } .v-number { color: var(--c-number); } .v-true, .v-false, .v-null { color: var(--c-constant); } .v-bad { color: var(--del); }
+.arbol-edit { height: 22px !important; width: min(520px, 60vw); font-family: var(--editor-font); }
+.arbol-path { overflow: hidden; text-overflow: ellipsis; font-family: var(--editor-font); }

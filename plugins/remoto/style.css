@@ -1,0 +1,7 @@
+.rem-top { padding: 0 14px 8px; }
+.rem-site { height: 30px; font-weight: 600; gap: 9px; }
+.rem-site small { font-weight: 400; font-size: 11px; }
+.rem-dot { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--c-fg-muted); flex: none; }
+.rem-site.on .rem-dot { background: var(--add); border-color: var(--add); }
+.rem-progress { margin: 0 14px 8px; padding: 6px 10px; border-radius: 8px; font-size: 12px; background: linear-gradient(to right, var(--c-accent-soft) var(--p), var(--c-hover) var(--p)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rem-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }

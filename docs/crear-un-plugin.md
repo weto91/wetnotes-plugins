@@ -2,6 +2,7 @@
 
 - [Estructura](#estructura)
 - [plugin.json](#pluginjson)
+- [Capturas](#capturas)
 - [Empaquetar en ZIP](#empaquetar-en-zip)
 - [Plugins en Lua](#plugins-en-lua)
 - [Plugins en JavaScript](#plugins-en-javascript)
@@ -25,6 +26,7 @@ mi-plugin/
 ├── main.lua        obligatorio (o main.js)
 ├── icon.svg        opcional: icono de 24×24
 ├── style.css       opcional: solo útil en JavaScript
+├── assets/         opcional: datos que lee tu plugin (solo JavaScript)
 └── README.md       opcional: se muestra en el gestor
 ```
 
@@ -55,6 +57,7 @@ El icono se usa como silueta y toma el color del tema: dibuja en negro sobre tra
 | `style` | No | Hoja de estilos |
 | `minApp` | No | Versión mínima de WetNotes |
 | `tools` | No | Programas que necesita (ver abajo) |
+| `shots` | No | Textos de las capturas del catálogo (ver abajo) |
 
 ### Programas externos
 
@@ -72,7 +75,29 @@ Un plugin puede pedir un programa que no venga en el sistema. WetNotes lo descar
 ]
 ```
 
-Solo se admiten ZIP publicados en `https://github.com/`. Con `unless`, no se descarga si ese programa ya está en el equipo.
+Solo se admiten archivos publicados en `https://github.com/`. Con `unless`, no se descarga si ese programa ya está en el equipo.
+
+Valen `.zip`, `.vsix`, `.tar.gz`, `.gz` y `.exe`. Si lo descargado es el propio programa (`.gz` o `.exe`), pon en `bin` el nombre con el que se guarda, por ejemplo `"bin": "ruff.exe"`.
+
+## Capturas
+
+En el catálogo, cada plugin enseña cómo funciona con tres o cuatro capturas. Van en la raíz de este repositorio, no dentro del plugin, para que instalarlo siga siendo rápido:
+
+```
+capturas/
+└── mi-plugin/
+    ├── 1.webp
+    ├── 2.webp
+    └── 3.webp
+```
+
+El texto de cada una va en `plugin.json`, en el mismo orden:
+
+```json
+"shots": ["El panel con los resultados", "Filtrar por color", "Exportar la lista"]
+```
+
+Mejor a 1440 × 900 y en WebP. Cada una puede ocupar 400 KB como mucho. Usa datos inventados y comprueba que no salga ninguna ruta, correo ni nombre real.
 
 ## Empaquetar en ZIP
 
@@ -209,6 +234,9 @@ export function activate(ctx) {
 | `ctx.store.get(clave, defecto)` · `set(clave, valor)` | Ajustes del plugin |
 | `ctx.onDispose(fn)` | Limpieza al desactivar. Lo registrado con `ctx` se quita solo |
 | `ctx.installTools()` | Descarga los programas de `tools` que falten |
+| `ctx.asset(nombre)` | Contenido de `assets/nombre`, en bytes |
+| `ctx.module(nombre)` | Carga otro módulo ES del plugin cuando haga falta: `await ctx.module('grande.js')` |
+| `ctx.worker(nombre)` | Arranca un `Worker` con un archivo del plugin, para no frenar el editor |
 
 | `contribute` | Contenido |
 | --- | --- |
@@ -220,9 +248,26 @@ export function activate(ctx) {
 | `fileMark` | `(ruta, esCarpeta) => 'A' \| 'M' \| 'U' \| ''` para colorear el explorador |
 | `compareWith` | `pestaña => [{ label, get }]`: otras versiones que comparar |
 | `settings` | `() => nodo` que se muestra en su ficha |
+| `viewer` | Vista de un tipo de documento: `{ id, label, match(pestaña), wide, create(caja, pestaña) }`. `create` devuelve `{ update(), destroy() }` |
+| `opener` | Abre a su manera ciertos archivos: `{ label, match(ruta, { size, binary, head }), open(ruta) }` |
+| `formatter` | `{ id, label, languages, format(texto, { lang, path, tabSize, insertSpaces }) }`. Aparece en «Dar formato» |
+| `languages` | Lista de `LanguageDescription` de CodeMirror |
+| `grammars` | Gramáticas de Tree-sitter: `{ Zig: { name, wasm(), query } }` |
+| `servers` | Servidores de lenguaje (LSP): `{ id, name, languages, command, args, download() }` |
+| `markdown` | `(raíz, pestaña) => {}`: retoca la vista previa de Markdown antes de mostrarla |
+| `beforeSave` | `async (pestaña) => {}`: se ejecuta antes de guardar |
+
+### Que no se note
+
+El editor tiene que seguir igual de rápido con tu plugin puesto:
+
+- `main.js` se lee al arrancar: que sea pequeño. Lo pesado, en otro archivo con `ctx.module()`.
+- Lo que tarde más de unos milisegundos, en un `Worker` con `ctx.worker()`.
+- En `ctx.on`, agrupa lo que hagas al escribir y no leas el documento entero en cada tecla.
+- Para listas largas, dibuja solo las filas que se ven.
 
 ### Módulos
 
-`__wetnotes(nombre)` da los módulos de la aplicación, sin copiarlos en tu plugin: `app`, `commands`, `compare`, `diff`, `icons`, `platform`, `toolviews`, `util`, `ui/menu`, `ui/modal`, `ui/palette`, `lsp/client`, `plugins/contrib`, `@codemirror/state`, `@codemirror/view`, `@codemirror/language` y `@codemirror/merge`.
+`__wetnotes(nombre)` da los módulos de la aplicación, sin copiarlos en tu plugin: `app`, `commands`, `compare`, `diff`, `icons`, `platform`, `toolviews`, `util`, `ui/menu`, `ui/modal`, `ui/palette`, `lsp/client`, `lsp/servers`, `plugins/contrib`, `languages`, `themes`, `preview`, `hash`, `syntax/engine`, `dompurify`, `marked`, `@lezer/highlight` y, de CodeMirror, `@codemirror/state`, `view`, `language`, `merge`, `autocomplete`, `commands`, `lint` y `search`.
 
 Estos módulos son los internos del editor y pueden cambiar entre versiones: indica `minApp` y prueba tu plugin con cada versión nueva. La API de Lua es estable.

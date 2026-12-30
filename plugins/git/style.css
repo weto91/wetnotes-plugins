@@ -29,7 +29,8 @@
 .git-peek { border: 1px solid var(--c-border); border-left: 3px solid var(--chg); border-radius: 0 var(--radius) var(--radius) 0; background: var(--c-bg-elev); margin: 3px 8px 3px 0; font-family: var(--ui-font); }
 .git-peek-bar { display: flex; align-items: center; gap: 6px; padding: 5px 8px; font-size: 12px; flex-wrap: wrap; }
 .git-peek-old { margin: 0; padding: 6px 10px; border-top: 1px solid var(--c-border); background: color-mix(in srgb, var(--del) 13%, transparent); font: inherit; font-family: var(--editor-font); white-space: pre-wrap; max-height: 240px; overflow: auto; user-select: text; }
-.git-blame { color: var(--c-fg-muted); opacity: .75; font-style: italic; padding-left: 3em; pointer-events: none; }
+.git-blame { color: var(--c-fg-muted); opacity: .75; font-style: italic; padding-left: 3em; cursor: pointer; }
+.git-blame:hover { opacity: 1; }
 .git-author { width: 170px; height: 100%; display: flex; gap: 6px; justify-content: space-between; padding: 0 8px; font: 11.5px/inherit var(--ui-font); color: var(--c-fg-muted); border-left: 3px solid hsl(var(--h, 0) 55% 55%); overflow: hidden; }
 .git-author.new { border-left-color: transparent; font-style: italic; }
 .git-author span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -73,3 +74,16 @@
 .git-file .git-name { direction: rtl; }
 @media (max-width: 900px) { .hist-detail { width: 260px; } .hist-author { display: none; } }
 .sb-branch svg { width: 13px; height: 13px; }
+.hist-row.second { background: color-mix(in srgb, var(--chg) 20%, transparent); }
+.hist-row.over, .ref.over { outline: 2px solid var(--c-accent); outline-offset: -2px; }
+.ref[draggable] { cursor: grab; }
+.hist-face { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-right: 6px; border-radius: 50%; font: 700 10px var(--ui-font); background: hsl(var(--h) 45% 42%); color: #fff; }
+.reb-list { display: flex; flex-direction: column; max-height: 54vh; overflow: auto; }
+.reb-row { display: flex; align-items: center; gap: 8px; padding: 4px 2px; border-bottom: 1px solid var(--c-border); }
+.reb-row .select { width: 170px; height: 26px; font-size: 12px; }
+.reb-row .input { flex: 1; }
+.reb-row code { color: var(--c-fg-muted); font-size: 12px; }
+.reb-row.drop { opacity: .5; } .reb-row.drop .input { text-decoration: line-through; }
+.reb-row.squash, .reb-row.fixup { padding-left: 26px; }
+.reb-row.over { box-shadow: inset 0 2px 0 var(--c-accent); }
+.reb-grip { cursor: grab; color: var(--c-fg-muted); }

@@ -1,0 +1,23 @@
+{
+  "id": "ortografia",
+  "name": "Ortografía",
+  "version": "1.0.0",
+  "description": "Corrige español e inglés sin conexión mientras escribes, también en los comentarios del código. Gramática con LanguageTool, si quieres.",
+  "author": "WetNotes",
+  "main": "main.js",
+  "style": "style.css",
+  "minApp": "0.3.0",
+  "shots": [
+    "Faltas marcadas mientras escribes, sin conexión",
+    "Sugerencias, o añade la palabra a tu diccionario",
+    "También en inglés; el idioma lo detecta solo"
+  ],
+  "tools": [
+    {
+      "name": "puente",
+      "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.0.0/puente-1.0.0-windows-x64.zip",
+      "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
+      "size": 2994611
+    }
+  ]
+}

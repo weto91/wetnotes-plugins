@@ -1,0 +1,16 @@
+{
+  "id": "csv",
+  "name": "Tabla CSV",
+  "version": "1.0.0",
+  "description": "CSV y TSV como tabla: ordenar, filtrar por columna, editar celdas, resumir columnas y exportar.",
+  "author": "WetNotes",
+  "main": "main.js",
+  "style": "style.css",
+  "minApp": "0.3.0",
+  "shots": [
+    "Ordena por cualquier columna; los números, como números",
+    "Filtra cada columna: =Vigo, >300, 10..50…",
+    "Resumen de una columna con sus valores más repetidos",
+    "Exporta lo que ves a JSON, Markdown, SQL…"
+  ]
+}

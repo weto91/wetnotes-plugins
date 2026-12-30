@@ -1,0 +1,9 @@
+Explora servidores desde el lateral y edita sus archivos como si fueran tuyos: al guardar, se suben solos.
+
+- **SFTP** con contraseña o clave privada. También salen los equipos de tu `~/.ssh/config`.
+- **FTP** y **FTPS**.
+- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… Con enlaces temporales para compartir.
+- Subir y descargar carpetas enteras, crear, renombrar, borrar y cambiar permisos.
+- Por SSH: **Seguir en directo** un registro (`tail -f`) o ejecutar una orden y ver su salida.
+
+Las contraseñas van al almacén de Windows. Antes de enviar la tuya a un servidor nuevo, se te enseña su huella. Si alguien cambió el archivo mientras lo editabas, se te avisa antes de subirlo.

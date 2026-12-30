@@ -1,0 +1,14 @@
+{
+  "id": "gramaticas",
+  "name": "Más gramáticas",
+  "version": "1.0.0",
+  "description": "Colores precisos y selección por funciones para Dart, Elixir, Zig, Solidity, OCaml y Objective-C.",
+  "author": "WetNotes",
+  "main": "main.js",
+  "minApp": "0.3.0",
+  "shots": [
+    "Zig, y seleccionar la función entera con un atajo",
+    "Elixir",
+    "Solidity"
+  ]
+}

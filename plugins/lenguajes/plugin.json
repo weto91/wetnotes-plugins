@@ -1,0 +1,16 @@
+{
+  "id": "lenguajes",
+  "name": "Lenguajes",
+  "version": "1.0.0",
+  "description": "Instala con un clic servidores, formateadores y analizadores para más de 25 lenguajes: Prettier, Ruff, clangd, rust-analyzer, ShellCheck…",
+  "author": "WetNotes",
+  "main": "main.js",
+  "style": "style.css",
+  "minApp": "0.3.0",
+  "shots": [
+    "Un archivo TypeScript sin formato",
+    "El mismo con Prettier, que ya viene incluido",
+    "Servidores, formateadores y análisis de cada lenguaje",
+    "También ordena SQL"
+  ]
+}

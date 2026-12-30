@@ -23,6 +23,8 @@ const plugins = readdirSync(dir).filter((id) => statSync(join(dir, id)).isDirect
   for (const k of ['name', 'description', 'main']) if (!m[k]) bad(`falta «${k}»`);
   for (const f of [m.main, m.style]) if (f && !existsSync(at(f))) bad(`no existe ${f}`);
   if (!/\.(lua|m?js)$/.test(m.main ?? '')) bad('«main» debe ser .lua o .js');
+  const shots = m.shots ?? [];
+  shots.forEach((t, i) => { const f = join(root, 'capturas', id, `${i + 1}.webp`); if (typeof t !== 'string' || !t) bad(`la captura ${i + 1} no tiene texto`); if (!existsSync(f)) bad(`falta capturas/${id}/${i + 1}.webp`); else if (statSync(f).size > 400_000) bad(`capturas/${id}/${i + 1}.webp ocupa más de 400 KB`); });
   const files = walk(join(dir, id)).sort().map((path) => {
     const b = readFileSync(at(path));
     return { path, sha256: createHash('sha256').update(b).digest('hex'), size: b.length };

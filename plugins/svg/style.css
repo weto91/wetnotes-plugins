@@ -1,0 +1,8 @@
+.pz[data-back=checker] { background: conic-gradient(#8883 25%, transparent 0 50%, #8883 0 75%, transparent 0) 0 0 / 20px 20px; }
+.pz[data-back=light] { background: #fff; }
+.pz[data-back=dark] { background: #101418; }
+.svg-colors { display: flex; gap: 4px; }
+.svg-colors input { appearance: none; width: 18px; height: 18px; padding: 0; border: 1px solid var(--c-border); border-radius: 5px; background: var(--c); overflow: hidden; }
+.svg-colors input::-webkit-color-swatch-wrapper { padding: 0; }
+.svg-colors input::-webkit-color-swatch { border: 0; background: var(--c) !important; }
+.svg-colors input:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 1px; }
