@@ -87,3 +87,9 @@ Para una versión nueva, sube `version` en `plugin.json` y repite el paso 2. Qui
 ## El puente
 
 Los plugins que hablan con otros equipos (APIs, servidores remotos, contenedores, pull requests, IA y depurador) usan un programa auxiliar pequeño, `puente`. WetNotes lo descarga al instalar el primero de ellos, desde las [publicaciones de este repositorio](https://github.com/weto91/wetnotes-plugins/releases), y comprueba su huella. Las contraseñas y claves se guardan en el almacén de credenciales de Windows, nunca en los ajustes.
+
+## Licencia
+
+[MIT con autoría a la vista](LICENSE), la misma que WetNotes: úsalo, cámbialo y compártelo para lo que quieras, también para venderlo. Si lo metes, entero o en parte, en otra aplicación, esa aplicación tiene que enseñar mi nombre, **Álvaro Rubio Adán**, y un enlace a este repositorio.
+
+Los plugins de otras personas conservan la suya: si publicas uno aquí, di cuál es en su carpeta.
