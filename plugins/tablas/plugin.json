@@ -1,0 +1,9 @@
+{
+  "id": "tablas",
+  "name": "Tablas",
+  "version": "1.0.0",
+  "description": "Alinea tablas de Markdown y convierte CSV en tabla, y al revés.",
+  "author": "WetNotes",
+  "main": "main.lua",
+  "minApp": "0.2.0"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "tareas",
+  "name": "Tareas",
+  "version": "1.0.0",
+  "description": "Reúne los TODO, FIXME, HACK y BUG del documento en un panel. Clic para ir a cada uno.",
+  "author": "WetNotes",
+  "main": "main.lua",
+  "minApp": "0.2.0"
+}

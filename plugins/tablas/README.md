@@ -1,0 +1,3 @@
+- **Alinear la tabla de Markdown**: con el cursor dentro de la tabla, iguala el ancho de las columnas y respeta su alineación (`:---`, `---:`, `:---:`).
+- **Convertir el CSV seleccionado en tabla**: detecta si el separador es coma, punto y coma, tabulador o barra. Entiende las comillas.
+- **Copiar la tabla como CSV**

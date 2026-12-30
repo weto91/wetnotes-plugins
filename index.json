@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "contador",
+      "name": "Contador de palabras",
+      "version": "1.0.0",
+      "description": "Palabras, caracteres y tiempo de lectura en la barra de estado, del documento o de la selección.",
+      "author": "WetNotes",
+      "main": "main.lua",
+      "minApp": "0.2.0",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h16M4 11h10M4 16h6\"/><path d=\"M15 20v-6l-2 1.5M18 20h3l-3-3.5a1.6 1.6 0 1 1 3-1\"/></svg>",
+      "details": "Muestra las palabras del documento en la barra de estado. Al pasar el ratón por encima se ven los caracteres y el tiempo de lectura (220 palabras por minuto).\n\nEl comando **Contar la selección** cuenta solo lo seleccionado.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "4777d5a327e7355b68d4f44303e79828ea3929ed7a37dac5ba925868190a72ae",
+          "size": 226
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "08805693401312e27eb0aa777477b7ef1140a04a0ea33109a4cfb9a07290f43c",
+          "size": 254
+        },
+        {
+          "path": "main.lua",
+          "sha256": "8dade4684bc85d31640feedf2fdd0995cab7b4a49edc8dcb8c5f7119b32719cc",
+          "size": 1041
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "3a1349f420288562e81cc05b86933c5007eb1605e88adbcbfd22cfb4203a76b8",
+          "size": 264
+        }
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "version": "1.0.0",
+      "description": "Panel de cambios, historial con grafo, autoría, bloques cambiados, ramas y conflictos sin salir del editor.",
+      "author": "WetNotes",
+      "main": "main.js",
+      "style": "style.css",
+      "minApp": "0.2.0",
+      "tools": [
+        {
+          "name": "git",
+          "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip",
+          "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
+          "size": 52686313,
+          "unless": "git"
+        }
+      ],
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"18\" cy=\"8\" r=\"2\"/><path d=\"M6 7v10M18 10c0 4-5 4-9 5.5\"/></svg>",
+      "details": "## Qué añade\n\n- **Panel de Git** en el lateral: preparar archivos, hacer commit, subir, bajar, ramas y cambios guardados.\n- **Historial con grafo** del repositorio, de un archivo o de las líneas seleccionadas. Desde cada commit puedes crear ramas, revertir, combinar o comparar.\n- **Bloques cambiados** junto a los números de línea: haz clic para ver lo que había, revertir solo ese bloque o prepararlo.\n- **Autor de cada línea**, solo en la actual o en todas.\n- **Conflictos** con botones para elegir una versión, la otra o ambas.\n- Colores de estado en el explorador y rama actual en la barra de estado.\n\nUsa el Git que ya tengas, con tu configuración y tus credenciales. Si no tienes ninguno, al instalar el plugin se descarga MinGit (la edición reducida oficial de Git para Windows) junto a WetNotes.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "4eb2cf1c4ad04a2434b39cfaf6e67e9c8d07cacd7d417e5228a268d91d8bd74e",
+          "size": 815
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "5078d019d699b07e9d442ac6b39e41f1c866a8ca9908f73d425186cf570a162f",
+          "size": 287
+        },
+        {
+          "path": "main.js",
+          "sha256": "5247dcc1b67f1a4a738352b03e2baf9b7c35189910ee19b1dff04a5feeb241fb",
+          "size": 67815
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "644540b133f7cd736cfcd0998b9d937c9b913fdf973346d97a0fff44d911a692",
+          "size": 575
+        },
+        {
+          "path": "style.css",
+          "sha256": "7c7952c195eece7bf69c7e02bd5ab34f1f9bab420f063119d0f468bd4c90fdd7",
+          "size": 6151
+        }
+      ]
+    },
+    {
+      "id": "insertar",
+      "name": "Insertar",
+      "version": "1.0.0",
+      "description": "Inserta identificadores UUID, fechas en varios formatos y texto de relleno en el cursor.",
+      "author": "WetNotes",
+      "main": "main.lua",
+      "minApp": "0.2.0",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2M12 8v8M8.5 12h7\"/></svg>",
+      "details": "Comandos para la paleta (`Ctrl+Shift+P`) y el menú Plugins:\n\n- **Insertar un UUID** o **varios UUID**, uno por línea.\n- **Insertar fecha**: eliges el formato viendo el resultado, incluidos ISO 8601 en UTC y segundos desde 1970.\n- **Insertar texto de relleno**, con los párrafos que quieras.\n\nCon varios cursores, escribe en todos.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "00520162fcf9ab1c7cf978bfc3ed6317c9e549445ba5999103f12d1d8c913c0e",
+          "size": 334
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "01883c9c551ab40cb7ef2d66495bdd9cf01b6495b5a5f7eee8a88341e5fe3d1c",
+          "size": 267
+        },
+        {
+          "path": "main.lua",
+          "sha256": "7eb0259242ff96d82c291532593b862f77e585a65f3ae33e3f8e499e04fb7a87",
+          "size": 2209
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "e0807c0197544b452ae41d90fd6e87b2b9482a23384277c8c823c4f138148d18",
+          "size": 243
+        }
+      ]
+    },
+    {
+      "id": "registros",
+      "name": "Registros",
+      "version": "1.0.0",
+      "description": "Panel para leer logs: cuenta errores y avisos, los filtra y salta a cada línea.",
+      "author": "WetNotes",
+      "main": "main.lua",
+      "minApp": "0.2.0",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5h16M4 10h10M4 15h7\"/><circle cx=\"17\" cy=\"16\" r=\"3.2\"/><path d=\"M19.5 18.5L22 21\"/></svg>",
+      "details": "Para revisar archivos de log. El panel separa **errores** y **avisos**, permite filtrarlos por texto y lleva a la línea con un clic.\n\nComandos:\n\n- **Resaltar errores y avisos**: colorea esas líneas en el documento.\n- **Quitar el resaltado**\n- **Copiar errores y avisos a otra pestaña**, con su número de línea.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "cd05ca3b7d67d3501478dbb6de20a6f4077ceb660b2c2351bf52633133a59da5",
+          "size": 316
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "77b064ccafb99311f8f379d956036cd066ff295ba0d53f44b535aff17e360827",
+          "size": 254
+        },
+        {
+          "path": "main.lua",
+          "sha256": "9f2dd9947d8df74b55ab282cb3b2fdce1dcfc11113ddaaf31050f4a4854f7dd9",
+          "size": 2956
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "54e70e6834894724ade08aa7902ead4879e517530b762a132c294357e2ebd83d",
+          "size": 237
+        }
+      ]
+    },
+    {
+      "id": "tablas",
+      "name": "Tablas",
+      "version": "1.0.0",
+      "description": "Alinea tablas de Markdown y convierte CSV en tabla, y al revés.",
+      "author": "WetNotes",
+      "main": "main.lua",
+      "minApp": "0.2.0",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M3 15h18M10 4v16\"/></svg>",
+      "details": "- **Alinear la tabla de Markdown**: con el cursor dentro de la tabla, iguala el ancho de las columnas y respeta su alineación (`:---`, `---:`, `:---:`).\n- **Convertir el CSV seleccionado en tabla**: detecta si el separador es coma, punto y coma, tabulador o barra. Entiende las comillas.\n- **Copiar la tabla como CSV**",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "e3f4b05b13fca9c1914f917dc9c6bfa63a0190423ee72a4f46bf990a07247669",
+          "size": 320
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "7a49a1f75ba9c6ab5880ec38e96f5bd571244ee80029348565b5465443b7a707",
+          "size": 244
+        },
+        {
+          "path": "main.lua",
+          "sha256": "4e4cd96e253a0112e500de03629f8d378db6511993d795780204680d44741577",
+          "size": 5003
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "324b36500b0b7b240deb191114fe642354f0b762cb86c45e417587f39e96dafe",
+          "size": 215
+        }
+      ]
+    },
+    {
+      "id": "tareas",
+      "name": "Tareas",
+      "version": "1.0.0",
+      "description": "Reúne los TODO, FIXME, HACK y BUG del documento en un panel. Clic para ir a cada uno.",
+      "author": "WetNotes",
+      "main": "main.lua",
+      "minApp": "0.2.0",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6l1.5 1.5L8 5M4 13l1.5 1.5L8 12M12 6.5h8M12 13.5h8M4 20h16\"/></svg>",
+      "details": "Busca `TODO`, `FIXME`, `HACK`, `BUG` y `XXX` en el documento abierto y los muestra en un panel del lateral, cada tipo con su color. La lista se actualiza mientras escribes.\n\nEl comando **Ir a la tarea siguiente** salta de una a otra.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "3918cda9672beb2358d15c8df93e1581b1178ad298012052a111119b58fdb07b",
+          "size": 234
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "54e3c85a19e3ac6c7fd9a83d18c53c0c5e00186ddc56e157d85fb5bac2c22e95",
+          "size": 232
+        },
+        {
+          "path": "main.lua",
+          "sha256": "1d796c53b988cc5e475babf2e83167d63fd455459931ea97d9975fdcf790c8fb",
+          "size": 1494
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "3a0130972d29167c9f5de43a9a4ce7d95c7d12988afac72a2d86d842e7240603",
+          "size": 237
+        }
+      ]
+    }
+  ]
+}

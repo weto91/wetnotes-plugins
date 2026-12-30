@@ -1,0 +1,9 @@
+{
+  "id": "registros",
+  "name": "Registros",
+  "version": "1.0.0",
+  "description": "Panel para leer logs: cuenta errores y avisos, los filtra y salta a cada línea.",
+  "author": "WetNotes",
+  "main": "main.lua",
+  "minApp": "0.2.0"
+}

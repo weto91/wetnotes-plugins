@@ -1,0 +1,9 @@
+{
+  "id": "insertar",
+  "name": "Insertar",
+  "version": "1.0.0",
+  "description": "Inserta identificadores UUID, fechas en varios formatos y texto de relleno en el cursor.",
+  "author": "WetNotes",
+  "main": "main.lua",
+  "minApp": "0.2.0"
+}
