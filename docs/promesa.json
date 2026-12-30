@@ -1,0 +1,1382 @@
+{
+ "ALGOS": {
+  "since": "0.4.0",
+  "type": "Array<Algo>"
+ },
+ "Contribution.beforeSave": {
+  "since": "0.4.0",
+  "type": "?((tab: Tab) => Promise<void> | void) | undefined"
+ },
+ "Contribution.compareWith": {
+  "since": "0.4.0",
+  "type": "?((tab: Tab) => { label: string; get: () => Promise<Side | null>; }[]) | undefined"
+ },
+ "Contribution.editorMenu": {
+  "since": "0.4.0",
+  "type": "?(() => MenuItem[]) | undefined"
+ },
+ "Contribution.extension": {
+  "since": "0.4.0",
+  "type": "?Extension | undefined"
+ },
+ "Contribution.fileMark": {
+  "since": "0.4.0",
+  "type": "?((path: string, isDir: boolean) => string) | undefined"
+ },
+ "Contribution.fileMenu": {
+  "since": "0.4.0",
+  "type": "?((path: string) => MenuItem[]) | undefined"
+ },
+ "Contribution.formatter": {
+  "since": "0.4.0",
+  "type": "?Formatter | undefined"
+ },
+ "Contribution.grammars": {
+  "since": "0.4.0",
+  "type": "?Record<string, GrammarSource> | undefined"
+ },
+ "Contribution.languages": {
+  "since": "0.4.0",
+  "type": "?Array<LanguageDescription> | undefined"
+ },
+ "Contribution.markdown": {
+  "since": "0.4.0",
+  "type": "?((root: HTMLElement, tab: Tab) => void | Promise<void>) | undefined"
+ },
+ "Contribution.menu": {
+  "since": "0.4.0",
+  "type": "?(() => MenuItem[]) | undefined"
+ },
+ "Contribution.opener": {
+  "since": "0.4.0",
+  "type": "?Opener | undefined"
+ },
+ "Contribution.panel": {
+  "since": "0.4.0",
+  "type": "?Panel | undefined"
+ },
+ "Contribution.servers": {
+  "since": "0.4.0",
+  "type": "?Array<LspServer> | undefined"
+ },
+ "Contribution.settings": {
+  "since": "0.4.0",
+  "type": "?(() => Node) | undefined"
+ },
+ "Contribution.status": {
+  "since": "0.4.0",
+  "type": "?{ el: HTMLElement; side: \"left\" | \"right\"; } | undefined"
+ },
+ "Contribution.viewer": {
+  "since": "0.4.0",
+  "type": "?Viewer | undefined"
+ },
+ "DIFF": {
+  "since": "0.4.0",
+  "type": "DiffOptions"
+ },
+ "FileData.content": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "FileData.encoding": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "FileData.mtime": {
+  "since": "0.4.0",
+  "type": "number | null"
+ },
+ "FileData.name": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "FileData.path": {
+  "since": "0.4.0",
+  "type": "string | null"
+ },
+ "FileData.size": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "FileStat.exists": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "FileStat.is_dir": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "FileStat.mtime": {
+  "since": "0.4.0",
+  "type": "number | null"
+ },
+ "FileStat.size": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "Formatter.format": {
+  "since": "0.4.0",
+  "type": "(text: string, info: { lang: string; path: string | null; tabSize: number; insertSpaces: boolean; }) => Promise<string>"
+ },
+ "Formatter.id": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Formatter.label": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Formatter.languages": {
+  "since": "0.4.0",
+  "type": "Array<string>"
+ },
+ "GrammarSource.name": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "GrammarSource.query": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "GrammarSource.wasm": {
+  "since": "0.4.0",
+  "type": "() => Promise<Uint8Array>"
+ },
+ "I.archive": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.arrowDown": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.arrowLeft": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.arrowRight": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.arrowUp": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.bold": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.bookmark": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.branch": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.check": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.chevronDown": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.chevronRight": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.close": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.code": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.compare": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.copy": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.dot": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.download": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.eraser": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.eye": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.file": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.files": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.folder": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.folderOpen": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.hash": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.history": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.hr": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.image": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.italic": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.keyboard": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.layers": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.link": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.list": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.logo": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.marker": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.maximize": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.menu": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.minimize": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.ol": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.palette": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.pen": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.pin": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.plug": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.plus": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.puzzle": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.quote": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.redo": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.refresh": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.regex": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.replace": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.restore": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.search": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.selectAll": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.settings": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.split": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.strike": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.swap": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.table": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.trash": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.ul": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.underline": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.undo": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.unsaved": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "I.wrap": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "LspServer.args": {
+  "since": "0.4.0",
+  "type": "?Array<string> | undefined"
+ },
+ "LspServer.builtin": {
+  "since": "0.4.0",
+  "type": "?\"ts\" | \"web\" | \"python\" | undefined"
+ },
+ "LspServer.command": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "LspServer.download": {
+  "since": "0.4.0",
+  "type": "?(() => Promise<void>) | undefined"
+ },
+ "LspServer.hint": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "LspServer.id": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "LspServer.languages": {
+  "since": "0.4.0",
+  "type": "Array<string>"
+ },
+ "LspServer.name": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "LspServer.npm": {
+  "since": "0.4.0",
+  "type": "?Array<string> | undefined"
+ },
+ "LspServer.options": {
+  "since": "0.4.0",
+  "type": "?unknown"
+ },
+ "LspServer.roots": {
+  "since": "0.4.0",
+  "type": "?Array<string> | undefined"
+ },
+ "LspServer.settings": {
+  "since": "0.4.0",
+  "type": "?Record<string, unknown> | undefined"
+ },
+ "MenuItem.action": {
+  "since": "0.4.0",
+  "type": "?(() => void) | undefined"
+ },
+ "MenuItem.checked": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "MenuItem.color": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "MenuItem.disabled": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "MenuItem.header": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "MenuItem.keys": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "MenuItem.label": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "MenuItem.separator": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "MenuItem.submenu": {
+  "since": "0.4.0",
+  "type": "?Array<MenuItem> | (() => MenuItem[]) | undefined"
+ },
+ "NotInstalled": {
+  "since": "0.4.0",
+  "type": "typeof NotInstalled"
+ },
+ "P.findProgram": {
+  "since": "0.4.0",
+  "type": "(name: string) => Promise<string | null>"
+ },
+ "P.homeDir": {
+  "since": "0.4.0",
+  "type": "() => Promise<string | null>"
+ },
+ "P.isTauri": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "P.listDir": {
+  "since": "0.4.0",
+  "type": "(path: string) => Promise<platform.DirEntry[]>"
+ },
+ "P.openUrl": {
+  "since": "0.4.0",
+  "type": "(url: string) => Promise<void>"
+ },
+ "P.pickFile": {
+  "since": "0.4.0",
+  "type": "(title: string, filters?: { name: string; extensions: string[]; }[]) => Promise<string | null>"
+ },
+ "P.pickFolder": {
+  "since": "0.4.0",
+  "type": "() => Promise<string | null>"
+ },
+ "P.pickOpenPaths": {
+  "since": "0.4.0",
+  "type": "() => Promise<string[]>"
+ },
+ "P.pickSavePath": {
+  "since": "0.4.0",
+  "type": "(defaultName: string) => Promise<string | null>"
+ },
+ "P.projectFiles": {
+  "since": "0.4.0",
+  "type": "(root: string, limit?: number) => Promise<string[]>"
+ },
+ "P.readFile": {
+  "since": "0.4.0",
+  "type": "(path: string, encoding?: string) => Promise<platform.FileData>"
+ },
+ "P.readFileChunk": {
+  "since": "0.4.0",
+  "type": "(path: string, offset: number, length: number) => Promise<Uint8Array>"
+ },
+ "P.readTextFiles": {
+  "since": "0.4.0",
+  "type": "(paths: string[]) => Promise<(string | null)[]>"
+ },
+ "P.revealInExplorer": {
+  "since": "0.4.0",
+  "type": "(path: string) => Promise<void>"
+ },
+ "P.statFile": {
+  "since": "0.4.0",
+  "type": "(path: string) => Promise<platform.FileStat>"
+ },
+ "P.tempDir": {
+  "since": "0.4.0",
+  "type": "() => Promise<string>"
+ },
+ "P.toolInstall": {
+  "since": "0.4.0",
+  "type": "(name: string, url: string, sha256: string, bin?: string) => Promise<void>"
+ },
+ "P.writeFile": {
+  "since": "0.4.0",
+  "type": "(path: string, content: string, encoding: string) => Promise<number | null>"
+ },
+ "P.writePieces": {
+  "since": "0.4.0",
+  "type": "(path: string, source: string, pieces: platform.Piece[]) => Promise<number | null>"
+ },
+ "PLAIN": {
+  "since": "0.4.0",
+  "type": "\"Texto plano\""
+ },
+ "Panel.badge": {
+  "since": "0.4.0",
+  "type": "?(() => string) | undefined"
+ },
+ "Panel.el": {
+  "since": "0.4.0",
+  "type": "HTMLElement"
+ },
+ "Panel.icon": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Panel.id": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Panel.onShow": {
+  "since": "0.4.0",
+  "type": "?(() => void) | undefined"
+ },
+ "Panel.title": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "PluginApp.activate": {
+  "since": "0.4.0",
+  "type": "(id: string, focus?: boolean) => void"
+ },
+ "PluginApp.active": {
+  "since": "0.4.0",
+  "type": "Tab | null"
+ },
+ "PluginApp.addFileData": {
+  "since": "0.4.0",
+  "type": "(fd: platform.FileData) => Tab"
+ },
+ "PluginApp.applyToTab": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, spec: TransactionSpec) => void"
+ },
+ "PluginApp.byPath": {
+  "since": "0.4.0",
+  "type": "(path: string) => Tab | null"
+ },
+ "PluginApp.checkExternalChanges": {
+  "since": "0.4.0",
+  "type": "() => Promise<void>"
+ },
+ "PluginApp.newTab": {
+  "since": "0.4.0",
+  "type": "(content?: string, opts?: Partial<NewTabOpts>) => Tab"
+ },
+ "PluginApp.openPaths": {
+  "since": "0.4.0",
+  "type": "(paths: string[]) => Promise<void>"
+ },
+ "PluginApp.rename": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, path: string) => Promise<void>"
+ },
+ "PluginApp.save": {
+  "since": "0.4.0",
+  "type": "(tab?: Tab | null) => Promise<boolean>"
+ },
+ "PluginApp.setLanguage": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, name: string, locked?: boolean) => Promise<void>"
+ },
+ "PluginApp.setWide": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, wide: boolean) => void"
+ },
+ "PluginApp.settings": {
+  "since": "0.4.0",
+  "type": "Settings"
+ },
+ "PluginApp.stateOf": {
+  "since": "0.4.0",
+  "type": "(tab: Tab) => EditorState"
+ },
+ "PluginApp.tabs": {
+  "since": "0.4.0",
+  "type": "Array<Tab>"
+ },
+ "PluginApp.updateSettings": {
+  "since": "0.4.0",
+  "type": "(patch: Partial<Settings>) => void"
+ },
+ "PluginApp.view": {
+  "since": "0.4.0",
+  "type": "EditorView"
+ },
+ "PluginContext.asset": {
+  "since": "0.4.0",
+  "type": "(name: string) => Promise<Uint8Array>"
+ },
+ "PluginContext.command": {
+  "since": "0.4.0",
+  "type": "(list: Omit<Command, \"category\">[]) => void"
+ },
+ "PluginContext.contribute": {
+  "since": "0.4.0",
+  "type": "(c: Contribution) => () => void"
+ },
+ "PluginContext.fail": {
+  "since": "0.4.0",
+  "type": "(why: string) => void"
+ },
+ "PluginContext.id": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "PluginContext.installTools": {
+  "since": "0.4.0",
+  "type": "() => Promise<void>"
+ },
+ "PluginContext.module": {
+  "since": "0.4.0",
+  "type": "<T = any>(name: string) => Promise<T>"
+ },
+ "PluginContext.name": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "PluginContext.offer": {
+  "since": "0.4.0",
+  "type": "<K extends keyof PluginServices>(service: PluginServices[K]) => void"
+ },
+ "PluginContext.on": {
+  "since": "0.4.0",
+  "type": "(fn: (k: ChangeKind, e: ChangeInfo) => void) => void"
+ },
+ "PluginContext.onDispose": {
+  "since": "0.4.0",
+  "type": "(fn: () => void) => void"
+ },
+ "PluginContext.show": {
+  "since": "0.4.0",
+  "type": "(view: ToolView) => void"
+ },
+ "PluginContext.showBottom": {
+  "since": "0.4.0",
+  "type": "(el: HTMLElement) => void"
+ },
+ "PluginContext.store": {
+  "since": "0.4.0",
+  "type": "{ get<T>(key: string, fallback: T): T; set(key: string, value: unknown): void; all(): Record<string, unknown>; }"
+ },
+ "PluginContext.use": {
+  "since": "0.4.0",
+  "type": "<K extends keyof PluginServices>(plugin: K) => PluginServices[K] | null"
+ },
+ "PluginContext.worker": {
+  "since": "0.4.0",
+  "type": "(name: string) => Promise<Worker>"
+ },
+ "Problem.actions": {
+  "since": "0.4.0",
+  "type": "?ReadonlyArray<Action> | undefined"
+ },
+ "Problem.from": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "Problem.markClass": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "Problem.message": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Problem.renderMessage": {
+  "since": "0.4.0",
+  "type": "?((view: EditorView) => Node) | undefined"
+ },
+ "Problem.severity": {
+  "since": "0.4.0",
+  "type": "\"info\" | \"error\" | \"hint\" | \"warning\""
+ },
+ "Problem.source": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Problem.to": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "ProcOutput.code": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "ProcOutput.stderr": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "ProcOutput.stdout": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Program": {
+  "since": "0.4.0",
+  "type": "typeof Program"
+ },
+ "ProgramOptions.args": {
+  "since": "0.4.0",
+  "type": "?Array<string> | undefined"
+ },
+ "ProgramOptions.command": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "ProgramOptions.cwd": {
+  "since": "0.4.0",
+  "type": "?string | null | undefined"
+ },
+ "ProgramOptions.env": {
+  "since": "0.4.0",
+  "type": "?Record<string, string> | undefined"
+ },
+ "ProgramOptions.install": {
+  "since": "0.4.0",
+  "type": "?(() => Promise<unknown>) | undefined"
+ },
+ "ProgramOptions.onExit": {
+  "since": "0.4.0",
+  "type": "?((code: number) => void) | undefined"
+ },
+ "ProgramOptions.onLog": {
+  "since": "0.4.0",
+  "type": "?((line: string) => void) | undefined"
+ },
+ "ProgramOptions.onMessage": {
+  "since": "0.4.0",
+  "type": "(text: string) => void"
+ },
+ "ProgramOptions.raw": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "Replies": {
+  "since": "0.4.0",
+  "type": "typeof Replies"
+ },
+ "SEP": {
+  "since": "0.4.0",
+  "type": "MenuItem"
+ },
+ "Side.detached": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "Side.doc": {
+  "since": "0.4.0",
+  "type": "?Tab | undefined"
+ },
+ "Side.lang": {
+  "since": "0.4.0",
+  "type": "?string | undefined"
+ },
+ "Side.name": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Side.note": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Side.text": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Stopped": {
+  "since": "0.4.0",
+  "type": "typeof Stopped"
+ },
+ "Tab.cfgVersion": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "Tab.dirty": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "Tab.encoding": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Tab.eol": {
+  "since": "0.4.0",
+  "type": "Eol"
+ },
+ "Tab.groupId": {
+  "since": "0.4.0",
+  "type": "string | null"
+ },
+ "Tab.id": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Tab.lang": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Tab.langLocked": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "Tab.missing": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "Tab.mode": {
+  "since": "0.4.0",
+  "type": "TabMode"
+ },
+ "Tab.mtime": {
+  "since": "0.4.0",
+  "type": "number | null"
+ },
+ "Tab.path": {
+  "since": "0.4.0",
+  "type": "string | null"
+ },
+ "Tab.pinned": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "Tab.saved": {
+  "since": "0.4.0",
+  "type": "Text"
+ },
+ "Tab.scrollTop": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "Tab.state": {
+  "since": "0.4.0",
+  "type": "EditorState"
+ },
+ "Tab.title": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Tab.viewer": {
+  "since": "0.4.0",
+  "type": "?string | null | undefined"
+ },
+ "Tab.wide": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "ToolView.dirty": {
+  "since": "0.4.0",
+  "type": "?(() => boolean) | undefined"
+ },
+ "ToolView.el": {
+  "since": "0.4.0",
+  "type": "HTMLElement"
+ },
+ "ToolView.icon": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "ToolView.id": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "ToolView.onClose": {
+  "since": "0.4.0",
+  "type": "?(() => void) | undefined"
+ },
+ "ToolView.onShow": {
+  "since": "0.4.0",
+  "type": "?(() => void) | undefined"
+ },
+ "ToolView.save": {
+  "since": "0.4.0",
+  "type": "?(() => void | Promise<void>) | undefined"
+ },
+ "ToolView.title": {
+  "since": "0.4.0",
+  "type": "() => string"
+ },
+ "Viewer.create": {
+  "since": "0.4.0",
+  "type": "(host: HTMLElement, tab: Tab) => ViewerInstance | Promise<ViewerInstance>"
+ },
+ "Viewer.id": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Viewer.label": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "Viewer.match": {
+  "since": "0.4.0",
+  "type": "(tab: Tab) => boolean"
+ },
+ "Viewer.wide": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
+ "alertDialog": {
+  "since": "0.4.0",
+  "type": "(title: string, message: string) => Promise<void>"
+ },
+ "app.activate": {
+  "since": "0.4.0",
+  "type": "(id: string, focus?: boolean) => void"
+ },
+ "app.active": {
+  "since": "0.4.0",
+  "type": "Tab | null"
+ },
+ "app.addFileData": {
+  "since": "0.4.0",
+  "type": "(fd: platform.FileData) => Tab"
+ },
+ "app.applyToTab": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, spec: TransactionSpec) => void"
+ },
+ "app.byPath": {
+  "since": "0.4.0",
+  "type": "(path: string) => Tab | null"
+ },
+ "app.checkExternalChanges": {
+  "since": "0.4.0",
+  "type": "() => Promise<void>"
+ },
+ "app.newTab": {
+  "since": "0.4.0",
+  "type": "(content?: string, opts?: Partial<NewTabOpts>) => Tab"
+ },
+ "app.openPaths": {
+  "since": "0.4.0",
+  "type": "(paths: string[]) => Promise<void>"
+ },
+ "app.rename": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, path: string) => Promise<void>"
+ },
+ "app.save": {
+  "since": "0.4.0",
+  "type": "(tab?: Tab | null) => Promise<boolean>"
+ },
+ "app.setLanguage": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, name: string, locked?: boolean) => Promise<void>"
+ },
+ "app.setWide": {
+  "since": "0.4.0",
+  "type": "(tab: Tab, wide: boolean) => void"
+ },
+ "app.settings": {
+  "since": "0.4.0",
+  "type": "Settings"
+ },
+ "app.settings.autoDetectLanguage": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.autoReload": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.autocomplete": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.bracketClosing": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.compareCollapse": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.compareIgnoreSpaces": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.compareMode": {
+  "since": "0.4.0",
+  "type": "\"side\" | \"unified\""
+ },
+ "app.settings.customTheme": {
+  "since": "0.4.0",
+  "type": "Colors | null"
+ },
+ "app.settings.defaultEol": {
+  "since": "0.4.0",
+  "type": "Eol"
+ },
+ "app.settings.editorFont": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "app.settings.explorerRoot": {
+  "since": "0.4.0",
+  "type": "string | null"
+ },
+ "app.settings.fontSize": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "app.settings.highlightActiveLine": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.insertSpaces": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.keys": {
+  "since": "0.4.0",
+  "type": "Record<string, string>"
+ },
+ "app.settings.lineHeight": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "app.settings.lineNumbers": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.lsp": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.lspCustom": {
+  "since": "0.4.0",
+  "type": "Array<LspServer>"
+ },
+ "app.settings.lspOff": {
+  "since": "0.4.0",
+  "type": "Array<string>"
+ },
+ "app.settings.lspOn": {
+  "since": "0.4.0",
+  "type": "Array<string>"
+ },
+ "app.settings.macros": {
+  "since": "0.4.0",
+  "type": "Array<Macro>"
+ },
+ "app.settings.marksAllTabs": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.minimap": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.pluginData": {
+  "since": "0.4.0",
+  "type": "Record<string, Record<string, unknown>>"
+ },
+ "app.settings.pluginUpdates": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.pluginsOff": {
+  "since": "0.4.0",
+  "type": "Array<string>"
+ },
+ "app.settings.previewRatio": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "app.settings.showWhitespace": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.sidebarHidden": {
+  "since": "0.4.0",
+  "type": "Array<string>"
+ },
+ "app.settings.sidebarPanel": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "app.settings.sidebarVisible": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.settings.sidebarWidth": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "app.settings.tabSize": {
+  "since": "0.4.0",
+  "type": "number"
+ },
+ "app.settings.theme": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "app.settings.uiFont": {
+  "since": "0.4.0",
+  "type": "string"
+ },
+ "app.settings.wordWrap": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "app.stateOf": {
+  "since": "0.4.0",
+  "type": "(tab: Tab) => EditorState"
+ },
+ "app.tabs": {
+  "since": "0.4.0",
+  "type": "Array<Tab>"
+ },
+ "app.updateSettings": {
+  "since": "0.4.0",
+  "type": "(patch: Partial<Settings>) => void"
+ },
+ "app.view": {
+  "since": "0.4.0",
+  "type": "EditorView"
+ },
+ "basename": {
+  "since": "0.4.0",
+  "type": "(p: string) => string"
+ },
+ "bottom.hide": {
+  "since": "0.4.0",
+  "type": "() => void"
+ },
+ "bottom.open": {
+  "since": "0.4.0",
+  "type": "boolean"
+ },
+ "bottom.show": {
+  "since": "0.4.0",
+  "type": "(content: HTMLElement | HTMLElement[], owner?: string) => void"
+ },
+ "closeTool": {
+  "since": "0.4.0",
+  "type": "(v: ToolView) => void"
+ },
+ "confirmDialog": {
+  "since": "0.4.0",
+  "type": "(title: string, message: string, buttons: ModalButton[]) => Promise<string | null>"
+ },
+ "contribChanged": {
+  "since": "0.4.0",
+  "type": "() => void"
+ },
+ "copyText": {
+  "since": "0.4.0",
+  "type": "(text: string) => Promise<void>"
+ },
+ "debounce": {
+  "since": "0.4.0",
+  "type": "<T extends (...a: any[]) => void>(fn: T, ms: number) => T & { flush(): void; cancel(): void; }"
+ },
+ "detectByFilename": {
+  "since": "0.4.0",
+  "type": "(filename: string | null) => string | null"
+ },
+ "dirname": {
+  "since": "0.4.0",
+  "type": "(p: string) => string"
+ },
+ "editorTheme": {
+  "since": "0.4.0",
+  "type": "Extension"
+ },
+ "filesChanged": {
+  "since": "0.4.0",
+  "type": "() => void"
+ },
+ "foldersUp": {
+  "since": "0.4.0",
+  "type": "(path: string) => Generator<string>"
+ },
+ "formatBytes": {
+  "since": "0.4.0",
+  "type": "(n: number) => string"
+ },
+ "h": {
+  "since": "0.4.0",
+  "type": "<K extends keyof HTMLElementTagNameMap>(tag: K, attrs?: Record<string, any>, ...children: Child[]) => HTMLElementTagNameMap[K]"
+ },
+ "hashBytes": {
+  "since": "0.4.0",
+  "type": "(data: Uint8Array, algos?: Array<Algo>) => Promise<Record<string, string>>"
+ },
+ "highlightStyle": {
+  "since": "0.4.0",
+  "type": "HighlightStyle"
+ },
+ "installNpm": {
+  "since": "0.4.0",
+  "type": "(name: string, packages: string[], started?: () => void) => Promise<boolean>"
+ },
+ "isInside": {
+  "since": "0.4.0",
+  "type": "(path: string, dir: string, win?: boolean) => boolean"
+ },
+ "isServerEnabled": {
+  "since": "0.4.0",
+  "type": "(s: LspServer) => boolean"
+ },
+ "isStopped": {
+  "since": "0.4.0",
+  "type": "(e: unknown) => e is Stopped"
+ },
+ "langNames": {
+  "since": "0.4.0",
+  "type": "() => string[]"
+ },
+ "leaveTool": {
+  "since": "0.4.0",
+  "type": "(v: ToolView) => Promise<boolean>"
+ },
+ "loadLanguage": {
+  "since": "0.4.0",
+  "type": "(name: string | null) => Promise<Extension>"
+ },
+ "onLsp": {
+  "since": "0.4.0",
+  "type": "(fn: () => void) => () => boolean"
+ },
+ "openCompare": {
+  "since": "0.4.0",
+  "type": "(a: Side | null, b: Side | null) => void"
+ },
+ "openModal": {
+  "since": "0.4.0",
+  "type": "(opts: { title: string; body: Child; buttons?: ModalButton[]; width?: number; onOpen?: (m: ModalHandle) => void; className?: string; }) => { handle: ModalHandle; result: Promise<string | null>; }"
+ },
+ "openViewer": {
+  "since": "0.4.0",
+  "type": "(id: string, wide?: boolean) => boolean"
+ },
+ "pathKey": {
+  "since": "0.4.0",
+  "type": "(path: string, win?: boolean) => string"
+ },
+ "pathToUri": {
+  "since": "0.4.0",
+  "type": "(path: string) => string"
+ },
+ "problemsOf": {
+  "since": "0.4.0",
+  "type": "(st: EditorState) => Problem[]"
+ },
+ "promptDialog": {
+  "since": "0.4.0",
+  "type": "(title: string, label: string, value?: string, placeholder?: string) => Promise<string | null>"
+ },
+ "publishProblems": {
+  "since": "0.4.0",
+  "type": "(view: EditorView, source: string, list: readonly Diagnostic[], o?: { drawn?: boolean; }) => void"
+ },
+ "quickPick": {
+  "since": "0.4.0",
+  "type": "(o: PickOptions) => Promise<PickItem | null>"
+ },
+ "restartServer": {
+  "since": "0.4.0",
+  "type": "(id?: string) => void"
+ },
+ "runProgram": {
+  "since": "0.4.0",
+  "type": "(command: string, args: string[], o?: { cwd?: string; stdin?: string; env?: Record<string, string>; }) => Promise<platform.ProcOutput>"
+ },
+ "samePath": {
+  "since": "0.4.0",
+  "type": "(a: string, b: string, win?: boolean) => boolean"
+ },
+ "showMenu": {
+  "since": "0.4.0",
+  "type": "(items: MenuItem[], x: number, y: number, onClose?: () => void) => void"
+ },
+ "sideFromPath": {
+  "since": "0.4.0",
+  "type": "(path: string) => Promise<Side>"
+ },
+ "sideFromTab": {
+  "since": "0.4.0",
+  "type": "(t: Tab) => Side"
+ },
+ "toast": {
+  "since": "0.4.0",
+  "type": "(msg: string, kind?: \"info\" | \"error\" | \"ok\", ms?: number) => void"
+ },
+ "toggleSidebar": {
+  "since": "0.4.0",
+  "type": "(panel?: Settings[\"sidebarPanel\"]) => void"
+ },
+ "tools.active": {
+  "since": "0.4.0",
+  "type": "ToolView | null"
+ },
+ "tools.list": {
+  "since": "0.4.0",
+  "type": "Array<ToolView>"
+ },
+ "uid": {
+  "since": "0.4.0",
+  "type": "() => string"
+ },
+ "uriToPath": {
+  "since": "0.4.0",
+  "type": "(uri: string) => string | null"
+ },
+ "viewChanged": {
+  "since": "0.4.0",
+  "type": "() => void"
+ }
+}

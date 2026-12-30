@@ -213,8 +213,7 @@ local color = wet.store.get("color", "rojo")   -- el segundo valor es el de por 
 Un módulo ES que exporta `activate`. Tiene acceso completo, así que WetNotes lo avisa al instalarlo.
 
 ```js
-const { app } = __wetnotes('app');
-const { h, toast } = __wetnotes('util');
+const { app, h, toast } = __wetnotes('wetnotes');
 
 export function activate(ctx) {
   ctx.command([{ id: 'hola', label: 'Saludar', keys: 'Ctrl+Alt+H', run: () => toast(`Hola desde ${app.active.title}`) }]);
@@ -230,9 +229,12 @@ export function activate(ctx) {
 | --- | --- |
 | `ctx.command(lista)` | Comandos: `{ id, label, keys, run, when, checked }` |
 | `ctx.contribute(objeto)` | Añade piezas a la interfaz (tabla siguiente). Devuelve una función para quitarlas |
-| `ctx.on(fn)` | Cambios en la aplicación: `active`, `doc`, `saved`, `tabs`, `settings`… |
+| `ctx.on(fn)` | Cambios en la aplicación: `fn(qué, { tab, keys })`. `qué` es `active`, `doc`, `saved`, `tabs`, `settings`…; `tab`, la pestaña de la que se trata, y `keys`, los ajustes que han cambiado |
 | `ctx.store.get(clave, defecto)` · `set(clave, valor)` | Ajustes del plugin |
 | `ctx.onDispose(fn)` | Limpieza al desactivar. Lo registrado con `ctx` se quita solo |
+| `ctx.show(vista)` | Abre una vista en la zona principal: `{ id, title(), icon, el, dirty(), save(), onClose() }`. Si `dirty()` dice que hay cambios, WetNotes pregunta antes de cerrarla, se cierre como se cierre. Al quitar el plugin, se cierra |
+| `ctx.showBottom(nodo)` | Enseña algo en el panel inferior |
+| `ctx.offer(servicio)` · `ctx.use(id)` | Ofrecer algo a otros plugins, y usar lo que ofrece otro. `use` devuelve `null` si no está |
 | `ctx.installTools()` | Descarga los programas de `tools` que falten |
 | `ctx.asset(nombre)` | Contenido de `assets/nombre`, en bytes |
 | `ctx.module(nombre)` | Carga otro módulo ES del plugin cuando haga falta: `await ctx.module('grande.js')` |
@@ -268,6 +270,10 @@ El editor tiene que seguir igual de rápido con tu plugin puesto:
 
 ### Módulos
 
-`__wetnotes(nombre)` da los módulos de la aplicación, sin copiarlos en tu plugin: `app`, `commands`, `compare`, `diff`, `icons`, `platform`, `toolviews`, `util`, `ui/menu`, `ui/modal`, `ui/palette`, `lsp/client`, `lsp/servers`, `plugins/contrib`, `languages`, `themes`, `preview`, `hash`, `syntax/engine`, `dompurify`, `marked`, `@lezer/highlight` y, de CodeMirror, `@codemirror/state`, `view`, `language`, `merge`, `autocomplete`, `commands`, `lint` y `search`.
+`__wetnotes('wetnotes')` da todo lo que WetNotes promete a los plugins: el editor (`app`), archivos y diálogos (`P`), menús, ventanas, programas externos, problemas del documento y más. La lista completa, con la forma de cada cosa y desde qué versión está, es [promesa.json](promesa.json).
 
-Estos módulos son los internos del editor y pueden cambiar entre versiones: indica `minApp` y prueba tu plugin con cada versión nueva. La API de Lua es estable.
+Con un empaquetador, márcalo como externo y escribe `import { app, toast } from 'wetnotes'`.
+
+Las bibliotecas que ya lleva la aplicación se piden igual, para no copiarlas: `dompurify`, `marked`, `@lezer/highlight` y, de CodeMirror, `@codemirror/state`, `view`, `language`, `merge`, `autocomplete`, `commands`, `lint` y `search`.
+
+Necesita WetNotes 0.4.0: pon `"minApp": "0.4.0"`. Los plugins hechos para la 0.3, que piden módulos sueltos (`app`, `util`…), siguen funcionando, pero esos nombres no se amplían. La API de Lua es estable.
