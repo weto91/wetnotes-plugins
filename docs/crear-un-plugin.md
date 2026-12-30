@@ -274,6 +274,8 @@ El editor tiene que seguir igual de rápido con tu plugin puesto:
 
 Si tu plugin ejecuta algo que venga en la carpeta abierta (un programa de `node_modules`, un archivo de configuración que es código…), pregunta antes con `if (!await trustFor(ruta, 'por qué')) return;`. La pregunta sale una sola vez por carpeta, para todos los plugins.
 
+Si publicas problemas con `publishProblems`, quítalos al irte: `ctx.onDispose(() => clearProblems('Mi analizador'))`.
+
 La ventana no puede conectarse a internet con `fetch` ni con `WebSocket`, salvo a `ws://127.0.0.1`. Tampoco cargar scripts de fuera: lo que necesites, inclúyelo en el plugin.
 
 Con un empaquetador, márcalo como externo y escribe `import { app, toast } from 'wetnotes'`.

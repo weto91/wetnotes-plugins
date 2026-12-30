@@ -1207,6 +1207,10 @@
   "since": "0.4.0",
   "type": "(content: HTMLElement | HTMLElement[], owner?: string) => void"
  },
+ "clearProblems": {
+  "since": "0.4.0",
+  "type": "(source: string) => void"
+ },
  "closeTool": {
   "since": "0.4.0",
   "type": "(v: ToolView) => void"
