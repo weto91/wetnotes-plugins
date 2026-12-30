@@ -54,9 +54,9 @@ El icono se usa como silueta y toma el color del tema: dibuja en negro sobre tra
 | `description` | Sí | Una frase para la lista |
 | `main` | Sí | Archivo principal, `.lua` o `.js` |
 | `author` | No | Quién lo hace |
-| `style` | No | Hoja de estilos |
+| `style` | No | Hoja de estilos. Solo en JavaScript |
 | `minApp` | No | Versión mínima de WetNotes |
-| `tools` | No | Programas que necesita (ver abajo) |
+| `tools` | No | Programas que necesita (ver abajo). Solo en JavaScript |
 | `shots` | No | Textos de las capturas del catálogo (ver abajo) |
 
 ### Programas externos
@@ -271,6 +271,10 @@ El editor tiene que seguir igual de rápido con tu plugin puesto:
 ### Módulos
 
 `__wetnotes('wetnotes')` da todo lo que WetNotes promete a los plugins: el editor (`app`), archivos y diálogos (`P`), menús, ventanas, programas externos, problemas del documento y más. La lista completa, con la forma de cada cosa y desde qué versión está, es [promesa.json](promesa.json).
+
+Si tu plugin ejecuta algo que venga en la carpeta abierta (un programa de `node_modules`, un archivo de configuración que es código…), pregunta antes con `if (!await trustFor(ruta, 'por qué')) return;`. La pregunta sale una sola vez por carpeta, para todos los plugins.
+
+La ventana no puede conectarse a internet con `fetch` ni con `WebSocket`, salvo a `ws://127.0.0.1`. Tampoco cargar scripts de fuera: lo que necesites, inclúyelo en el plugin.
 
 Con un empaquetador, márcalo como externo y escribe `import { app, toast } from 'wetnotes'`.
 

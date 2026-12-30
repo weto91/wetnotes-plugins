@@ -439,6 +439,10 @@
   "since": "0.4.0",
   "type": "?Array<string> | undefined"
  },
+ "LspServer.safe": {
+  "since": "0.4.0",
+  "type": "?boolean | undefined"
+ },
  "LspServer.settings": {
   "since": "0.4.0",
   "type": "?Record<string, unknown> | undefined"
@@ -1366,6 +1370,14 @@
  "tools.list": {
   "since": "0.4.0",
   "type": "Array<ToolView>"
+ },
+ "trust": {
+  "since": "0.4.0",
+  "type": "Pick<Trust, \"allowed\" | \"trusted\" | \"on\">"
+ },
+ "trustFor": {
+  "since": "0.4.0",
+  "type": "(path: string, why: string, from?: string) => Promise<boolean>"
  },
  "uid": {
   "since": "0.4.0",
