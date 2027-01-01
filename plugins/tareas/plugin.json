@@ -1,11 +1,20 @@
 {
   "id": "tareas",
   "name": "Tareas",
-  "version": "1.0.1",
-  "description": "Reúne los TODO, FIXME, HACK y BUG del documento en un panel. Clic para ir a cada uno.",
+  "version": "1.1.0",
+  "description": "Reúne los TODO, FIXME, HACK y BUG del documento en un panel, y las líneas que añadas tú sin tocar el texto. Clic para ir a cada una.",
+  "en": {
+    "name": "Tasks",
+    "description": "Gathers the TODO, FIXME, HACK and BUG notes in the document in a panel, plus the lines you add without touching the text. Click to go to each one.",
+    "shots": [
+      "The TODO, FIXME and BUG notes in the document",
+      "Jump from one to the next",
+      "Without losing sight of the ones left"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.lua",
-  "minApp": "0.2.0",
+  "minApp": "0.6.0",
   "shots": [
     "Los TODO, FIXME y BUG del documento",
     "Salta de uno a otro",

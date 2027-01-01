@@ -129,6 +129,7 @@ wet.command {
   id = "saludar",
   title = "Saludar",
   keys = "Ctrl+Alt+H",        -- opcional
+  menu = true,                -- opcional: también con el botón derecho en el texto (desde WetNotes 0.6)
   run = function()
     wet.editor.replace("Hola desde " .. wet.editor.name())
   end,
@@ -145,6 +146,7 @@ El comando aparece en la paleta (`Ctrl+Shift+P`), en el menú Plugins y en los a
 | `wet.editor.lines()` | Lista de líneas |
 | `wet.editor.selection()` | Texto seleccionado, o `""` |
 | `wet.editor.cursor()` | Línea y columna, desde 1 |
+| `wet.editor.selected_lines()` | Primera y última línea de la selección (desde WetNotes 0.6) |
 | `wet.editor.name()` · `path()` · `language()` | Título, ruta (o `nil`) y lenguaje |
 | `wet.editor.replace(texto)` | Sustituye la selección o inserta en el cursor |
 | `wet.editor.set_text(texto)` | Sustituye todo el documento |
@@ -185,6 +187,8 @@ wet.panel {
   end,
 }
 ```
+
+Un `item` admite también `remove = function() end`: añade una × para quitarlo (desde WetNotes 0.6).
 
 Se repinta al cambiar el documento o la pestaña. `wet.refresh()` lo repinta cuando quieras.
 
