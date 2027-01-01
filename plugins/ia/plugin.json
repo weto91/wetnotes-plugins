@@ -1,8 +1,18 @@
 {
   "id": "ia",
   "name": "Asistente de IA",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "description": "Chat, cambios en el código y autocompletado con el modelo que elijas: Ollama, llama.cpp o LM Studio en tu equipo, o cualquier API.",
+  "en": {
+    "name": "AI assistant",
+    "description": "Chat, code changes and autocomplete with the model you choose: Ollama, llama.cpp or LM Studio on your computer, or any API.",
+    "shots": [
+      "Ask about what you have selected",
+      "Ask for a change in your own words",
+      "See it in place and decide whether to accept it",
+      "The model you want, on your computer or elsewhere"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -20,5 +30,5 @@
       "size": 2994611
     }
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

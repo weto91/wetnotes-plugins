@@ -1,8 +1,17 @@
 {
   "id": "decodificador",
   "name": "Decodificador",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Reconoce y traduce al momento Base64, URL, JWT, hexadecimal, fechas Unix, escapes y más. También codifica y calcula hashes.",
+  "en": {
+    "name": "Decoder",
+    "description": "Recognizes and translates Base64, URLs, JWT, hexadecimal, Unix dates, escapes and more on the spot. It also encodes and computes hashes.",
+    "shots": [
+      "A JWT from the inside: who signs it and when it expires",
+      "Detects on its own that it's Base64 and decodes it",
+      "MD5, SHA and other hashes of a text or a file"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -11,5 +20,5 @@
     "Detecta solo que es Base64 y lo descifra",
     "MD5, SHA y otros hashes de un texto o un archivo"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

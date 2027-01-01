@@ -1,11 +1,20 @@
 {
   "id": "registros",
   "name": "Registros",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Panel para leer logs: cuenta errores y avisos, los filtra y salta a cada línea.",
+  "en": {
+    "name": "Logs",
+    "description": "Panel for reading logs: counts errors and warnings, filters them and jumps to each line.",
+    "shots": [
+      "Errors and warnings gathered in the panel",
+      "Highlighted in the text too",
+      "And copied separately, with their line number"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.lua",
-  "minApp": "0.2.0",
+  "minApp": "0.5.0",
   "shots": [
     "Errores y avisos reunidos en el panel",
     "Resaltados también en el texto",

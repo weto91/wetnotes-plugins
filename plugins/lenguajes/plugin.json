@@ -1,8 +1,18 @@
 {
   "id": "lenguajes",
   "name": "Lenguajes",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Instala con un clic servidores, formateadores y analizadores para más de 25 lenguajes: Prettier, Ruff, clangd, rust-analyzer, ShellCheck…",
+  "en": {
+    "name": "Languages",
+    "description": "Install servers, formatters and analyzers for more than 25 languages with a click: Prettier, Ruff, clangd, rust-analyzer, ShellCheck…",
+    "shots": [
+      "A TypeScript file without formatting",
+      "The same one with Prettier, which is already included",
+      "Servers, formatters and analysis for each language",
+      "It also tidies SQL"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -12,5 +22,5 @@
     "Servidores, formateadores y análisis de cada lenguaje",
     "También ordena SQL"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

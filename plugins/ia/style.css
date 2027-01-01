@@ -11,3 +11,8 @@
 .ia-new { background: color-mix(in srgb, var(--add) 14%, transparent); }
 .ia-bar { display: flex; align-items: center; gap: 7px; margin: 3px 0 3px 4px; padding: 5px 7px 5px 12px; border-radius: 9px; background: var(--c-bg-elev); border: 1px solid var(--c-border); font: 12.5px var(--ui-font); color: var(--c-fg-muted); max-width: 760px; }
 .ia-busy { animation: blink 1s infinite alternate; color: var(--c-accent); }
+.ia-models { max-height: min(340px, 42vh); overflow: auto; border: 1px solid var(--c-border); border-radius: 10px; padding: 4px; background: var(--c-bg); }
+.ia-models button { display: block; width: 100%; padding: 7px 10px; border: 0; border-radius: 7px; background: none; color: var(--c-fg); font: 12.5px var(--editor-font); text-align: left; overflow-wrap: anywhere; } .ia-models button:hover, .ia-models button:focus-visible { background: var(--c-hover); outline: none; } .ia-models .on { background: var(--c-accent-soft); } .ia-models p { margin: 0; padding: 8px 10px; }
+.ia-system { height: min(360px, 48vh); padding: 10px 12px; line-height: 1.5; resize: vertical; }
+.ia-edits { margin-top: 8px; padding: 10px 12px; border: 1px solid var(--c-border); border-radius: 11px; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; } .ia-edits p { margin: 0; } .ia-edits.no { opacity: .6; } .ia-edits-head { overflow-wrap: anywhere; }
+.ia-diff { margin: 0; max-height: 260px; overflow: auto; border-radius: 8px; background: var(--c-bg); font: 12px/1.5 var(--editor-font); } .ia-diff div { padding: 0 8px; white-space: pre; width: max-content; min-width: 100%; } .ia-diff .add { background: color-mix(in srgb, var(--add) 16%, transparent); } .ia-diff .del { background: color-mix(in srgb, var(--del) 16%, transparent); }

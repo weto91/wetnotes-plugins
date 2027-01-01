@@ -1,3 +1,15 @@
+-- Los textos, en español; con WetNotes en inglés se usa esta tabla.
+local EN = {
+  ["Alinear la tabla de Markdown"] = "Align the Markdown table",
+  ["Pon el cursor dentro de una tabla"] = "Put the cursor inside a table",
+  ["Convertir el CSV seleccionado en tabla"] = "Convert the selected CSV into a table",
+  ["Selecciona antes las líneas del CSV"] = "Select the CSV lines first",
+  ["No hay datos en la selección"] = "There is no data in the selection",
+  ["Copiar la tabla como CSV"] = "Copy the table as CSV",
+  ["Tabla copiada como CSV"] = "Table copied as CSV",
+}
+local function L(s) return wet.lang == "en" and EN[s] or s end
+
 local function width(s) return utf8.len(s) or #s end
 local function trim(s) return (s:gsub("^%s+", ""):gsub("%s+$", "")) end
 
@@ -100,30 +112,30 @@ local function table_at_cursor()
 end
 
 wet.command {
-  id = "alinear", title = "Alinear la tabla de Markdown",
+  id = "alinear", title = L("Alinear la tabla de Markdown"),
   run = function()
     local text, put = table_at_cursor()
     local rows, align = parse_md(text or "")
-    if #rows == 0 then wet.notify("Pon el cursor dentro de una tabla") return end
+    if #rows == 0 then wet.notify(L("Pon el cursor dentro de una tabla")) return end
     put(render(rows, align))
   end,
 }
 wet.command {
-  id = "desde-csv", title = "Convertir el CSV seleccionado en tabla",
+  id = "desde-csv", title = L("Convertir el CSV seleccionado en tabla"),
   run = function()
     local sel = wet.editor.selection()
-    if sel == "" then wet.notify("Selecciona antes las líneas del CSV") return end
+    if sel == "" then wet.notify(L("Selecciona antes las líneas del CSV")) return end
     local rows = parse_csv(sel, separator(sel))
-    if #rows == 0 then wet.notify("No hay datos en la selección") return end
+    if #rows == 0 then wet.notify(L("No hay datos en la selección")) return end
     for _, r in ipairs(rows) do for i, v in ipairs(r) do r[i] = trim(v):gsub("|", "\\|"):gsub("\n", "<br>") end end
     wet.editor.replace(render(rows, {}))
   end,
 }
 wet.command {
-  id = "a-csv", title = "Copiar la tabla como CSV",
+  id = "a-csv", title = L("Copiar la tabla como CSV"),
   run = function()
     local rows = parse_md(table_at_cursor() or "")
-    if #rows == 0 then wet.notify("Pon el cursor dentro de una tabla") return end
+    if #rows == 0 then wet.notify(L("Pon el cursor dentro de una tabla")) return end
     for i, r in ipairs(rows) do
       for k, v in ipairs(r) do
         v = v:gsub("\\|", "|"):gsub("<br>", "\n")
@@ -132,6 +144,6 @@ wet.command {
       rows[i] = table.concat(r, ",")
     end
     wet.copy(table.concat(rows, "\n"))
-    wet.notify("Tabla copiada como CSV", "ok")
+    wet.notify(L("Tabla copiada como CSV"), "ok")
   end,
 }

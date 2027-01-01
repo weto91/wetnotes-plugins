@@ -1,8 +1,17 @@
 {
   "id": "depurador",
   "name": "Depurador",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Puntos de interrupción, paso a paso, variables y consola para Node, Python, C, C++, Rust, C# y Go.",
+  "en": {
+    "name": "Debugger",
+    "description": "Breakpoints, step by step, variables and console for Node, Python, C, C++, Rust, C# and Go.",
+    "shots": [
+      "Stopped at a breakpoint: variables and call stack",
+      "Try expressions while the program is stopped",
+      "Step into functions one by one"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -19,5 +28,5 @@
       "size": 2994611
     }
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

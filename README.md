@@ -24,12 +24,11 @@ Catálogo oficial de plugins para el editor WetNotes. La aplicación lee [`index
 
 | | |
 | --- | --- |
-| [**Git**](plugins/git) | Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, reordenar commits y conflictos sin salir del editor. |
-| [**Pull requests**](plugins/pull-requests) | Lista, revisa, comenta, aprueba, une y crea pull requests de GitHub sin salir del editor. |
+| [**Git**](plugins/git) | Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, conflictos y pull requests de GitHub sin salir del editor. |
 | [**Lenguajes**](plugins/lenguajes) | Instala con un clic servidores, formateadores y analizadores para más de 25 lenguajes: Prettier, Ruff, clangd, rust-analyzer, ShellCheck… |
 | [**Más gramáticas**](plugins/gramaticas) | Colores precisos y selección por funciones para Dart, Elixir, Zig, Solidity, OCaml y Objective-C. |
 | [**Depurador**](plugins/depurador) | Puntos de interrupción, paso a paso, variables y consola para Node, Python, C, C++, Rust, C# y Go. |
-| [**Tareas**](plugins/tareas) 🔒 | Reúne los TODO, FIXME, HACK y BUG del documento en un panel. Clic para ir a cada uno. |
+| [**Tareas**](plugins/tareas) 🔒 | Reúne los TODO, FIXME, HACK y BUG del documento, y las líneas que añadas tú sin tocar el texto. |
 
 ### Redes y servidores
 
@@ -86,7 +85,7 @@ Para una versión nueva, sube `version` en `plugin.json` y repite el paso 2. Qui
 
 ## El puente
 
-Los plugins que hablan con otros equipos (APIs, servidores remotos, contenedores, pull requests, IA y depurador) usan un programa auxiliar pequeño, `puente`. WetNotes lo descarga al instalar el primero de ellos, desde las [publicaciones de este repositorio](https://github.com/weto91/wetnotes-plugins/releases), y comprueba su huella. Las contraseñas y claves se guardan en el almacén de credenciales de Windows, nunca en los ajustes.
+Los plugins que hablan con otros equipos (APIs, servidores remotos, contenedores, pull requests de Git, IA y depurador) usan un programa auxiliar pequeño, `puente`. WetNotes lo descarga al instalar el primero de ellos, desde las [publicaciones de este repositorio](https://github.com/weto91/wetnotes-plugins/releases), y comprueba su huella. Las contraseñas y claves se guardan en el almacén de credenciales de Windows, nunca en los ajustes.
 
 ## Licencia
 

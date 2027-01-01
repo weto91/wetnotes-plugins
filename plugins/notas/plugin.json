@@ -1,8 +1,17 @@
 {
   "id": "notas",
   "name": "Notas enlazadas",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Enlaces [[así]] entre tus notas en Markdown, con menciones, etiquetas, notas del día, mapa y estadísticas de lectura.",
+  "en": {
+    "name": "Linked notes",
+    "description": "[[Like this]] links between your Markdown notes, with mentions, tags, daily note, map and reading statistics.",
+    "shots": [
+      "Who links to this note, and its reading data",
+      "The map of your notes",
+      "Type [[ and choose which note to link"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -11,5 +20,5 @@
     "El mapa de tus notas",
     "Escribe [[ y elige a qué nota enlazar"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

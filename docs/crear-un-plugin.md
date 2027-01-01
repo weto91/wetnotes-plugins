@@ -208,6 +208,10 @@ wet.store.set("color", "azul")
 local color = wet.store.get("color", "rojo")   -- el segundo valor es el de por defecto
 ```
 
+### En dos idiomas
+
+`wet.lang` es `"es"` o `"en"` (desde WetNotes 0.5). Los textos del catálogo van en `plugin.json`, dentro de `"en": { "name", "description", "shots" }`, y la descripción larga en `README.en.md`.
+
 ### Lo que no hay
 
 `io`, `require`, `debug`, `dofile`, `os.execute` y `os.getenv` no existen. No hay acceso a la red ni a otros archivos. Un plugin tiene 128 MB de memoria y 3 segundos por llamada; si se pasa, se detiene y se avisa.

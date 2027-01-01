@@ -29,7 +29,9 @@ const plugins = readdirSync(dir).filter((id) => statSync(join(dir, id)).isDirect
     const b = readFileSync(at(path));
     return { path, sha256: createHash('sha256').update(b).digest('hex'), size: b.length };
   });
-  return { ...m, icon: existsSync(at('icon.svg')) ? readFileSync(at('icon.svg'), 'utf8').trim() : undefined, details: existsSync(at('README.md')) ? readFileSync(at('README.md'), 'utf8').trim() : undefined, files };
+  const details = existsSync(at('README.en.md')) ? readFileSync(at('README.en.md'), 'utf8').trim() : undefined;
+  if (m.en?.shots && m.en.shots.length !== shots.length) bad('«en» no tiene tantos textos como capturas');
+  return { ...m, en: m.en && { ...m.en, details }, icon: existsSync(at('icon.svg')) ? readFileSync(at('icon.svg'), 'utf8').trim() : undefined, details: existsSync(at('README.md')) ? readFileSync(at('README.md'), 'utf8').trim() : undefined, files };
 });
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 

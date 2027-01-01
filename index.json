@@ -4,8 +4,19 @@
     {
       "id": "api",
       "name": "Cliente de APIs",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Prueba APIs REST, GraphQL, WebSocket y gRPC con colecciones, entornos e historial. También ejecuta archivos .http.",
+      "en": {
+        "name": "API client",
+        "description": "Try REST, GraphQL, WebSocket and gRPC APIs with collections, environments and history. It also runs .http files.",
+        "shots": [
+          "REST requests saved in folders, with variables per environment",
+          "GraphQL: reads the server's schema and writes the query for you",
+          "WebSocket: send messages and watch what arrives live",
+          "gRPC without .proto files if the server describes itself"
+        ],
+        "details": "Try APIs without leaving the editor. It opens with **Ctrl+Alt+R**.\n\n- **REST:** parameters, headers, authorization and body as JSON, form, XML, text or file.\n- **GraphQL:** reads the server's schema and writes example queries with a click.\n- **WebSocket:** with your headers and subprotocols, and every message live.\n- **gRPC:** asks the server for its methods or takes them from your `.proto` files. Also with several messages or several responses.\n- **Collections, history and environments** with variables like `{{server}}`. Secret ones go to the Windows credential store and are never exported.\n- **curl:** paste a command into the address to import it, or copy the request as curl, JavaScript or Python.\n\n## .http files\n\nWrite the requests next to your code and press **Send** on each one:\n\n```\n@server = https://api.example.com\n\n### Create user\nPOST {{server}}/users\nContent-Type: application/json\n\n{ \"name\": \"Ana\" }\n```"
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -23,10 +34,15 @@
           "size": 2994611
         }
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 3L10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500z\"/></svg>",
       "details": "Prueba APIs sin salir del editor. Se abre con **Ctrl+Alt+R**.\n\n- **REST:** parámetros, cabeceras, autorización y cuerpo en JSON, formulario, XML, texto o archivo.\n- **GraphQL:** lee el esquema del servidor y escribe consultas de ejemplo con un clic.\n- **WebSocket:** con tus cabeceras y subprotocolos, y todos los mensajes en directo.\n- **gRPC:** pregunta los métodos al servidor o los saca de tus `.proto`. También con varios mensajes o varias respuestas.\n- **Colecciones, historial y entornos** con variables como `{{servidor}}`. Las secretas van al almacén de Windows y no se exportan.\n- **curl:** pega una orden en la dirección para importarla, o copia la petición como curl, JavaScript o Python.\n\n## Archivos .http\n\nEscribe las peticiones junto a tu código y pulsa **Enviar** en cada una:\n\n```\n@servidor = https://api.ejemplo.com\n\n### Crear usuario\nPOST {{servidor}}/usuarios\nContent-Type: application/json\n\n{ \"nombre\": \"Ana\" }\n```",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "29e2128ffc2faca340b676da7adba46a00f9bd9973a2c3d110afbeebc754ddb1",
+          "size": 927
+        },
         {
           "path": "README.md",
           "sha256": "232b006d4fd87e2fd3326fc367ad820b35892b11cf4169d88039ab544360d31c",
@@ -39,13 +55,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "eeeff28ebf9c6baf7327120e50d28a00bfe28600b78f0b0ad6aaa9092b64c22a",
-          "size": 55787
+          "sha256": "f051d0f13bec091645dbf18c9d99b62e2de756cd7cefa3c558f0e403667ad0e5",
+          "size": 69777
         },
         {
           "path": "plugin.json",
-          "sha256": "d6f82bb574fc7f2939a1d169f8e6f42964a588dac7a531c979599cad44cf7923",
-          "size": 861
+          "sha256": "fb21dc4ab4d3ba006aa3e6acf1129522680b945b237d15153d400d9003c8d530",
+          "size": 1330
         },
         {
           "path": "style.css",
@@ -57,8 +73,18 @@
     {
       "id": "arbol",
       "name": "Árbol JSON",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "JSON, JSON Lines y YAML como árbol desplegable, con búsqueda y edición, aunque el archivo ocupe cientos de megas.",
+      "en": {
+        "name": "JSON tree",
+        "description": "JSON, JSON Lines and YAML as a collapsible tree, with search and editing, even if the file takes up hundreds of megabytes.",
+        "shots": [
+          "The document as a tree, even at hundreds of megabytes",
+          "Search a key or a value and see its full path",
+          "Change a value in the tree and the text is updated"
+        ],
+        "details": "Shows JSON, JSON Lines (`.jsonl`) and YAML as a tree. Press **Ctrl+Shift+V** with the file open.\n\n- Only what you expand is analyzed, so a file of hundreds of megabytes opens in seconds. Files over 40 MB open like this directly, without being loaded as text.\n- **Search** finds keys and values and opens the branches that lead to them.\n- Double-click a value to change it in the document (in JSON).\n- Right-click: copy value, copy path (`$.customers[3].name`), go to the text or open it in another tab.\n- Keyboard: arrows, Enter to open or change, Ctrl+F to search."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -67,10 +93,15 @@
         "Busca una clave o un valor y ve su ruta completa",
         "Cambia un valor en el árbol y el texto se actualiza"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4v14a2 2 0 0 0 2 2h4M5 11h6\"/><circle cx=\"5\" cy=\"4\" r=\"1\"/><rect x=\"11\" y=\"8.500\" width=\"9\" height=\"5\" rx=\"1.500\"/><rect x=\"11\" y=\"17\" width=\"9\" height=\"5\" rx=\"1.500\"/><path d=\"M9 4h9\"/></svg>",
       "details": "Muestra JSON, JSON Lines (`.jsonl`) y YAML como un árbol. Pulsa **Ctrl+Shift+V** con el archivo abierto.\n\n- Solo se analiza lo que despliegas, así que un archivo de cientos de megas se abre en segundos. Los que pasan de 40 MB se abren así directamente, sin cargarlos como texto.\n- **Buscar** encuentra claves y valores y abre las ramas hasta llegar a ellos.\n- Doble clic en un valor lo cambia en el documento (en JSON).\n- Botón derecho: copiar valor, copiar ruta (`$.clientes[3].nombre`), ir al texto o abrirlo en otra pestaña.\n- Teclado: flechas, Intro para abrir o cambiar, Ctrl+F para buscar.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "8f62914704c61ee15bd4f3b85fafa1e2e74c116f838cd5c169c48f71f6f0a3f7",
+          "size": 566
+        },
         {
           "path": "README.md",
           "sha256": "f953d8607182a0fb69ea6008d40326032f99ea254b21dba12faad990a0118280",
@@ -78,8 +109,8 @@
         },
         {
           "path": "arbol.worker.js",
-          "sha256": "af41cf0b1f3fb36df1ce5b7ab335e67676096544bb0c6800c1811b67b26d7004",
-          "size": 52021
+          "sha256": "f92c9beffcd86042b907f5fdb5050aa695da1743670829ecada3a2da67ae0f1a",
+          "size": 59887
         },
         {
           "path": "icon.svg",
@@ -88,13 +119,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "9a6bb5518c2f1a78c939e6ea7764e2b3bba82e4f29c13d3d026fa72080e520c0",
-          "size": 16819
+          "sha256": "ce10dd0fec789ed331315bd1570c5a59838552c5cd4eed9351b4ddbd64a602ba",
+          "size": 24240
         },
         {
           "path": "plugin.json",
-          "sha256": "1067c78cbc553c35c83b78ea7a1cedc79e3dc56558d5aa365623cfddc8da268f",
-          "size": 489
+          "sha256": "5399f3263325b3d2dcf630effbfe01ab656ba7d93f78be917dec46726369cf4a",
+          "size": 872
         },
         {
           "path": "style.css",
@@ -106,11 +137,21 @@
     {
       "id": "contador",
       "name": "Contador de palabras",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "description": "Palabras, caracteres y tiempo de lectura en la barra de estado, del documento o de la selección.",
+      "en": {
+        "name": "Word counter",
+        "description": "Words, characters and reading time in the status bar, for the document or the selection.",
+        "shots": [
+          "Words and reading time in the status bar",
+          "With text selected, it counts just the selection",
+          "Or ask it to count whenever you want"
+        ],
+        "details": "Shows the words in the document in the status bar. Hover over it to see the characters and the reading time (220 words per minute).\n\nThe **Count the selection** command counts only what is selected."
+      },
       "author": "WetNotes",
       "main": "main.lua",
-      "minApp": "0.2.0",
+      "minApp": "0.5.0",
       "shots": [
         "Palabras y tiempo de lectura en la barra de estado",
         "Con texto seleccionado, cuenta solo la selección",
@@ -119,6 +160,11 @@
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h16M4 11h10M4 16h6\"/><path d=\"M15 20v-6l-2 1.5M17.8 15.6a1.6 1.6 0 1 1 2.9 1L17.8 20h3.2\"/></svg>",
       "details": "Muestra las palabras del documento en la barra de estado. Al pasar el ratón por encima se ven los caracteres y el tiempo de lectura (220 palabras por minuto).\n\nEl comando **Contar la selección** cuenta solo lo seleccionado.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "bf9499c746279ea0f6e61d5563672aecd6a62f09f54fcb57695f9a77c5a79804",
+          "size": 199
+        },
         {
           "path": "README.md",
           "sha256": "4777d5a327e7355b68d4f44303e79828ea3929ed7a37dac5ba925868190a72ae",
@@ -131,21 +177,32 @@
         },
         {
           "path": "main.lua",
-          "sha256": "8dade4684bc85d31640feedf2fdd0995cab7b4a49edc8dcb8c5f7119b32719cc",
-          "size": 1041
+          "sha256": "20959966048f4b5a5060f931f45ded34f7fbd6a30fe12223ea80cc3f037670a7",
+          "size": 1602
         },
         {
           "path": "plugin.json",
-          "sha256": "84a7ba99991b5072968adc2cdc28fe6567b73a9aaf46d5554355568d57d0b759",
-          "size": 439
+          "sha256": "b93b2afea0e6d96a912157ca9d0c48733f6a35159bdc39d2be6e483ccc2d647f",
+          "size": 767
         }
       ]
     },
     {
       "id": "contenedores",
       "name": "Docker y Kubernetes",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Contenedores, imágenes, pods y despliegues en el lateral: registros en directo, órdenes, consumo y edición de manifiestos.",
+      "en": {
+        "name": "Docker and Kubernetes",
+        "description": "Containers, images, pods and deployments in the sidebar: live logs, commands, usage and manifest editing.",
+        "shots": [
+          "A container's live log, with its colors",
+          "Your cluster's pods and deployments, next to the manifest",
+          "What would change in the cluster before applying it",
+          "Start, stop or enter a container from the menu"
+        ],
+        "details": "Docker and Kubernetes in the sidebar, with nothing else to install: it talks to them directly.\n\n**Docker**\n- Containers grouped by Compose project, images, volumes and networks.\n- Click a container: its live log, with a filter and colors.\n- Start, stop, restart, run commands, see usage and details.\n\n**Kubernetes**\n- It uses your `~/.kube/config`: contexts, namespaces and identities, including AWS, Google or Azure ones if you have their program.\n- Pods, deployments, services, ConfigMaps, jobs, nodes…\n- Live logs, events, number of replicas and gradual restart.\n- Open a manifest, change it and choose **See what would change** or **Apply to the cluster** with a right-click.\n\nAnything that deletes or changes something asks first."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -163,10 +220,15 @@
           "size": 2994611
         }
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l8 4.500v9L12 21l-8-4.500v-9z\"/><path d=\"M4 7.500l8 4.500 8-4.500M12 12v9\"/></svg>",
       "details": "Docker y Kubernetes en el lateral, sin instalar nada más: habla directamente con ellos.\n\n**Docker**\n- Contenedores agrupados por proyecto de Compose, imágenes, volúmenes y redes.\n- Clic en un contenedor: su registro en directo, con filtro y colores.\n- Arrancar, parar, reiniciar, ejecutar órdenes, ver el consumo y los detalles.\n\n**Kubernetes**\n- Usa tu `~/.kube/config`: contextos, espacios de nombres e identidades, también las de AWS, Google o Azure si tienes su programa.\n- Pods, despliegues, servicios, ConfigMaps, trabajos, nodos…\n- Registros en directo, eventos, número de copias y reinicio poco a poco.\n- Abre un manifiesto, cámbialo y elige **Ver qué cambiaría** o **Aplicar al clúster** con el botón derecho.\n\nTodo lo que borra o cambia algo pregunta antes.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "2db700f19e9ee331fe449cc0e29e5d8faaec95fd7731cc7c674eb71d136239d7",
+          "size": 738
+        },
         {
           "path": "README.md",
           "sha256": "9c75ff2b74cfd37bd143811f800de9f3b56dff161bccd2aa027e6a7558eb716e",
@@ -179,13 +241,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "3b920dc817ef5632e64bcebbc0aa2d34f0bf567db15c123daeeb3a821fffd74d",
-          "size": 39468
+          "sha256": "bb4e2ffbb9d393553d27e08a6be4fcf73760b9ed717420d4d494680f9ba1e358",
+          "size": 50755
         },
         {
           "path": "plugin.json",
-          "sha256": "35bfe4304e1a0627aa1fb1737c3dd0ecf91f989f2b599dab1db79818b8e1b13e",
-          "size": 857
+          "sha256": "6beaaebf802fb6bc1899610e43362ced9b3cd129d231a41a9aea941990eac082",
+          "size": 1290
         },
         {
           "path": "style.css",
@@ -202,8 +264,18 @@
     {
       "id": "convertir",
       "name": "Convertir formatos",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Pasa datos entre JSON, YAML, TOML, XML, CSV, .env y propiedades, detectando el formato de partida.",
+      "en": {
+        "name": "Convert formats",
+        "description": "Moves data between JSON, YAML, TOML, XML, CSV, .env and properties, detecting the starting format.",
+        "shots": [
+          "Convert the document from the menu",
+          "From YAML to TOML, in another tab",
+          "And from TOML to XML"
+        ],
+        "details": "Converts between JSON, YAML, TOML, XML, CSV, JSON Lines and `.env`. The starting format is detected on its own.\n\n- With text selected, it changes the selection. Without a selection, it opens the result in another tab.\n- It's in **Plugins › Convert formats**, in the right-click menu and in the command palette.\n- When converting to CSV, nested objects become columns like `customer.name`.\n\nComments are lost when converting, because not every format supports them."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "shots": [
@@ -211,10 +283,15 @@
         "De YAML a TOML, en otra pestaña",
         "Y de TOML a XML"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 8h13l-3.500-3.500M20 16H7l3.500 3.500\"/></svg>",
       "details": "Convierte entre JSON, YAML, TOML, XML, CSV, JSON Lines y `.env`. El formato de partida se detecta solo.\n\n- Con texto seleccionado, cambia la selección. Sin selección, abre el resultado en otra pestaña.\n- Está en **Plugins › Convertir formatos**, en el botón derecho y en la paleta de comandos.\n- Al pasar a CSV, los objetos anidados se convierten en columnas como `cliente.nombre`.\n\nLos comentarios se pierden al convertir, porque no todos los formatos los admiten.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "ba474e9d146fd1c037f796ca6c78c567ad89713253ac33439fc1ef7d0c4a7f50",
+          "size": 467
+        },
         {
           "path": "README.md",
           "sha256": "ce9886abef69a7c18c7294f48682ea22236de250dc74c12e38125b0012e64733",
@@ -222,8 +299,8 @@
         },
         {
           "path": "formatos.js",
-          "sha256": "dcb14a7826b8853386a189e3e89bee12aba431e2f3db0eb24bb2c5549fa6ce44",
-          "size": 163253
+          "sha256": "1746dbadc1f4ab8d7fcf189ba756f79007fd7e0ba22f0777385627f9e655eee9",
+          "size": 169616
         },
         {
           "path": "icon.svg",
@@ -232,21 +309,32 @@
         },
         {
           "path": "main.js",
-          "sha256": "668d02dbec4786b9f7a61f139f26bdf4e15ce5ba6263f0600f218f5ef6c47800",
-          "size": 3636
+          "sha256": "5c197d7bec0dd2638a6c2db63a5d08df7e256499e8fc2f1ec505acd16d90be04",
+          "size": 9557
         },
         {
           "path": "plugin.json",
-          "sha256": "56fd2dfd5e5f1880b99b8c471ee4f3517f7857dc35b98f5ca871f5c0c354f7b1",
-          "size": 388
+          "sha256": "afe8ffba7f73c4a3ce8135fb323cc4728f0dbaba86e4609c7e7531d1a08048f5",
+          "size": 692
         }
       ]
     },
     {
       "id": "csv",
       "name": "Tabla CSV",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "CSV y TSV como tabla: ordenar, filtrar por columna, editar celdas, resumir columnas y exportar.",
+      "en": {
+        "name": "CSV table",
+        "description": "CSV and TSV as a table: sort, filter by column, edit cells, summarize columns and export.",
+        "shots": [
+          "Sort by any column; numbers, as numbers",
+          "Filter each column: =Vigo, >300, 10..50…",
+          "Summary of a column with its most repeated values",
+          "Export what you see to JSON, Markdown, SQL…"
+        ],
+        "details": "Open a `.csv` or `.tsv` and press **Ctrl+Shift+V**. The separator is detected on its own. For text without an extension, use the command **View as table**.\n\n- **Sort:** click the title. Shift adds more columns to the order. It tells numbers, dates and text apart.\n- **Filter:** under each title. It takes text, `=exact`, `!without this`, `>10`, `10..20`, `2030-01-01..2030-02-01`, `/regex/`, `=` (empty) and `!` (with a value).\n- **Edit:** double-click or Enter. The change goes to the document, and Ctrl+Z undoes it.\n- **Summary:** right-click a title. Sum, average, minimum, maximum and most repeated values of what you see.\n- **Export** the filtered rows to CSV, TSV, JSON, Markdown or SQL, or apply the order to the document."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -256,10 +344,15 @@
         "Resumen de una columna con sus valores más repetidos",
         "Exporta lo que ves a JSON, Markdown, SQL…"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9.500h18M9 9.500V20M15 9.500V20M3 14.700h18\"/></svg>",
       "details": "Abre un `.csv` o `.tsv` y pulsa **Ctrl+Shift+V**. El separador se detecta solo. Para un texto sin extensión, usa el comando **Ver como tabla**.\n\n- **Ordenar:** clic en el título. Con Shift se añaden más columnas al orden. Distingue números, fechas y texto.\n- **Filtrar:** bajo cada título. Admite texto, `=exacto`, `!sin esto`, `>10`, `10..20`, `2030-01-01..2030-02-01`, `/regex/`, `=` (vacías) y `!` (con valor).\n- **Editar:** doble clic o Intro. El cambio va al documento, y Ctrl+Z lo deshace.\n- **Resumen:** botón derecho en un título. Suma, media, mínimo, máximo y valores más repetidos de lo que se ve.\n- **Exportar** lo filtrado a CSV, TSV, JSON, Markdown o SQL, o aplicar el orden al documento.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "5e0ad33227b316f21d8f8f6f32e550c452ae1fbefdd6938024a684420559ca23",
+          "size": 730
+        },
         {
           "path": "README.md",
           "sha256": "76af14d85bd9552998c6776cfd64bf0ed94b6c7e0325377b8d7fdf8e9d68b654",
@@ -272,13 +365,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "a4e1ef31b32409d9ee9b001e67918af125a1127be9e03b864a5ddf0f2afd649e",
-          "size": 17998
+          "sha256": "b2b96d5b30e27941c287b06278c5f31cb057a83477eb63f2e56ffc7e6403ce06",
+          "size": 25903
         },
         {
           "path": "plugin.json",
-          "sha256": "983b9fbfb618d7e99652cf7294ddf1bd702bf164f4a99c98241efc3fd3930324",
-          "size": 514
+          "sha256": "3f7484631460bfe76583784065bfedf1f38b38b5096a7efa25a9794a823598d2",
+          "size": 901
         },
         {
           "path": "style.css",
@@ -287,16 +380,26 @@
         },
         {
           "path": "tabla.worker.js",
-          "sha256": "8829030f66156f2c0de0e81bc99671078c592606248d05826e4c97dd8e9e6a25",
-          "size": 6876
+          "sha256": "e944d126343b085a2e1b8f23ebb59558d5819d4be7c953d34c080dafeb8dc9af",
+          "size": 15300
         }
       ]
     },
     {
       "id": "decodificador",
       "name": "Decodificador",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Reconoce y traduce al momento Base64, URL, JWT, hexadecimal, fechas Unix, escapes y más. También codifica y calcula hashes.",
+      "en": {
+        "name": "Decoder",
+        "description": "Recognizes and translates Base64, URLs, JWT, hexadecimal, Unix dates, escapes and more on the spot. It also encodes and computes hashes.",
+        "shots": [
+          "A JWT from the inside: who signs it and when it expires",
+          "Detects on its own that it's Base64 and decodes it",
+          "MD5, SHA and other hashes of a text or a file"
+        ],
+        "details": "Select some text and press **Ctrl+Alt+J**. It recognizes and translates:\n\n- Base64 (also compressed and `data:`), hexadecimal, binary and URLs\n- JWT: header, content, dates and, if you enter the key, the signature (HS256, HS384 and HS512)\n- Unix dates, UUID, HTML entities, code escapes and email headers\n\nIt also encodes and computes MD5, SHA, BLAKE3 and other hashes. With a right-click you can change the selection directly.\n\nEverything happens on your computer. The keys you type aren't stored."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -305,10 +408,15 @@
         "Detecta solo que es Base64 y lo descifra",
         "MD5, SHA y otros hashes de un texto o un archivo"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8\" cy=\"15\" r=\"4.500\"/><path d=\"M11.200 11.800L20 3M16 7l3 3M13.500 9.500l2 2\"/></svg>",
       "details": "Selecciona un texto y pulsa **Ctrl+Alt+J**. Reconoce y traduce:\n\n- Base64 (también comprimido y `data:`), hexadecimal, binario y URL\n- JWT: cabecera, contenido, fechas y, si pones la clave, la firma (HS256, HS384 y HS512)\n- Fechas Unix, UUID, entidades HTML, escapes de código y cabeceras de correo\n\nTambién codifica y calcula MD5, SHA, BLAKE3 y otros hashes. Con el botón derecho puedes cambiar la selección directamente.\n\nTodo ocurre en tu equipo. Las claves que escribas no se guardan.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "149080ab75bda9d73cdf93beff50d8058a93fbfe5f5bba3b22f0bd25cbcf17f2",
+          "size": 499
+        },
         {
           "path": "README.md",
           "sha256": "b5e97bba791df49309ccf99666b29740eef8c69d015aa3c268b91383fe2ecbd7",
@@ -321,13 +429,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "0ead914b9627af2b620b8b2fadaad53a1bdd86e22090a663da9708930696ee36",
-          "size": 14529
+          "sha256": "32cca32e4f0734a07df1bef9b65173ef9889497acbd9e6b35a547ca4c34a6385",
+          "size": 22965
         },
         {
           "path": "plugin.json",
-          "sha256": "7a68eec8a50ae37527daef408d508123599d3f7a109e50d5088bbc3150c869a2",
-          "size": 493
+          "sha256": "2631bd2f1597359583da7b30f7791273e1f9334f6181e1a54dc25a0f80b0a2f1",
+          "size": 890
         },
         {
           "path": "style.css",
@@ -339,8 +447,18 @@
     {
       "id": "depurador",
       "name": "Depurador",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Puntos de interrupción, paso a paso, variables y consola para Node, Python, C, C++, Rust, C# y Go.",
+      "en": {
+        "name": "Debugger",
+        "description": "Breakpoints, step by step, variables and console for Node, Python, C, C++, Rust, C# and Go.",
+        "shots": [
+          "Stopped at a breakpoint: variables and call stack",
+          "Try expressions while the program is stopped",
+          "Step into functions one by one"
+        ],
+        "details": "Stop the program wherever you want and see what's going on.\n\n- **Breakpoints:** click to the left of the line numbers. With a right-click, make it stop only if something is true, or write to the console without stopping.\n- **Step by step**, call stack, variables you can expand and change, and watched expressions.\n- **Hover** over a variable to see its value.\n- **Console** to evaluate anything while the program is stopped.\n\n| Language | What you need |\n| --- | --- |\n| Node (JavaScript and TypeScript) | Node. Nothing is downloaded |\n| Python | Python 3. It uses the project's virtual environment and installs `debugpy` if it's missing |\n| C, C++ and Rust | CodeLLDB is downloaded. In Rust, compile your project first |\n| C# | The .NET SDK. netcoredbg is downloaded |\n| Go | Go. Delve is downloaded |\n\nIt also understands the configurations in `.vscode/launch.json`.\n\n`Ctrl+F5` debug or continue, `Ctrl+F9` breakpoint, `Ctrl+F10` step over, `Ctrl+F11` step into, `Ctrl+Shift+F11` step out, `Ctrl+Shift+F5` stop. Change them in Preferences › Shortcuts."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -357,10 +475,15 @@
           "size": 2994611
         }
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"8\" width=\"8\" height=\"12\" rx=\"4\"/><path d=\"M9 8a3 3 0 0 1 6 0M12 12v8M3.500 13H8M16 13h4.500M5 6.500L8.500 10M19 6.500L15.500 10M5 20l3.500-3M19 20l-3.500-3\"/></svg>",
       "details": "Para el programa donde quieras y mira qué está pasando.\n\n- **Puntos de interrupción:** clic a la izquierda de los números de línea. Con el botón derecho, que pare solo si se cumple algo, o que escriba en la consola sin parar.\n- **Paso a paso**, pila de llamadas, variables que se despliegan y se pueden cambiar, y expresiones observadas.\n- **Pasa el ratón** por una variable para ver su valor.\n- **Consola** para evaluar lo que quieras con el programa parado.\n\n| Lenguaje | Qué hace falta |\n| --- | --- |\n| Node (JavaScript y TypeScript) | Node. No se descarga nada |\n| Python | Python 3. Usa el entorno virtual del proyecto e instala `debugpy` si falta |\n| C, C++ y Rust | Se descarga CodeLLDB. En Rust, compila tu proyecto antes |\n| C# | El SDK de .NET. Se descarga netcoredbg |\n| Go | Go. Se descarga Delve |\n\nTambién entiende las configuraciones de `.vscode/launch.json`.\n\n`Ctrl+F5` depurar o continuar, `Ctrl+F9` punto, `Ctrl+F10` siguiente, `Ctrl+F11` entrar, `Ctrl+Shift+F11` salir, `Ctrl+Shift+F5` parar. Se cambian en Preferencias › Atajos.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "c382c41c12b3376ed94d4c2d779c5ee1944d9826a0f1fdd13c4c826ffe4f5ab8",
+          "size": 1057
+        },
         {
           "path": "README.md",
           "sha256": "a8054d0c69fa42eebcb84423782068409d6026e41b3b5addeb7d8cd4d0c49da7",
@@ -373,13 +496,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "0c492d12805c4e0e66327427dbd862443a89c78e4433cd4214f1a0e314f71c06",
-          "size": 53462
+          "sha256": "ad809d5d19905354b8963c33609dff255fb8a82bb7f544b92e9faa191ad75977",
+          "size": 64955
         },
         {
           "path": "plugin.json",
-          "sha256": "368005ce4ed6bc50b0bd62e17cc31c261e7d4b8eaa46c6eb963090d7f60d5b67",
-          "size": 722
+          "sha256": "a4a61d774cbf785e94f32e72834543f1f984c8da623a723ddc13a6e3e1ab1aba",
+          "size": 1048
         },
         {
           "path": "style.css",
@@ -391,8 +514,21 @@
     {
       "id": "git",
       "name": "Git",
-      "version": "1.2.0",
-      "description": "Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, reordenar commits y conflictos sin salir del editor.",
+      "version": "1.4.0",
+      "description": "Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, reordenar commits, conflictos y pull requests de GitHub sin salir del editor.",
+      "en": {
+        "name": "Git",
+        "description": "Changes panel, interactive branch graph, inline authorship, changed blocks, commit reordering, conflicts and GitHub pull requests without leaving the editor.",
+        "shots": [
+          "Your changes at the side, and the touched lines marked in the margin",
+          "The history with all its branches",
+          "Drop one branch on another to merge them",
+          "Reorder, join or change the message of your commits",
+          "The whole conversation without leaving the editor",
+          "Comment on a line and keep it for your review"
+        ],
+        "details": "## What it adds\n\n- **Git panel** in the sidebar: stage files, commit, push, pull, branches and saved changes.\n- **History with a graph** of the repository, of a file or of the selected lines. From each commit you can create branches, revert, combine or compare.\n- **Changed blocks** next to the line numbers: click to see what was there, revert just that block or stage it.\n- **Author of each line**, only on the current one or on all of them.\n- **Conflicts** with buttons to choose one version, the other or both.\n- **GitHub pull requests**, in the same panel: the ones waiting for your review, yours and the rest. Comment on lines, approve, request changes, merge or create one from your branch. GitHub Enterprise works too.\n- Status colors in the explorer and the current branch in the status bar.\n\nFor pull requests you connect your account once: the one Git pushes with, or a token. It's kept in the Windows credential store.\n\nIt uses the Git you already have, with your configuration and your credentials. If you have none, installing the plugin downloads MinGit (the official reduced edition of Git for Windows) next to WetNotes."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -403,22 +539,35 @@
           "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
           "size": 52686313,
           "unless": "git"
+        },
+        {
+          "name": "puente",
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.0.0/puente-1.0.0-windows-x64.zip",
+          "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
+          "size": 2994611
         }
       ],
       "shots": [
         "Tus cambios al lado, y las líneas tocadas marcadas en el margen",
         "El historial con todas sus ramas",
         "Suelta una rama sobre otra para unirlas",
-        "Reordena, une o cambia el mensaje de los commits"
+        "Reordena, une o cambia el mensaje de los commits",
+        "La conversación completa sin salir del editor",
+        "Comenta una línea y guárdalo para tu revisión"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"18\" cy=\"8\" r=\"2\"/><path d=\"M6 7v10M18 10c0 4-5 4-9 5.5\"/></svg>",
-      "details": "## Qué añade\n\n- **Panel de Git** en el lateral: preparar archivos, hacer commit, subir, bajar, ramas y cambios guardados.\n- **Historial con grafo** del repositorio, de un archivo o de las líneas seleccionadas. Desde cada commit puedes crear ramas, revertir, combinar o comparar.\n- **Bloques cambiados** junto a los números de línea: haz clic para ver lo que había, revertir solo ese bloque o prepararlo.\n- **Autor de cada línea**, solo en la actual o en todas.\n- **Conflictos** con botones para elegir una versión, la otra o ambas.\n- Colores de estado en el explorador y rama actual en la barra de estado.\n\nUsa el Git que ya tengas, con tu configuración y tus credenciales. Si no tienes ninguno, al instalar el plugin se descarga MinGit (la edición reducida oficial de Git para Windows) junto a WetNotes.",
+      "details": "## Qué añade\n\n- **Panel de Git** en el lateral: preparar archivos, hacer commit, subir, bajar, ramas y cambios guardados.\n- **Historial con grafo** del repositorio, de un archivo o de las líneas seleccionadas. Desde cada commit puedes crear ramas, revertir, combinar o comparar.\n- **Bloques cambiados** junto a los números de línea: haz clic para ver lo que había, revertir solo ese bloque o prepararlo.\n- **Autor de cada línea**, solo en la actual o en todas.\n- **Conflictos** con botones para elegir una versión, la otra o ambas.\n- **Pull requests de GitHub**, en el mismo panel: los que esperan tu revisión, los tuyos y el resto. Comenta líneas, aprueba, pide cambios, une o crea uno de tu rama. También con GitHub Enterprise.\n- Colores de estado en el explorador y rama actual en la barra de estado.\n\nPara los pull requests hay que conectar la cuenta una vez: la misma con la que Git sube tus cambios, o un token. Se guarda en el almacén de contraseñas de Windows.\n\nUsa el Git que ya tengas, con tu configuración y tus credenciales. Si no tienes ninguno, al instalar el plugin se descarga MinGit (la edición reducida oficial de Git para Windows) junto a WetNotes.",
       "files": [
         {
+          "path": "README.en.md",
+          "sha256": "e375cd807f8e47d40d58a4c2480170477f80b92943c76d9cf3897245cac79915",
+          "size": 1137
+        },
+        {
           "path": "README.md",
-          "sha256": "4eb2cf1c4ad04a2434b39cfaf6e67e9c8d07cacd7d417e5228a268d91d8bd74e",
-          "size": 815
+          "sha256": "feef7a8676cbc68589a2587a73727e0c5d98eee1f1665f5f2f7e577b89d6feb2",
+          "size": 1183
         },
         {
           "path": "icon.svg",
@@ -427,26 +576,36 @@
         },
         {
           "path": "main.js",
-          "sha256": "b5e1888df7f56873d519eb727a36916f078abb6288085d080d0e604947d53df1",
-          "size": 88857
+          "sha256": "899de839034cf8ba44c973ad2096b0489555f9f8340e803ffad6ba22e310f429",
+          "size": 154302
         },
         {
           "path": "plugin.json",
-          "sha256": "3678b7b1c2221f66595e3fc9965a0c312728586fca64cd153dafeb4bdd6fcaee",
-          "size": 836
+          "sha256": "858dc9c46d31796964cdcb1ac9f6b994e8b49bff3b71ea04d740277cdf0ee0bc",
+          "size": 1813
         },
         {
           "path": "style.css",
-          "sha256": "0aabba9244f75cc789a2d135c73ed2043cd184793f31f288c5600bcbc2ea39a8",
-          "size": 7206
+          "sha256": "7f7697ecc66d24cbcb379a27c4c8183849cd124fddb7397cc1bacf96088edb96",
+          "size": 11215
         }
       ]
     },
     {
       "id": "gramaticas",
       "name": "Más gramáticas",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Colores precisos y selección por funciones para Dart, Elixir, Zig, Solidity, OCaml y Objective-C.",
+      "en": {
+        "name": "More grammars",
+        "description": "Precise colors and selection by function for Dart, Elixir, Zig, Solidity, OCaml and Objective-C.",
+        "shots": [
+          "Zig, and selecting the whole function with a shortcut",
+          "Elixir",
+          "Solidity"
+        ],
+        "details": "WetNotes already includes the most used grammars. This plugin adds **Dart, Elixir, Zig, Solidity, OCaml** and **Objective-C**: more precise colors, folding and commands like “Select this whole function”.\n\nZig, Elixir and Solidity also appear as new languages, and their files are recognized on their own."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "shots": [
@@ -458,6 +617,11 @@
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><circle cx=\"6\" cy=\"18\" r=\"2\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/><path d=\"M12 7v4M12 11L6 16M12 11l6 5\"/></svg>",
       "details": "WetNotes ya trae las gramáticas más usadas. Este plugin añade **Dart, Elixir, Zig, Solidity, OCaml** y **Objective-C**: colores más precisos, plegado y órdenes como «Seleccionar toda esta función».\n\nZig, Elixir y Solidity aparecen además como lenguajes nuevos, y sus archivos se reconocen solos.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "de950d84231bad6a0f01c1a1b74891980b60d43d649189be28a4f4b5515f48d8",
+          "size": 309
+        },
         {
           "path": "README.md",
           "sha256": "593541db9998e5cb462176bff68ac288c19eafd3ee8ef0cc99033343967bdf60",
@@ -495,8 +659,8 @@
         },
         {
           "path": "plugin.json",
-          "sha256": "ae6f6fb752de73c3f748e12c486e7a3a0edc5cd75f208e9bd99090250d6de1eb",
-          "size": 367
+          "sha256": "79d9b40024007e9c7a7b035ab84a7e0aa47539482b4d85986f10cd5f79b5f87c",
+          "size": 647
         },
         {
           "path": "solidity.wasm",
@@ -513,8 +677,18 @@
     {
       "id": "hex",
       "name": "Hexadecimal",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Ve y cambia cualquier archivo byte a byte, de cualquier tamaño, con búsqueda, inspector de valores y deshacer.",
+      "en": {
+        "name": "Hexadecimal",
+        "description": "View and change any file byte by byte, of any size, with search, a value inspector and undo.",
+        "shots": [
+          "Each byte, and its value as a number, date or text",
+          "Search text or single bytes",
+          "Type over it; what has changed is marked"
+        ],
+        "details": "Binary files open here on their own. Any other one, with right-click › **Open as hexadecimal**.\n\n- It only reads what you see: it doesn't matter if the file takes up several gigabytes.\n- Type over it in hexadecimal or in text (Tab switches sides). `Insert` switches between overwriting and inserting.\n- Search text or bytes (`0x4D 5A`). `Ctrl+G` goes to a position: `1024`, `0x400`, `+100` or `50%`.\n- The inspector translates what's under the cursor into numbers, decimals, dates and text.\n- Ctrl+Z, Ctrl+Y and Ctrl+S work as always. When saving, a copy is written and swapped in one go."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -523,10 +697,15 @@
         "Busca texto o bytes sueltos",
         "Escribe encima; lo cambiado queda marcado"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2.500l8.200 4.750v9.500L12 21.500l-8.200-4.750v-9.500z\"/><path d=\"M9 9v6M9 12h6M15 9v6\"/></svg>",
       "details": "Los archivos binarios se abren aquí solos. Cualquier otro, con botón derecho › **Abrir en hexadecimal**.\n\n- Solo lee lo que se ve: da igual que el archivo ocupe varios gigas.\n- Escribe encima en hexadecimal o en texto (Tab cambia de lado). `Insert` alterna entre sobrescribir e insertar.\n- Busca texto o bytes (`0x4D 5A`). `Ctrl+G` va a una posición: `1024`, `0x400`, `+100` o `50%`.\n- El inspector traduce lo que hay bajo el cursor a números, decimales, fechas y texto.\n- Ctrl+Z, Ctrl+Y y Ctrl+S funcionan como siempre. Al guardar, se escribe una copia y se cambia de una vez.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "135477919a47622ba5793d83b6f8564f2693a3b0e7d3d852b63a14ce2f4e6b4f",
+          "size": 591
+        },
         {
           "path": "README.md",
           "sha256": "3af7a3f1da5d0e0fe51468452fe919afbf6bc940bb47090345c72c0bfcf9c772",
@@ -539,13 +718,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "ee42f696e4a9b1446cdb7eeed7e3126a6e7457d5dfa983300ba99fc141d433aa",
-          "size": 21311
+          "sha256": "6630f502edc9a4f0da9c7cc52dd019fcfc6eabb426dcd74f8ba5e03ec8144109",
+          "size": 29524
         },
         {
           "path": "plugin.json",
-          "sha256": "af0dceaa04a5706ee4e526dd6aee62c145f18bdeadb8aeaece512e43f4e4a5c2",
-          "size": 446
+          "sha256": "9299b37a44dbe6a1075f62c19d6f8b2408d19567061c64310a5f36716d62eb5b",
+          "size": 770
         },
         {
           "path": "style.css",
@@ -557,8 +736,19 @@
     {
       "id": "ia",
       "name": "Asistente de IA",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "description": "Chat, cambios en el código y autocompletado con el modelo que elijas: Ollama, llama.cpp o LM Studio en tu equipo, o cualquier API.",
+      "en": {
+        "name": "AI assistant",
+        "description": "Chat, code changes and autocomplete with the model you choose: Ollama, llama.cpp or LM Studio on your computer, or any API.",
+        "shots": [
+          "Ask about what you have selected",
+          "Ask for a change in your own words",
+          "See it in place and decide whether to accept it",
+          "The model you want, on your computer or elsewhere"
+        ],
+        "details": "Use the model you choose. WetNotes includes none, recommends none and sends no statistics to anyone.\n\n**On your computer:** Ollama, llama.cpp and LM Studio. **Search my computer** finds them on its own, and what you ask doesn't leave it.\n\n**Over the internet:** Anthropic, OpenAI, Google, Mistral, OpenRouter or any service compatible with OpenAI. The key goes to the Windows credential store.\n\n- **Chat** in the sidebar (`Ctrl+Alt+Q`), with the selection or the file attached if you want.\n- **Ask for a change** (`Ctrl+Alt+I`): it writes over your text and you accept or discard it.\n- **Changes to the file:** ask for them in the chat. It shows them to you and touches nothing until you press **Apply**.\n- **Instructions:** edit what the model reads before every conversation. It always replies in the language you write in.\n- **Actions:** explain, find errors, document, simplify, correct the writing, translate… and your own.\n- **Commit message** from your changes.\n- **Complete as you type:** off until you turn it on. It never works in key files, like `.env`.\n\nSomething is only sent when you ask for it. Conversations are stored on this computer."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -576,14 +766,19 @@
           "size": 2994611
         }
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 14.500a2 2 0 0 1-2 2H9l-4.500 4V6.500a2 2 0 0 1 2-2H12\"/><path d=\"M18 2.500l1.200 3.300L22.500 7l-3.300 1.200L18 11.500l-1.200-3.300L13.500 7l3.300-1.200z\"/></svg>",
-      "details": "Usa el modelo que tú elijas. WetNotes no trae ninguno, no recomienda ninguno y no envía estadísticas a nadie.\n\n**En tu equipo:** Ollama, llama.cpp y LM Studio. **Buscar en mi equipo** los encuentra solos, y lo que preguntas no sale de él.\n\n**Por internet:** Anthropic, OpenAI, Google, Mistral, OpenRouter o cualquier servicio compatible con OpenAI. La clave va al almacén de contraseñas de Windows.\n\n- **Chat** en el lateral (`Ctrl+Alt+Q`), con la selección o el archivo adjuntos si quieres.\n- **Pedir un cambio** (`Ctrl+Alt+I`): escribe sobre tu texto y tú aceptas o descartas.\n- **Acciones:** explicar, buscar errores, documentar, simplificar, corregir la redacción, traducir… y las tuyas.\n- **Mensaje del commit** a partir de tus cambios.\n- **Completar mientras escribes:** apagado hasta que lo actives. Nunca funciona en archivos de claves, como `.env`.\n\nSolo se envía algo cuando lo pides. Las conversaciones se guardan en este equipo.",
+      "details": "Usa el modelo que tú elijas. WetNotes no trae ninguno, no recomienda ninguno y no envía estadísticas a nadie.\n\n**En tu equipo:** Ollama, llama.cpp y LM Studio. **Buscar en mi equipo** los encuentra solos, y lo que preguntas no sale de él.\n\n**Por internet:** Anthropic, OpenAI, Google, Mistral, OpenRouter o cualquier servicio compatible con OpenAI. La clave va al almacén de contraseñas de Windows.\n\n- **Chat** en el lateral (`Ctrl+Alt+Q`), con la selección o el archivo adjuntos si quieres.\n- **Pedir un cambio** (`Ctrl+Alt+I`): escribe sobre tu texto y tú aceptas o descartas.\n- **Cambios en el archivo:** pídeselos en el chat. Te los enseña y no toca nada hasta que pulsas **Aplicar**.\n- **Instrucciones:** edita lo que el modelo lee antes de cada conversación. Siempre responde en el idioma en que le escribes.\n- **Acciones:** explicar, buscar errores, documentar, simplificar, corregir la redacción, traducir… y las tuyas.\n- **Mensaje del commit** a partir de tus cambios.\n- **Completar mientras escribes:** apagado hasta que lo actives. Nunca funciona en archivos de claves, como `.env`.\n\nSolo se envía algo cuando lo pides. Las conversaciones se guardan en este equipo.",
       "files": [
         {
+          "path": "README.en.md",
+          "sha256": "dc9344f75aae7359329bce839a0c6cfe5704866fabc11cffef07c8bcde5f650f",
+          "size": 1155
+        },
+        {
           "path": "README.md",
-          "sha256": "aabe289fe0cf65d245066d95affd1f5425cfdaf93e4310f3d162c61f7f406c70",
-          "size": 953
+          "sha256": "a434078cf20ff2e30e5adfbfb231a3daf5461bb90095834cf7f6bd855f93ea54",
+          "size": 1192
         },
         {
           "path": "icon.svg",
@@ -592,29 +787,39 @@
         },
         {
           "path": "main.js",
-          "sha256": "5b7383d0e1ad4b5f339830f457624bbc59c1d87b96e25612cda47799cbe37c69",
-          "size": 41790
+          "sha256": "240d698a5d14af25e4c53ca2660241d3124a07ad3350e7b4fd43ac4531aa6298",
+          "size": 68798
         },
         {
           "path": "plugin.json",
-          "sha256": "16e79e5a3849b2424644fd0d7ec7386003101721503ce6336cce45ce25b8e7cf",
-          "size": 798
+          "sha256": "1a80c6f353f7bfe60ff35928941add1c6df5c95484eed37ac06f0488c74ba14d",
+          "size": 1209
         },
         {
           "path": "style.css",
-          "sha256": "704202d32ebe57b4b6847a4654ee786c3df2f845cbfe2c55e97cdbadd2d8b968",
-          "size": 2052
+          "sha256": "1fa5b673c292585062bebfc5c9d2c23d25207976060699d44ece828753b037a1",
+          "size": 3385
         }
       ]
     },
     {
       "id": "insertar",
       "name": "Insertar",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "Inserta identificadores UUID, fechas en varios formatos y texto de relleno en el cursor.",
+      "en": {
+        "name": "Insert",
+        "description": "Inserts UUIDs, dates in several formats and filler text at the cursor.",
+        "shots": [
+          "Today's date in the format you choose",
+          "Filler text, with as many paragraphs as you ask for",
+          "The result, at the cursor"
+        ],
+        "details": "Commands for the palette (`Ctrl+Shift+P`) and the Plugins menu:\n\n- **Insert a UUID** or **several UUIDs**, one per line.\n- **Insert date**: choose the format by seeing the result, including ISO 8601 in UTC and seconds since 1970.\n- **Insert filler text**, with as many paragraphs as you want.\n\nWith several cursors, it writes at all of them."
+      },
       "author": "WetNotes",
       "main": "main.lua",
-      "minApp": "0.2.0",
+      "minApp": "0.5.0",
       "shots": [
         "Fecha de hoy en el formato que elijas",
         "Texto de relleno, con los párrafos que pidas",
@@ -623,6 +828,11 @@
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-2M12 8v8M8.5 12h7\"/></svg>",
       "details": "Comandos para la paleta (`Ctrl+Shift+P`) y el menú Plugins:\n\n- **Insertar un UUID** o **varios UUID**, uno por línea.\n- **Insertar fecha**: eliges el formato viendo el resultado, incluidos ISO 8601 en UTC y segundos desde 1970.\n- **Insertar texto de relleno**, con los párrafos que quieras.\n\nCon varios cursores, escribe en todos.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "9c5ecce37859f9ad37bd4fb08691d042809c3c1d4ec7f509c46ab5201402d72e",
+          "size": 342
+        },
         {
           "path": "README.md",
           "sha256": "00520162fcf9ab1c7cf978bfc3ed6317c9e549445ba5999103f12d1d8c913c0e",
@@ -635,21 +845,32 @@
         },
         {
           "path": "main.lua",
-          "sha256": "7eb0259242ff96d82c291532593b862f77e585a65f3ae33e3f8e499e04fb7a87",
-          "size": 2209
+          "sha256": "e5b419db5a922d56b1cc8678227e147578b75d7d116d8b1907edee105e2f810c",
+          "size": 2951
         },
         {
           "path": "plugin.json",
-          "sha256": "7edeeb050d83b35abf695dffd01f1d03fab921357d3942f5c8c309f30bf80544",
-          "size": 392
+          "sha256": "831f7db4c3af21ebe188f1230ee9378ddd745bbe41eefe5457445611a46631c9",
+          "size": 685
         }
       ]
     },
     {
       "id": "lenguajes",
       "name": "Lenguajes",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Instala con un clic servidores, formateadores y analizadores para más de 25 lenguajes: Prettier, Ruff, clangd, rust-analyzer, ShellCheck…",
+      "en": {
+        "name": "Languages",
+        "description": "Install servers, formatters and analyzers for more than 25 languages with a click: Prettier, Ruff, clangd, rust-analyzer, ShellCheck…",
+        "shots": [
+          "A TypeScript file without formatting",
+          "The same one with Prettier, which is already included",
+          "Servers, formatters and analysis for each language",
+          "It also tidies SQL"
+        ],
+        "details": "Everything each language needs, on one screen: **Plugins › Languages**.\n\n- **Servers** for Rust, Go, C, C++, C#, Java, Lua, Zig, PHP, Bash, YAML, Dockerfile, LaTeX, Clojure, Protocol Buffers and more.\n- **Formatting:** Prettier and SQL are built in and don't need Node. Ruff, Black, clang-format, rustfmt, gofmt, shfmt, StyLua… are used if you have them or downloaded. It respects your project's `.prettierrc`.\n- **Analysis:** Ruff, ShellCheck, Hadolint, actionlint, golangci-lint and your project's ESLint, with one-click fixes.\n- **On save:** turn it on for each language.\n- **Your own:** add any program that reads and writes through the console.\n\nWhat's downloaded comes from each project's official page on GitHub, and its fingerprint is checked before using it."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -659,10 +880,15 @@
         "Servidores, formateadores y análisis de cada lenguaje",
         "También ordena SQL"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 6l-5 6 5 6M16 6l5 6-5 6M13.500 4l-3 16\"/></svg>",
       "details": "Todo lo que necesita cada lenguaje, en una pantalla: **Plugins › Lenguajes**.\n\n- **Servidores** de Rust, Go, C, C++, C#, Java, Lua, Zig, PHP, Bash, YAML, Dockerfile, LaTeX, Clojure, Protocol Buffers y más.\n- **Formato:** Prettier y SQL vienen dentro y no necesitan Node. Ruff, Black, clang-format, rustfmt, gofmt, shfmt, StyLua… se usan si los tienes o se descargan. Respeta el `.prettierrc` de tu proyecto.\n- **Análisis:** Ruff, ShellCheck, Hadolint, actionlint, golangci-lint y el ESLint de tu proyecto, con arreglos de un clic.\n- **Al guardar:** actívalo por lenguaje.\n- **Los tuyos:** añade cualquier programa que lea y escriba por la consola.\n\nLo que se descarga viene de la página oficial de cada proyecto en GitHub y se comprueba su huella antes de usarlo.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "5939fe9c1112a171dd6e58b0f1d76886f201ee55d180cd5bb4cd5cd3be02a845",
+          "size": 772
+        },
         {
           "path": "README.md",
           "sha256": "26804254f2866a91d0668e982b105359e37d07b73b576d2c5ff5a55a29329c1e",
@@ -675,13 +901,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "6bfb45c4876d18f0cf0454ab06fa8ddb0fd5f392e542034d446fdd577ec271db",
-          "size": 30581
+          "sha256": "a655cbde0c0047deb40829c1888dc2082baa902813bc3494b6edbb62044928cd",
+          "size": 39976
         },
         {
           "path": "plugin.json",
-          "sha256": "2f55e434f6a6b7ac2f86a9cb84789e253ecc84ae3545160b33e35810d5cdfca2",
-          "size": 519
+          "sha256": "728ad337cca99d807c16ce0f21fb5cae714c756e17fededc9b8d3a26aadd5db7",
+          "size": 934
         },
         {
           "path": "prettier.js",
@@ -703,8 +929,18 @@
     {
       "id": "mermaid",
       "name": "Mermaid",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Dibuja los diagramas Mermaid de tus notas en Markdown y los archivos .mmd, con zoom y exportación.",
+      "en": {
+        "name": "Mermaid",
+        "description": "Draws the Mermaid diagrams in your Markdown notes and .mmd files, with zoom and export.",
+        "shots": [
+          "Markdown diagrams, in the preview",
+          "Large, with zoom, to copy or save as an image",
+          "An .mmd file with a Gantt calendar"
+        ],
+        "details": "Draws `mermaid` code blocks in the Markdown preview and `.mmd` files, with the theme's colors.\n\n- **Plugins › Mermaid › Insert** adds an example of each type: flow, sequence, classes, states, Gantt…\n- With the cursor inside a block, right-click › **View diagram in large**.\n- In the large view: wheel to zoom, drag to move, `0` to fit. You can save it as SVG or PNG.\n\nEverything is drawn on your computer. Nothing goes out to the network."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -713,10 +949,15 @@
         "En grande, con zoom, para copiar o guardar como imagen",
         "Un archivo .mmd con un calendario de Gantt"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"3\" width=\"8\" height=\"5\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/><path d=\"M12 8v4M6.500 16v-2.500a1.500 1.500 0 0 1 1.500-1.500h8a1.500 1.500 0 0 1 1.500 1.500V16\"/></svg>",
       "details": "Dibuja los bloques de código `mermaid` en la vista previa de Markdown y los archivos `.mmd`, con los colores del tema.\n\n- **Plugins › Mermaid › Insertar** pone un ejemplo de cada tipo: flujo, secuencia, clases, estados, Gantt…\n- Con el cursor dentro de un bloque, botón derecho › **Ver diagrama en grande**.\n- En la vista grande: rueda para acercar, arrastrar para mover, `0` para ajustar. Se puede guardar en SVG o PNG.\n\nTodo se dibuja en tu equipo. Nada sale a la red.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "c218b072fa503e0253fb321bc1dd351cc1b7b27da4f3d0c4c6fee3abe0c34d3b",
+          "size": 447
+        },
         {
           "path": "README.md",
           "sha256": "7ef7fa32eeb1cd71d2b71c0dd55918709e18780aceebd8231255156c30fd6589",
@@ -734,13 +975,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "6eeca2ea39ebdecac6e5244679e8e469725224951986c3747efb2077c4eb5ed1",
-          "size": 10902
+          "sha256": "383d23aeaacee748cc922529c4cc790e4c6937cdb522e2051a0995ad11e932b4",
+          "size": 18758
         },
         {
           "path": "plugin.json",
-          "sha256": "940a208e7139b8c1694404819c785d86e09262eabf161a95854603f9fb308109",
-          "size": 457
+          "sha256": "7ddea1fc8d801177dd0730df5ef03ece3358fc3974f82884e88c91179d799b2d",
+          "size": 767
         },
         {
           "path": "style.css",
@@ -752,8 +993,18 @@
     {
       "id": "notas",
       "name": "Notas enlazadas",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Enlaces [[así]] entre tus notas en Markdown, con menciones, etiquetas, notas del día, mapa y estadísticas de lectura.",
+      "en": {
+        "name": "Linked notes",
+        "description": "[[Like this]] links between your Markdown notes, with mentions, tags, daily note, map and reading statistics.",
+        "shots": [
+          "Who links to this note, and its reading data",
+          "The map of your notes",
+          "Type [[ and choose which note to link"
+        ],
+        "details": "Turns a folder of Markdown files into a linked notebook. They're normal files: you can open them with any program, and it's compatible with an Obsidian folder.\n\n- Type `[[` and choose a note. `[[Note#Section]]` and `[[Note|other text]]` work too.\n- **Ctrl+click** opens the link. If the note doesn't exist, it's created.\n- The sidebar shows **who links** to the open note, who mentions it without linking and its links.\n- **Map** of all your notes, which you can move and zoom with the mouse.\n- **Today's note** with `Ctrl+Alt+D`, with your template. `{date}`, `{date:DD/MM/YYYY}`, `{time}` and `{title}` are filled in.\n- **Tags** `#likethis`, also the ones in the file's header.\n- **Renaming** a note updates the links in the others.\n- **Reading:** words, time to read it and to say it, difficulty, words per section and goal."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -762,10 +1013,15 @@
         "El mapa de tus notas",
         "Escribe [[ y elige a qué nota enlazar"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"7\" r=\"2.500\"/><circle cx=\"18\" cy=\"5.500\" r=\"2\"/><circle cx=\"15\" cy=\"18\" r=\"3\"/><path d=\"M8.500 6.800l7.500-1M7.500 9l5.500 6.500M17.500 7.500l-1.700 7.500\"/></svg>",
       "details": "Convierte una carpeta de archivos Markdown en un cuaderno enlazado. Son archivos normales: puedes abrirlos con cualquier programa, y es compatible con una carpeta de Obsidian.\n\n- Escribe `[[` y elige una nota. `[[Nota#Apartado]]` y `[[Nota|otro texto]]` también valen.\n- **Ctrl+clic** abre el enlace. Si la nota no existe, se crea.\n- El lateral enseña **quién enlaza** con la nota abierta, quién la menciona sin enlazarla y sus enlaces.\n- **Mapa** de todas las notas, que se mueve y se acerca con el ratón.\n- **Nota de hoy** con `Ctrl+Alt+D`, con tu plantilla.\n- **Etiquetas** `#así`, también las de la cabecera del archivo.\n- **Cambiar el nombre** de una nota actualiza los enlaces de las demás.\n- **Lectura:** palabras, tiempo de leerlo y de decirlo, dificultad, palabras por apartado y objetivo.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "05981033152b92bc0874dd41bb37d5d29610f80506d6c59d3b507fe2c1798969",
+          "size": 828
+        },
         {
           "path": "README.md",
           "sha256": "7057780bac15ef7bdd2a59311ffda1b85359a4ab90624a423a0458dd241a4ae8",
@@ -778,13 +1034,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "ad35b957e0ca943fc56a23c9eb3c008c18f09ed4c6d8f5044468cd6eab4736a2",
-          "size": 34380
+          "sha256": "e66b91face63968de2d14fab881edb8cf1afb2247a37905e55534252441c9886",
+          "size": 43942
         },
         {
           "path": "plugin.json",
-          "sha256": "bfadd4639b428a0cd7cb691594e92a06c4e67f67be990bc292fe0e5ceee03622",
-          "size": 448
+          "sha256": "e6533625d7c176d28bd6839a4c2814c657a6deca7297a85d60a7d0757004dd41",
+          "size": 775
         },
         {
           "path": "style.css",
@@ -796,8 +1052,18 @@
     {
       "id": "ortografia",
       "name": "Ortografía",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Corrige español e inglés sin conexión mientras escribes, también en los comentarios del código. Gramática con LanguageTool, si quieres.",
+      "en": {
+        "name": "Spelling",
+        "description": "Corrects Spanish and English offline as you type, also in code comments. Grammar with LanguageTool, if you want it.",
+        "shots": [
+          "Mistakes marked as you type, offline",
+          "Suggestions, or add the word to your dictionary",
+          "In English too; it detects the language on its own"
+        ],
+        "details": "Underlines mistakes as you type, in **Spanish** and **English**. The dictionaries are built in and nothing leaves your computer.\n\n- Hover over an underlined word to see suggestions, add it to your dictionary or ignore it. With the keyboard, `Alt+F7`.\n- In Markdown it skips code and links. In programming languages, it checks only the comments.\n- It also flags repeated words, extra spaces and a missing `¿` or `¡`.\n- **Grammar:** “Check the grammar” uses LanguageTool, only when you ask for it. You can use your own server or the public one, which receives the text.\n\nThe Spanish dictionary is LibreOffice's. The licenses are in `LICENCIAS.md`."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -814,7 +1080,7 @@
           "size": 2994611
         }
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 15L8.500 4 13 15M5.600 11.200h5.800\"/><path d=\"M12.500 18.500l3 3 6-7\"/></svg>",
       "details": "Subraya las faltas mientras escribes, en **español** y en **inglés**. Los diccionarios vienen dentro y nada sale de tu equipo.\n\n- Pasa el ratón por una palabra subrayada para ver sugerencias, añadirla a tu diccionario o ignorarla. Con el teclado, `Alt+F7`.\n- En Markdown se salta el código y los enlaces. En los lenguajes de programación, revisa solo los comentarios.\n- También avisa de palabras repetidas, espacios de más y del `¿` o `¡` que falta.\n- **Gramática:** «Revisar la gramática» usa LanguageTool, solo cuando lo pides. Puedes usar tu propio servidor o el público, que recibe el texto.\n\nEl diccionario español es el de LibreOffice. Las licencias están en `LICENCIAS.md`.",
       "files": [
@@ -822,6 +1088,11 @@
           "path": "LICENCIAS.md",
           "sha256": "94e0488831b9f5a931894eef12676205b3411fb890289a2c291af4dd34e561a2",
           "size": 19644
+        },
+        {
+          "path": "README.en.md",
+          "sha256": "93f687fd46f528c1d624759697cd0358cf6b0d275b0de0741f3a4de1064f55b0",
+          "size": 652
         },
         {
           "path": "README.md",
@@ -860,13 +1131,13 @@
         },
         {
           "path": "main.js",
-          "sha256": "d3f1e547faec5f27ccc17ab913c47215af95d5819e84e90b4dc120bc40f20a2f",
-          "size": 20019
+          "sha256": "6abbf44e93968965027a0a0ddb392269273b1013574aae315344f94011872202",
+          "size": 28563
         },
         {
           "path": "plugin.json",
-          "sha256": "5cfb998bacef11fe76563b1147dbf252ba8d29520cc6154d1199a5d7a7dcebda",
-          "size": 787
+          "sha256": "dfb1938c3cb1c7cf6335de2d60867386c2d3d653015796c16d0d7f09ba438666",
+          "size": 1147
         },
         {
           "path": "style.css",
@@ -876,73 +1147,23 @@
       ]
     },
     {
-      "id": "pull-requests",
-      "name": "Pull requests",
-      "version": "1.1.0",
-      "description": "Lista, revisa, comenta, aprueba, une y crea pull requests de GitHub sin salir del editor.",
-      "author": "WetNotes",
-      "main": "main.js",
-      "style": "style.css",
-      "tools": [
-        {
-          "name": "git",
-          "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip",
-          "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
-          "size": 52686313,
-          "unless": "git"
-        },
-        {
-          "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.0.0/puente-1.0.0-windows-x64.zip",
-          "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
-          "size": 2994611
-        }
-      ],
-      "shots": [
-        "La conversación completa sin salir del editor",
-        "Comenta una línea y guárdalo para tu revisión",
-        "Envía la revisión con todos los comentarios juntos",
-        "El resultado de las comprobaciones"
-      ],
-      "minApp": "0.4.0",
-      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\" cy=\"19\" r=\"2\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/><path d=\"M6 7v10M18 17V9a3 3 0 0 0-3-3h-3M14.500 3.500L12 6l2.500 2.500\"/></svg>",
-      "details": "Trabaja con los pull requests de GitHub desde el lateral.\n\n- **Lista:** los que esperan tu revisión, los tuyos y el resto.\n- **Revisar:** conversación, archivos, commits y comprobaciones. Comenta líneas concretas y envía todo junto: comentar, aprobar o pedir cambios.\n- **Comparar:** cada archivo se abre en el comparador de WetNotes.\n- **Unir**, cerrar o traerlo a tu equipo en una rama `pr-123`.\n- **Crear** uno desde la rama en la que estás.\n\nLa primera vez hay que conectar la cuenta. Puedes usar la misma con la que Git sube tus cambios, o pegar un token. Se guarda en el almacén de contraseñas de Windows. También funciona con GitHub Enterprise.",
-      "files": [
-        {
-          "path": "README.md",
-          "sha256": "eaa0fedf359b9cca89cffa4cdca04f565d2e14ac3de83d90679a8df43e34d3aa",
-          "size": 660
-        },
-        {
-          "path": "icon.svg",
-          "sha256": "31eceb2b0471d492a92b2c9e3b4f2a57df6def7cd5aa95b82dd17a3278bf86eb",
-          "size": 323
-        },
-        {
-          "path": "main.js",
-          "sha256": "9109ef3c0c1bef589b5451192e4a1b9e04702534bd5df872b95643bf810eb932",
-          "size": 37474
-        },
-        {
-          "path": "plugin.json",
-          "sha256": "be10c731563d672391cfa5aa7855bc67df4a6ed26531492979452b068c47aeda",
-          "size": 1067
-        },
-        {
-          "path": "style.css",
-          "sha256": "9c3dfb2eef51c3dcef7ab7a02b6506a0627f0601a81b14736c40a9e1b864c80b",
-          "size": 3830
-        }
-      ]
-    },
-    {
       "id": "registros",
       "name": "Registros",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "Panel para leer logs: cuenta errores y avisos, los filtra y salta a cada línea.",
+      "en": {
+        "name": "Logs",
+        "description": "Panel for reading logs: counts errors and warnings, filters them and jumps to each line.",
+        "shots": [
+          "Errors and warnings gathered in the panel",
+          "Highlighted in the text too",
+          "And copied separately, with their line number"
+        ],
+        "details": "For going through log files. The panel separates **errors** and **warnings**, lets you filter them by text and takes you to the line with a click.\n\nCommands:\n\n- **Highlight errors and warnings**: colors those lines in the document.\n- **Clear the highlighting**\n- **Copy errors and warnings to another tab**, with their line number."
+      },
       "author": "WetNotes",
       "main": "main.lua",
-      "minApp": "0.2.0",
+      "minApp": "0.5.0",
       "shots": [
         "Errores y avisos reunidos en el panel",
         "Resaltados también en el texto",
@@ -951,6 +1172,11 @@
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5h16M4 10h10M4 15h7\"/><circle cx=\"17\" cy=\"16\" r=\"3.2\"/><path d=\"M19.5 18.5L22 21\"/></svg>",
       "details": "Para revisar archivos de log. El panel separa **errores** y **avisos**, permite filtrarlos por texto y lleva a la línea con un clic.\n\nComandos:\n\n- **Resaltar errores y avisos**: colorea esas líneas en el documento.\n- **Quitar el resaltado**\n- **Copiar errores y avisos a otra pestaña**, con su número de línea.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "b25ff0b97f5d50030dbe94242426b58236be72bdb780fd89e22de8991c9c10f3",
+          "size": 332
+        },
         {
           "path": "README.md",
           "sha256": "cd05ca3b7d67d3501478dbb6de20a6f4077ceb660b2c2351bf52633133a59da5",
@@ -963,21 +1189,31 @@
         },
         {
           "path": "main.lua",
-          "sha256": "9f2dd9947d8df74b55ab282cb3b2fdce1dcfc11113ddaaf31050f4a4854f7dd9",
-          "size": 2956
+          "sha256": "2e263b700022a7bb9bb1cae76e621a512d8ac5cd8605777a9a9bc4a85dff754a",
+          "size": 3931
         },
         {
           "path": "plugin.json",
-          "sha256": "518e48b456978c98d0ebdd6334fbfed6f0368ecd9127e4904db36e4533a4593e",
-          "size": 389
+          "sha256": "85bd988daddc7b262aa1173cf6e70bc82e367ab98813201b62f37aca77972a31",
+          "size": 698
         }
       ]
     },
     {
       "id": "remoto",
       "name": "Servidores remotos",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "description": "Explora y edita archivos por SFTP, FTP, FTPS y en buckets S3. Al guardar, se suben solos.",
+      "en": {
+        "name": "Remote servers",
+        "description": "Browse and edit files over SFTP, FTP, FTPS and in S3 buckets. They upload themselves when you save.",
+        "shots": [
+          "The server's files, opened like your own",
+          "A remote log, live",
+          "The first time, it shows you the server's fingerprint"
+        ],
+        "details": "Browse servers from the sidebar and edit their files as if they were yours: they upload themselves when you save.\n\n- **SFTP** with a password or a private key. The computers in your `~/.ssh/config` show up too.\n- **FTP** and **FTPS**.\n- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… With temporary links to share.\n- **.** refreshes the folder and **..** goes up one. Right-click to view just one folder or go to a path.\n- Upload and download whole folders, create, rename, delete and change permissions.\n- Over SSH: **Follow live** a log (`tail -f`) or run a command and see its output.\n\nPasswords go to the Windows credential store. Before sending yours to a new server, you're shown its fingerprint. If someone changed the file while you were editing it, you're told before uploading it."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -994,14 +1230,19 @@
           "size": 2994611
         }
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.500\" y=\"4\" width=\"17\" height=\"6\" rx=\"1.800\"/><rect x=\"3.500\" y=\"14\" width=\"17\" height=\"6\" rx=\"1.800\"/><path d=\"M7 7h.01M7 17h.01M11 7h5M11 17h5\"/></svg>",
-      "details": "Explora servidores desde el lateral y edita sus archivos como si fueran tuyos: al guardar, se suben solos.\n\n- **SFTP** con contraseña o clave privada. También salen los equipos de tu `~/.ssh/config`.\n- **FTP** y **FTPS**.\n- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… Con enlaces temporales para compartir.\n- Subir y descargar carpetas enteras, crear, renombrar, borrar y cambiar permisos.\n- Por SSH: **Seguir en directo** un registro (`tail -f`) o ejecutar una orden y ver su salida.\n\nLas contraseñas van al almacén de Windows. Antes de enviar la tuya a un servidor nuevo, se te enseña su huella. Si alguien cambió el archivo mientras lo editabas, se te avisa antes de subirlo.",
+      "details": "Explora servidores desde el lateral y edita sus archivos como si fueran tuyos: al guardar, se suben solos.\n\n- **SFTP** con contraseña o clave privada. También salen los equipos de tu `~/.ssh/config`.\n- **FTP** y **FTPS**.\n- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… Con enlaces temporales para compartir.\n- **.** actualiza la carpeta y **..** sube a la de arriba. Con el botón derecho: ver solo una carpeta o ir a una ruta.\n- Subir y descargar carpetas enteras, crear, renombrar, borrar y cambiar permisos.\n- Por SSH: **Seguir en directo** un registro (`tail -f`) o ejecutar una orden y ver su salida.\n\nLas contraseñas van al almacén de Windows. Antes de enviar la tuya a un servidor nuevo, se te enseña su huella. Si alguien cambió el archivo mientras lo editabas, se te avisa antes de subirlo.",
       "files": [
         {
+          "path": "README.en.md",
+          "sha256": "f648d55ac9d96ca58862e3135d1b0b7a0181ebede73070096099ec200a15d6a3",
+          "size": 795
+        },
+        {
           "path": "README.md",
-          "sha256": "7b48b7dd9cf4fa85900e2e1dccd639c0598a737e355ff025bcbf5208e63a338f",
-          "size": 692
+          "sha256": "9ba11bcd9bf900aab5a9b20a1acc19b237287289c058b52ca7d08f9d1d1df506",
+          "size": 812
         },
         {
           "path": "icon.svg",
@@ -1010,26 +1251,36 @@
         },
         {
           "path": "main.js",
-          "sha256": "6fdd6bc06b310ddf4a32cc3602fda4786f2d71ccc7d2a3e245dc9a6e010d174f",
-          "size": 36678
+          "sha256": "b9c79e2a86fc1609b69a3762c73e2bf7a52976ca2ee5b3ce4d70de6de3806683",
+          "size": 56147
         },
         {
           "path": "plugin.json",
-          "sha256": "d954fb6e3a1e162a05a2c3228c0e581a16c37b2184f6fbeb498107d943deace4",
-          "size": 723
+          "sha256": "a3f909e408afb90cb6d1dcbb913364b688d5474d6ae7dc9e3aeb4c526df7af7b",
+          "size": 1051
         },
         {
           "path": "style.css",
-          "sha256": "fb25cdb382e2e64f1ce4dd8963aa3b42aa0f4b9acd7247107b0997a1a63d7017",
-          "size": 654
+          "sha256": "7a2effbb75a3ee86887a8e14056fa3065a8326f4fcf8efac8a198e0c1474d060",
+          "size": 1208
         }
       ]
     },
     {
       "id": "svg",
       "name": "SVG",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Vista de archivos SVG con zoom, cambio de colores, optimización y exportación a PNG.",
+      "en": {
+        "name": "SVG",
+        "description": "SVG viewer with zoom, color changes, optimization and export to PNG.",
+        "shots": [
+          "The drawing next to its code",
+          "Change a color and it changes in the code",
+          "Remove what isn't needed with Optimize"
+        ],
+        "details": "Open an `.svg` and press **Ctrl+Shift+V** to see it next to the code. It updates as you type.\n\n- Wheel to zoom, drag to move, `0` to fit.\n- The drawing's colors are at the bottom: click one to change it in the whole file.\n- **Optimize** removes what isn't needed. Ctrl+Z undoes it.\n- **Export PNG** at 1×, 2×, 4× or 8×."
+      },
       "author": "WetNotes",
       "main": "main.js",
       "style": "style.css",
@@ -1038,10 +1289,15 @@
         "Cambia un color y se cambia en el código",
         "Quita lo que sobra con Optimizar"
       ],
-      "minApp": "0.4.0",
+      "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 18C5 9 19 15 19 6\"/><circle cx=\"5\" cy=\"19.500\" r=\"1.800\"/><circle cx=\"19\" cy=\"4.500\" r=\"1.800\"/><path d=\"M5 5h8M11 19h8\"/></svg>",
       "details": "Abre un `.svg` y pulsa **Ctrl+Shift+V** para verlo al lado del código. Se actualiza mientras escribes.\n\n- Rueda para acercar, arrastrar para mover, `0` para ajustar.\n- Abajo salen los colores del dibujo: haz clic en uno para cambiarlo en todo el archivo.\n- **Optimizar** quita lo que sobra. Se deshace con Ctrl+Z.\n- **Exportar PNG** a 1×, 2×, 4× u 8×.",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "5b9434e28017505e9cf96c90b4a26d5d62b68045012259683ebc54d6697c22f1",
+          "size": 324
+        },
         {
           "path": "README.md",
           "sha256": "9848be8b824e74dd92c45eb3d96a3e9963e788aecce40fda2b54683d03a4b832",
@@ -1054,8 +1310,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "0f16fa5ebef7bfe44eb65b9a77fb1f375b06559b261346b110712b916f36f1df",
-          "size": 10765
+          "sha256": "e7bab930b2f7cef350d126f387455f0501d3700553c06a4bd6b0ae2f44c25a5d",
+          "size": 17322
         },
         {
           "path": "optimiza.js",
@@ -1064,8 +1320,8 @@
         },
         {
           "path": "plugin.json",
-          "sha256": "8eb425591d1b4408337080b2d93d1cd7a79d33882fa640a22a239f8ab7ac58fc",
-          "size": 399
+          "sha256": "21643ecdaed5bdb331254c6b411498a4e4a7e0ed702ff3544421240539135802",
+          "size": 681
         },
         {
           "path": "style.css",
@@ -1077,11 +1333,21 @@
     {
       "id": "tablas",
       "name": "Tablas",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "Alinea tablas de Markdown y convierte CSV en tabla, y al revés.",
+      "en": {
+        "name": "Tables",
+        "description": "Aligns Markdown tables and converts CSV into a table, and back.",
+        "shots": [
+          "A Markdown table out of line",
+          "The same one, aligned",
+          "A pasted CSV, turned into a table"
+        ],
+        "details": "- **Align the Markdown table**: with the cursor inside the table, evens out the column widths and keeps their alignment (`:---`, `---:`, `:---:`).\n- **Convert the selected CSV into a table**: detects whether the separator is a comma, semicolon, tab or bar. Understands quotes.\n- **Copy the table as CSV**"
+      },
       "author": "WetNotes",
       "main": "main.lua",
-      "minApp": "0.2.0",
+      "minApp": "0.5.0",
       "shots": [
         "Una tabla de Markdown descuadrada",
         "La misma, alineada",
@@ -1090,6 +1356,11 @@
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M3 15h18M10 4v16\"/></svg>",
       "details": "- **Alinear la tabla de Markdown**: con el cursor dentro de la tabla, iguala el ancho de las columnas y respeta su alineación (`:---`, `---:`, `:---:`).\n- **Convertir el CSV seleccionado en tabla**: detecta si el separador es coma, punto y coma, tabulador o barra. Entiende las comillas.\n- **Copiar la tabla como CSV**",
       "files": [
+        {
+          "path": "README.en.md",
+          "sha256": "0f6c6e433c31808c119ceec905a5e0e3375847530dcea6761ba6d5694365281e",
+          "size": 305
+        },
         {
           "path": "README.md",
           "sha256": "e3f4b05b13fca9c1914f917dc9c6bfa63a0190423ee72a4f46bf990a07247669",
@@ -1102,36 +1373,51 @@
         },
         {
           "path": "main.lua",
-          "sha256": "4e4cd96e253a0112e500de03629f8d378db6511993d795780204680d44741577",
-          "size": 5003
+          "sha256": "3085eaeaffe737bad87327ce95ec380c8406db567b33171e17979c42d696fc95",
+          "size": 5667
         },
         {
           "path": "plugin.json",
-          "sha256": "d8567c3114bd0687ef159f7ad4a7de9af6d6a070ef51d6f19a211da3989a58fb",
-          "size": 341
+          "sha256": "a5ce1f4529c2f2fbe93945385a98bfdd696d854148ec623e8ab48d7adb8160a5",
+          "size": 596
         }
       ]
     },
     {
       "id": "tareas",
       "name": "Tareas",
-      "version": "1.0.1",
-      "description": "Reúne los TODO, FIXME, HACK y BUG del documento en un panel. Clic para ir a cada uno.",
+      "version": "1.1.0",
+      "description": "Reúne los TODO, FIXME, HACK y BUG del documento en un panel, y las líneas que añadas tú sin tocar el texto. Clic para ir a cada una.",
+      "en": {
+        "name": "Tasks",
+        "description": "Gathers the TODO, FIXME, HACK and BUG notes in the document in a panel, plus the lines you add without touching the text. Click to go to each one.",
+        "shots": [
+          "The TODO, FIXME and BUG notes in the document",
+          "Jump from one to the next",
+          "Without losing sight of the ones left"
+        ],
+        "details": "Finds `TODO`, `FIXME`, `HACK`, `BUG` and `XXX` in the open document and shows them in a side panel, each kind in its own color. The list updates as you type.\n\nYou can also add tasks without writing anything in the document:\n\n- **Right-click › Add to Tasks**, on a line or with some text selected.\n- **Add this line** and **Add the selection**, in the panel.\n\nThey are stored separately, follow their line when the text moves and are removed with the **×**.\n\nThe **Go to the next task** command jumps from one to the next."
+      },
       "author": "WetNotes",
       "main": "main.lua",
-      "minApp": "0.2.0",
+      "minApp": "0.6.0",
       "shots": [
         "Los TODO, FIXME y BUG del documento",
         "Salta de uno a otro",
         "Sin perder de vista los que quedan"
       ],
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6l1.5 1.5L8 5M4 13l1.5 1.5L8 12M12 6.5h8M12 13.5h8M4 20h16\"/></svg>",
-      "details": "Busca `TODO`, `FIXME`, `HACK`, `BUG` y `XXX` en el documento abierto y los muestra en un panel del lateral, cada tipo con su color. La lista se actualiza mientras escribes.\n\nEl comando **Ir a la tarea siguiente** salta de una a otra.",
+      "details": "Busca `TODO`, `FIXME`, `HACK`, `BUG` y `XXX` en el documento abierto y los muestra en un panel del lateral, cada tipo con su color. La lista se actualiza mientras escribes.\n\nTambién puedes añadir tareas sin escribir nada en el documento:\n\n- **Botón derecho › Añadir a Tareas**, sobre una línea o con un texto seleccionado.\n- **Añadir esta línea** y **Añadir la selección**, en el panel.\n\nSe guardan aparte, siguen a su línea cuando el texto se mueve y se quitan con la **×**.\n\nEl comando **Ir a la tarea siguiente** salta de una a otra.",
       "files": [
         {
+          "path": "README.en.md",
+          "sha256": "e22471cd29a4463d39224171c9c51568c2fedc43e0f197f6e442b2b5c9c78e27",
+          "size": 525
+        },
+        {
           "path": "README.md",
-          "sha256": "3918cda9672beb2358d15c8df93e1581b1178ad298012052a111119b58fdb07b",
-          "size": 234
+          "sha256": "c282d7916123c6fc2bb08a067a535a602d38fb61f348c987ff3d1b067d537367",
+          "size": 550
         },
         {
           "path": "icon.svg",
@@ -1140,13 +1426,13 @@
         },
         {
           "path": "main.lua",
-          "sha256": "1d796c53b988cc5e475babf2e83167d63fd455459931ea97d9975fdcf790c8fb",
-          "size": 1494
+          "sha256": "6fe2f0d60c4c2d0df4192e3432f4179316f0d18721766f2c9859b97d816d9da7",
+          "size": 6588
         },
         {
           "path": "plugin.json",
-          "sha256": "8ec415b4afcaddf55c123698a1767228901d9fd81756d30c4bfb27a36a251085",
-          "size": 366
+          "sha256": "025a87965404915f96527712d9d55829bb547ef874e1dc727cb527b6a53f9bad",
+          "size": 778
         }
       ]
     }

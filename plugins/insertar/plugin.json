@@ -1,11 +1,20 @@
 {
   "id": "insertar",
   "name": "Insertar",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Inserta identificadores UUID, fechas en varios formatos y texto de relleno en el cursor.",
+  "en": {
+    "name": "Insert",
+    "description": "Inserts UUIDs, dates in several formats and filler text at the cursor.",
+    "shots": [
+      "Today's date in the format you choose",
+      "Filler text, with as many paragraphs as you ask for",
+      "The result, at the cursor"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.lua",
-  "minApp": "0.2.0",
+  "minApp": "0.5.0",
   "shots": [
     "Fecha de hoy en el formato que elijas",
     "Texto de relleno, con los párrafos que pidas",

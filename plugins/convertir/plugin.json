@@ -1,8 +1,17 @@
 {
   "id": "convertir",
   "name": "Convertir formatos",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Pasa datos entre JSON, YAML, TOML, XML, CSV, .env y propiedades, detectando el formato de partida.",
+  "en": {
+    "name": "Convert formats",
+    "description": "Moves data between JSON, YAML, TOML, XML, CSV, .env and properties, detecting the starting format.",
+    "shots": [
+      "Convert the document from the menu",
+      "From YAML to TOML, in another tab",
+      "And from TOML to XML"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "shots": [
@@ -10,5 +19,5 @@
     "De YAML a TOML, en otra pestaña",
     "Y de TOML a XML"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

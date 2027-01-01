@@ -1,8 +1,18 @@
 {
   "id": "csv",
   "name": "Tabla CSV",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "CSV y TSV como tabla: ordenar, filtrar por columna, editar celdas, resumir columnas y exportar.",
+  "en": {
+    "name": "CSV table",
+    "description": "CSV and TSV as a table: sort, filter by column, edit cells, summarize columns and export.",
+    "shots": [
+      "Sort by any column; numbers, as numbers",
+      "Filter each column: =Vigo, >300, 10..50…",
+      "Summary of a column with its most repeated values",
+      "Export what you see to JSON, Markdown, SQL…"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -12,5 +22,5 @@
     "Resumen de una columna con sus valores más repetidos",
     "Exporta lo que ves a JSON, Markdown, SQL…"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

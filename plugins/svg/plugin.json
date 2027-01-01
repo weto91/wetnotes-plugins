@@ -1,8 +1,17 @@
 {
   "id": "svg",
   "name": "SVG",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Vista de archivos SVG con zoom, cambio de colores, optimización y exportación a PNG.",
+  "en": {
+    "name": "SVG",
+    "description": "SVG viewer with zoom, color changes, optimization and export to PNG.",
+    "shots": [
+      "The drawing next to its code",
+      "Change a color and it changes in the code",
+      "Remove what isn't needed with Optimize"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -11,5 +20,5 @@
     "Cambia un color y se cambia en el código",
     "Quita lo que sobra con Optimizar"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

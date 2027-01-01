@@ -1,0 +1,3 @@
+- **Align the Markdown table**: with the cursor inside the table, evens out the column widths and keeps their alignment (`:---`, `---:`, `:---:`).
+- **Convert the selected CSV into a table**: detects whether the separator is a comma, semicolon, tab or bar. Understands quotes.
+- **Copy the table as CSV**

@@ -1,11 +1,20 @@
 {
   "id": "contador",
   "name": "Contador de palabras",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Palabras, caracteres y tiempo de lectura en la barra de estado, del documento o de la selección.",
+  "en": {
+    "name": "Word counter",
+    "description": "Words, characters and reading time in the status bar, for the document or the selection.",
+    "shots": [
+      "Words and reading time in the status bar",
+      "With text selected, it counts just the selection",
+      "Or ask it to count whenever you want"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.lua",
-  "minApp": "0.2.0",
+  "minApp": "0.5.0",
   "shots": [
     "Palabras y tiempo de lectura en la barra de estado",
     "Con texto seleccionado, cuenta solo la selección",

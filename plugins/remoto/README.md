@@ -3,6 +3,7 @@ Explora servidores desde el lateral y edita sus archivos como si fueran tuyos: a
 - **SFTP** con contraseña o clave privada. También salen los equipos de tu `~/.ssh/config`.
 - **FTP** y **FTPS**.
 - **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… Con enlaces temporales para compartir.
+- **.** actualiza la carpeta y **..** sube a la de arriba. Con el botón derecho: ver solo una carpeta o ir a una ruta.
 - Subir y descargar carpetas enteras, crear, renombrar, borrar y cambiar permisos.
 - Por SSH: **Seguir en directo** un registro (`tail -f`) o ejecutar una orden y ver su salida.
 

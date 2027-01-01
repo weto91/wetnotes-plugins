@@ -1,8 +1,17 @@
 {
   "id": "arbol",
   "name": "Árbol JSON",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "JSON, JSON Lines y YAML como árbol desplegable, con búsqueda y edición, aunque el archivo ocupe cientos de megas.",
+  "en": {
+    "name": "JSON tree",
+    "description": "JSON, JSON Lines and YAML as a collapsible tree, with search and editing, even if the file takes up hundreds of megabytes.",
+    "shots": [
+      "The document as a tree, even at hundreds of megabytes",
+      "Search a key or a value and see its full path",
+      "Change a value in the tree and the text is updated"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -11,5 +20,5 @@
     "Busca una clave o un valor y ve su ruta completa",
     "Cambia un valor en el árbol y el texto se actualiza"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

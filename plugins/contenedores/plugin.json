@@ -1,8 +1,18 @@
 {
   "id": "contenedores",
   "name": "Docker y Kubernetes",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Contenedores, imágenes, pods y despliegues en el lateral: registros en directo, órdenes, consumo y edición de manifiestos.",
+  "en": {
+    "name": "Docker and Kubernetes",
+    "description": "Containers, images, pods and deployments in the sidebar: live logs, commands, usage and manifest editing.",
+    "shots": [
+      "A container's live log, with its colors",
+      "Your cluster's pods and deployments, next to the manifest",
+      "What would change in the cluster before applying it",
+      "Start, stop or enter a container from the menu"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -20,5 +30,5 @@
       "size": 2994611
     }
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

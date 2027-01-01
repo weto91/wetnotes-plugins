@@ -1,11 +1,20 @@
 {
   "id": "tablas",
   "name": "Tablas",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Alinea tablas de Markdown y convierte CSV en tabla, y al revés.",
+  "en": {
+    "name": "Tables",
+    "description": "Aligns Markdown tables and converts CSV into a table, and back.",
+    "shots": [
+      "A Markdown table out of line",
+      "The same one, aligned",
+      "A pasted CSV, turned into a table"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.lua",
-  "minApp": "0.2.0",
+  "minApp": "0.5.0",
   "shots": [
     "Una tabla de Markdown descuadrada",
     "La misma, alineada",

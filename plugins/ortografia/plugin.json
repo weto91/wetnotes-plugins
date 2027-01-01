@@ -1,8 +1,17 @@
 {
   "id": "ortografia",
   "name": "Ortografía",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Corrige español e inglés sin conexión mientras escribes, también en los comentarios del código. Gramática con LanguageTool, si quieres.",
+  "en": {
+    "name": "Spelling",
+    "description": "Corrects Spanish and English offline as you type, also in code comments. Grammar with LanguageTool, if you want it.",
+    "shots": [
+      "Mistakes marked as you type, offline",
+      "Suggestions, or add the word to your dictionary",
+      "In English too; it detects the language on its own"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -19,5 +28,5 @@
       "size": 2994611
     }
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

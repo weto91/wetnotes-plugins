@@ -1,8 +1,18 @@
 {
   "id": "api",
   "name": "Cliente de APIs",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Prueba APIs REST, GraphQL, WebSocket y gRPC con colecciones, entornos e historial. También ejecuta archivos .http.",
+  "en": {
+    "name": "API client",
+    "description": "Try REST, GraphQL, WebSocket and gRPC APIs with collections, environments and history. It also runs .http files.",
+    "shots": [
+      "REST requests saved in folders, with variables per environment",
+      "GraphQL: reads the server's schema and writes the query for you",
+      "WebSocket: send messages and watch what arrives live",
+      "gRPC without .proto files if the server describes itself"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -20,5 +30,5 @@
       "size": 2994611
     }
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }

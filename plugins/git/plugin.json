@@ -1,8 +1,20 @@
 {
   "id": "git",
   "name": "Git",
-  "version": "1.2.0",
-  "description": "Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, reordenar commits y conflictos sin salir del editor.",
+  "version": "1.4.0",
+  "description": "Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, reordenar commits, conflictos y pull requests de GitHub sin salir del editor.",
+  "en": {
+    "name": "Git",
+    "description": "Changes panel, interactive branch graph, inline authorship, changed blocks, commit reordering, conflicts and GitHub pull requests without leaving the editor.",
+    "shots": [
+      "Your changes at the side, and the touched lines marked in the margin",
+      "The history with all its branches",
+      "Drop one branch on another to merge them",
+      "Reorder, join or change the message of your commits",
+      "The whole conversation without leaving the editor",
+      "Comment on a line and keep it for your review"
+    ]
+  },
   "author": "WetNotes",
   "main": "main.js",
   "style": "style.css",
@@ -13,13 +25,21 @@
       "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
       "size": 52686313,
       "unless": "git"
+    },
+    {
+      "name": "puente",
+      "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.0.0/puente-1.0.0-windows-x64.zip",
+      "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
+      "size": 2994611
     }
   ],
   "shots": [
     "Tus cambios al lado, y las líneas tocadas marcadas en el margen",
     "El historial con todas sus ramas",
     "Suelta una rama sobre otra para unirlas",
-    "Reordena, une o cambia el mensaje de los commits"
+    "Reordena, une o cambia el mensaje de los commits",
+    "La conversación completa sin salir del editor",
+    "Comenta una línea y guárdalo para tu revisión"
   ],
-  "minApp": "0.4.0"
+  "minApp": "0.5.0"
 }
