@@ -29,9 +29,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-          "size": 3106085
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+          "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+          "size": 3108484
         }
       ],
       "minApp": "0.5.0",
@@ -55,12 +55,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "22a1b80c974112b2ca2a6a289236cf48c7ecfe568da82bc29508c1ac23d60d51",
-          "size": 70053
+          "sha256": "eb53f464ec8f4ecb2f6f823f40044dd9be9f4f3f0c72c6adb22e62103665ca16",
+          "size": 70616
         },
         {
           "path": "plugin.json",
-          "sha256": "a96932e36ef92ff6c5b77bc79dbbccae31cc41cd8e30581463d52decc9044a15",
+          "sha256": "c6e26a05215898ecf27ba7f4738e2d4c069beb4576fc975cf95933e84cd69b7b",
           "size": 1330
         },
         {
@@ -109,8 +109,8 @@
         },
         {
           "path": "arbol.worker.js",
-          "sha256": "f92c9beffcd86042b907f5fdb5050aa695da1743670829ecada3a2da67ae0f1a",
-          "size": 59887
+          "sha256": "d3a3cfb54ed66fb4e2181c56d148df2e7b6421ea0b415177768f30c9f7c0268c",
+          "size": 60557
         },
         {
           "path": "icon.svg",
@@ -119,8 +119,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "ce10dd0fec789ed331315bd1570c5a59838552c5cd4eed9351b4ddbd64a602ba",
-          "size": 24240
+          "sha256": "bfdc35b0c28c4b9e5ee913274c8b3219e00988a13b80621d232e536ede445287",
+          "size": 24910
         },
         {
           "path": "plugin.json",
@@ -215,9 +215,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-          "size": 3106085
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+          "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+          "size": 3108484
         }
       ],
       "minApp": "0.5.0",
@@ -241,12 +241,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "b29bb4d98b76bc1059af091802cff70eccf8a4d52e5082d4e22ab01dd41fe0b6",
-          "size": 51031
+          "sha256": "e980750fe39cc75091ce17b1de6ccb38b38ec53861e9daf770b6ebe80fc8dbe4",
+          "size": 51594
         },
         {
           "path": "plugin.json",
-          "sha256": "8417c32d3bdaaea0b5379e4b93f925cccf949527b7f92a84257a3e12e81b2a75",
+          "sha256": "a5fc8732289710dabe9c3e25a2c1078fce33b134456799b475a9661b89bc77de",
           "size": 1290
         },
         {
@@ -299,8 +299,8 @@
         },
         {
           "path": "formatos.js",
-          "sha256": "1746dbadc1f4ab8d7fcf189ba756f79007fd7e0ba22f0777385627f9e655eee9",
-          "size": 169616
+          "sha256": "e3f7c7cf09bb519a432535bf08b829cdc3dd679978a8e55c475aa4042f8645f8",
+          "size": 170286
         },
         {
           "path": "icon.svg",
@@ -309,8 +309,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "5c197d7bec0dd2638a6c2db63a5d08df7e256499e8fc2f1ec505acd16d90be04",
-          "size": 9557
+          "sha256": "97d4ed1ececcb1e726eac156c3798b06daab666aba08a7061bc51cced58cbfce",
+          "size": 10227
         },
         {
           "path": "plugin.json",
@@ -365,8 +365,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "b2b96d5b30e27941c287b06278c5f31cb057a83477eb63f2e56ffc7e6403ce06",
-          "size": 25903
+          "sha256": "58779c4adedf9c218ca56f65aa4a6c3718b074d6c8156c312652b823301318dd",
+          "size": 26573
         },
         {
           "path": "plugin.json",
@@ -380,8 +380,8 @@
         },
         {
           "path": "tabla.worker.js",
-          "sha256": "e944d126343b085a2e1b8f23ebb59558d5819d4be7c953d34c080dafeb8dc9af",
-          "size": 15300
+          "sha256": "d0808052c0d2d12b70c680f8f520ca5e884b574f396dbc89b38877777747c077",
+          "size": 15970
         }
       ]
     },
@@ -429,8 +429,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "32cca32e4f0734a07df1bef9b65173ef9889497acbd9e6b35a547ca4c34a6385",
-          "size": 22965
+          "sha256": "696c07a09f8321a7e669a247df8e53ea1983918569369db50bd469c89946f35c",
+          "size": 23635
         },
         {
           "path": "plugin.json",
@@ -470,9 +470,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-          "size": 3106085
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+          "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+          "size": 3108484
         }
       ],
       "minApp": "0.5.0",
@@ -496,12 +496,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "a07fc4f964aefc76d0eacf671a5801be6b6b267d2ab61cc56ceaa645c283c28a",
-          "size": 65231
+          "sha256": "4ebf7bb7b044cc8c9ffb35d65dd36e46e4c15d577bc18db215d1f24b9984e3c7",
+          "size": 65794
         },
         {
           "path": "plugin.json",
-          "sha256": "62638196a554009d819601ff99dea3422f20816dd8ad55a27fb8f24f067efdae",
+          "sha256": "a3794bd5e1be56b2ac8e3462b4fec541d5cacb5c8ee70b58d8bcd721659bf334",
           "size": 1048
         },
         {
@@ -514,7 +514,7 @@
     {
       "id": "git",
       "name": "Git",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "description": "Panel de cambios, grafo de ramas interactivo, autoría en línea, bloques cambiados, reordenar commits, conflictos y pull requests de GitHub sin salir del editor.",
       "en": {
         "name": "Git",
@@ -542,9 +542,9 @@
         },
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-          "size": 3106085
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+          "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+          "size": 3108484
         }
       ],
       "shots": [
@@ -576,12 +576,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "cfc29d28a604c1fb0d3237bf91f656b986542ec2419f2ca4e027a601dd879f95",
-          "size": 154578
+          "sha256": "375fa35fb7eb801fcb0fd8f97e35026481454c70652b72b20a14fbf2e9c7fdbd",
+          "size": 155299
         },
         {
           "path": "plugin.json",
-          "sha256": "3b74542a28af5ba73c0f7ee35d9ab23ff910b3e37de8497a8efa96c6ed61f100",
+          "sha256": "2f4ffc3da392afd78fe271fc68576f9430bb60a64bf3411185fca2d0204c03d5",
           "size": 1813
         },
         {
@@ -718,8 +718,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "6630f502edc9a4f0da9c7cc52dd019fcfc6eabb426dcd74f8ba5e03ec8144109",
-          "size": 29524
+          "sha256": "8d3ab5de8768e2c328d5026aeb0b0524c40092af382eee8018f50a6c1ed84024",
+          "size": 30194
         },
         {
           "path": "plugin.json",
@@ -736,7 +736,7 @@
     {
       "id": "ia",
       "name": "Asistente de IA",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "description": "Chat, cambios en el código y autocompletado con el modelo que elijas: Ollama, llama.cpp o LM Studio en tu equipo, o cualquier API.",
       "en": {
         "name": "AI assistant",
@@ -761,9 +761,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-          "size": 3106085
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+          "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+          "size": 3108484
         }
       ],
       "minApp": "0.5.0",
@@ -787,12 +787,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "c726ffbc22d701f751e4996b9f8c7585020efde073c74e8fc7d538eb427ca480",
-          "size": 69074
+          "sha256": "11cfe7c223b3701e9d47baecfe4eab63e56454ac121cbefb79a3fe941f6fc78b",
+          "size": 70382
         },
         {
           "path": "plugin.json",
-          "sha256": "c16db5ace29c514218b0f96424c76b9fc67fa19b3dcf54d7b392d1035ebd9caf",
+          "sha256": "1eb095763ba86c51d90de61be82c2a8df9df254e2126bf4c48963e33cf6395b4",
           "size": 1209
         },
         {
@@ -901,8 +901,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "a655cbde0c0047deb40829c1888dc2082baa902813bc3494b6edbb62044928cd",
-          "size": 39976
+          "sha256": "8684b7ef69f133d9255111eb7084f16aad7d79465a16e8fb6972f0752823f6a0",
+          "size": 40646
         },
         {
           "path": "plugin.json",
@@ -975,8 +975,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "383d23aeaacee748cc922529c4cc790e4c6937cdb522e2051a0995ad11e932b4",
-          "size": 18758
+          "sha256": "ff89092dfcfae6e653dff1f3e5de21ae38c73ed9865595751cd01412ef5caf55",
+          "size": 19428
         },
         {
           "path": "plugin.json",
@@ -1034,8 +1034,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "e66b91face63968de2d14fab881edb8cf1afb2247a37905e55534252441c9886",
-          "size": 43942
+          "sha256": "f6b604a647e4f922f2bb7cdc2b50beb197beb97f847d4bc3a3c5f21f20aaae7c",
+          "size": 44612
         },
         {
           "path": "plugin.json",
@@ -1075,9 +1075,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-          "size": 3106085
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+          "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+          "size": 3108484
         }
       ],
       "minApp": "0.5.0",
@@ -1131,12 +1131,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "529b326b4440e1d0cd1c7d5392dde3ae24d1540ef28172aa9471d26368a13175",
-          "size": 28839
+          "sha256": "72f3bfc2269af781deaa347fe9866b115f467236aeb64dfe0a714faa91db05fa",
+          "size": 29402
         },
         {
           "path": "plugin.json",
-          "sha256": "70b6546ac57831237db257d256b61cd9bb46f6e08f5a481ca68a57f680234283",
+          "sha256": "9a556c729ed2db04f183c6d206058ab12306134bc1251af4b9315fe81136ae62",
           "size": 1147
         },
         {
@@ -1202,7 +1202,7 @@
     {
       "id": "remoto",
       "name": "Servidores remotos",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "description": "Explora y edita archivos por SFTP, FTP, FTPS y en buckets S3. Al guardar, se suben solos.",
       "en": {
         "name": "Remote servers",
@@ -1225,9 +1225,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-          "size": 3106085
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+          "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+          "size": 3108484
         }
       ],
       "minApp": "0.5.0",
@@ -1251,12 +1251,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "e8e265e7613f88361c99d82c8e82da9f2f9f52aa40e4ce6ac760507bc4f602f9",
-          "size": 65088
+          "sha256": "62686b1a6c5a5d71e92cf4061ae5280198b0ec0152c6af595678ae9a052bcf9f",
+          "size": 72009
         },
         {
           "path": "plugin.json",
-          "sha256": "64b825879692454853ad723969cc670f61cdd08b766720d4c78a7d8e5e93e0ca",
+          "sha256": "f7a18725ba7a2d1360fbe0eb6c72ed80a40e386a99df57c614c453952a1b62b6",
           "size": 1051
         },
         {
@@ -1310,8 +1310,8 @@
         },
         {
           "path": "main.js",
-          "sha256": "e7bab930b2f7cef350d126f387455f0501d3700553c06a4bd6b0ae2f44c25a5d",
-          "size": 17322
+          "sha256": "7050ea468ff60b633f6acfc68e4bdb4a920f4a5c538fd53d3b569a7cabf47f95",
+          "size": 17992
         },
         {
           "path": "optimiza.js",

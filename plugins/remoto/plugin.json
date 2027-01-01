@@ -1,7 +1,7 @@
 {
   "id": "remoto",
   "name": "Servidores remotos",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Explora y edita archivos por SFTP, FTP, FTPS y en buckets S3. Al guardar, se suben solos.",
   "en": {
     "name": "Remote servers",
@@ -23,9 +23,9 @@
   "tools": [
     {
       "name": "puente",
-      "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
-      "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
-      "size": 3106085
+      "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.3.0/puente-1.3.0-windows-x64.zip",
+      "sha256": "18c088764acda46ff39b1227b273c39945c41c94191489b767c15e6cd48ba107",
+      "size": 3108484
     }
   ],
   "minApp": "0.5.0"
