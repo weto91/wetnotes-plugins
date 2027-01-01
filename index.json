@@ -29,9 +29,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
-          "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
-          "size": 3072057
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
+          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
+          "size": 3106085
         }
       ],
       "minApp": "0.5.0",
@@ -55,12 +55,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "f051d0f13bec091645dbf18c9d99b62e2de756cd7cefa3c558f0e403667ad0e5",
-          "size": 69777
+          "sha256": "22a1b80c974112b2ca2a6a289236cf48c7ecfe568da82bc29508c1ac23d60d51",
+          "size": 70053
         },
         {
           "path": "plugin.json",
-          "sha256": "9aaf3b865520ae75d2196a63879bab5245bdcd883e1e89225d05d2e9c558bd27",
+          "sha256": "a96932e36ef92ff6c5b77bc79dbbccae31cc41cd8e30581463d52decc9044a15",
           "size": 1330
         },
         {
@@ -215,9 +215,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
-          "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
-          "size": 3072057
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
+          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
+          "size": 3106085
         }
       ],
       "minApp": "0.5.0",
@@ -241,12 +241,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "bb4e2ffbb9d393553d27e08a6be4fcf73760b9ed717420d4d494680f9ba1e358",
-          "size": 50755
+          "sha256": "b29bb4d98b76bc1059af091802cff70eccf8a4d52e5082d4e22ab01dd41fe0b6",
+          "size": 51031
         },
         {
           "path": "plugin.json",
-          "sha256": "2c317248a3a09067ab0ee2852301b4520ea37f0ca83376f0e1710717fb7d4ea3",
+          "sha256": "8417c32d3bdaaea0b5379e4b93f925cccf949527b7f92a84257a3e12e81b2a75",
           "size": 1290
         },
         {
@@ -470,9 +470,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
-          "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
-          "size": 3072057
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
+          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
+          "size": 3106085
         }
       ],
       "minApp": "0.5.0",
@@ -496,12 +496,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "ad809d5d19905354b8963c33609dff255fb8a82bb7f544b92e9faa191ad75977",
-          "size": 64955
+          "sha256": "a07fc4f964aefc76d0eacf671a5801be6b6b267d2ab61cc56ceaa645c283c28a",
+          "size": 65231
         },
         {
           "path": "plugin.json",
-          "sha256": "492f2621668d588f2aac1985d5bd9348e1a48eff22daea909a93889be78b6890",
+          "sha256": "62638196a554009d819601ff99dea3422f20816dd8ad55a27fb8f24f067efdae",
           "size": 1048
         },
         {
@@ -542,9 +542,9 @@
         },
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
-          "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
-          "size": 3072057
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
+          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
+          "size": 3106085
         }
       ],
       "shots": [
@@ -576,12 +576,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "899de839034cf8ba44c973ad2096b0489555f9f8340e803ffad6ba22e310f429",
-          "size": 154302
+          "sha256": "cfc29d28a604c1fb0d3237bf91f656b986542ec2419f2ca4e027a601dd879f95",
+          "size": 154578
         },
         {
           "path": "plugin.json",
-          "sha256": "981f888ac3628ef72f51ec6272d52107843e875d679410268e82cb3d2080dee4",
+          "sha256": "3b74542a28af5ba73c0f7ee35d9ab23ff910b3e37de8497a8efa96c6ed61f100",
           "size": 1813
         },
         {
@@ -761,9 +761,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
-          "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
-          "size": 3072057
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
+          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
+          "size": 3106085
         }
       ],
       "minApp": "0.5.0",
@@ -787,12 +787,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "240d698a5d14af25e4c53ca2660241d3124a07ad3350e7b4fd43ac4531aa6298",
-          "size": 68798
+          "sha256": "c726ffbc22d701f751e4996b9f8c7585020efde073c74e8fc7d538eb427ca480",
+          "size": 69074
         },
         {
           "path": "plugin.json",
-          "sha256": "77a6f908fa17a0f4199d898b2f9c42750a2a347b3f6b9a0577ed7eeaa6b76106",
+          "sha256": "c16db5ace29c514218b0f96424c76b9fc67fa19b3dcf54d7b392d1035ebd9caf",
           "size": 1209
         },
         {
@@ -1075,9 +1075,9 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
-          "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
-          "size": 3072057
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
+          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
+          "size": 3106085
         }
       ],
       "minApp": "0.5.0",
@@ -1131,12 +1131,12 @@
         },
         {
           "path": "main.js",
-          "sha256": "6abbf44e93968965027a0a0ddb392269273b1013574aae315344f94011872202",
-          "size": 28563
+          "sha256": "529b326b4440e1d0cd1c7d5392dde3ae24d1540ef28172aa9471d26368a13175",
+          "size": 28839
         },
         {
           "path": "plugin.json",
-          "sha256": "6166cd71db261f2ce1ad15b789ae207ddfbfc050c11f331b5d5f95b346a4427b",
+          "sha256": "70b6546ac57831237db257d256b61cd9bb46f6e08f5a481ca68a57f680234283",
           "size": 1147
         },
         {
@@ -1202,7 +1202,7 @@
     {
       "id": "remoto",
       "name": "Servidores remotos",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "description": "Explora y edita archivos por SFTP, FTP, FTPS y en buckets S3. Al guardar, se suben solos.",
       "en": {
         "name": "Remote servers",
@@ -1212,7 +1212,7 @@
           "A remote log, live",
           "The first time, it shows you the server's fingerprint"
         ],
-        "details": "Browse servers from the sidebar and edit their files as if they were yours: they upload themselves when you save.\n\n- **SFTP** with a password or a private key. The computers in your `~/.ssh/config` show up too.\n- **FTP** and **FTPS**.\n- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… With temporary links to share.\n- **.** refreshes the folder and **..** goes up one. Right-click to view just one folder or go to a path.\n- Upload and download whole folders, create, rename, delete and change permissions.\n- Over SSH: **Follow live** a log (`tail -f`) or run a command and see its output.\n- **weterm:** if you use it, connect it once and your saved servers show up here. Clicking one opens its explorer. Passwords never leave weterm.\n\nPasswords go to the Windows credential store. Before sending yours to a new server, you're shown its fingerprint. If someone changed the file while you were editing it, you're told before uploading it."
+        "details": "Browse servers from the sidebar and edit their files as if they were yours: they upload themselves when you save.\n\n- **SFTP** with a password or a private key. The computers in your `~/.ssh/config` show up too.\n- **FTP** and **FTPS**.\n- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… With temporary links to share.\n- **.** refreshes the folder and **..** goes up one. Right-click to view just one folder or go to a path.\n- Upload and download whole folders, create, rename, delete and change permissions.\n- Over SSH: **Follow live** a log (`tail -f`) or run a command and see its output.\n- **weterm:** if you use it, connect it once and your sessions show up here, with their folders and colors. Their files open and are edited in WetNotes. weterm connects behind the scenes: passwords never leave it.\n\nPasswords go to the Windows credential store. Before sending yours to a new server, you're shown its fingerprint. If someone changed the file while you were editing it, you're told before uploading it."
       },
       "author": "WetNotes",
       "main": "main.js",
@@ -1225,24 +1225,24 @@
       "tools": [
         {
           "name": "puente",
-          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
-          "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
-          "size": 3072057
+          "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.2.0/puente-1.2.0-windows-x64.zip",
+          "sha256": "a049fff6c4cbeae3b0ea658c014292de0bfff11698a5b51e50a0dd97037e5c22",
+          "size": 3106085
         }
       ],
       "minApp": "0.5.0",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.500\" y=\"4\" width=\"17\" height=\"6\" rx=\"1.800\"/><rect x=\"3.500\" y=\"14\" width=\"17\" height=\"6\" rx=\"1.800\"/><path d=\"M7 7h.01M7 17h.01M11 7h5M11 17h5\"/></svg>",
-      "details": "Explora servidores desde el lateral y edita sus archivos como si fueran tuyos: al guardar, se suben solos.\n\n- **SFTP** con contraseña o clave privada. También salen los equipos de tu `~/.ssh/config`.\n- **FTP** y **FTPS**.\n- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… Con enlaces temporales para compartir.\n- **.** actualiza la carpeta y **..** sube a la de arriba. Con el botón derecho: ver solo una carpeta o ir a una ruta.\n- Subir y descargar carpetas enteras, crear, renombrar, borrar y cambiar permisos.\n- Por SSH: **Seguir en directo** un registro (`tail -f`) o ejecutar una orden y ver su salida.\n- **weterm:** si lo usas, conéctalo una vez y tus servidores guardados salen aquí. Al pulsar uno se abre su explorador. Las contraseñas no salen de weterm.\n\nLas contraseñas van al almacén de Windows. Antes de enviar la tuya a un servidor nuevo, se te enseña su huella. Si alguien cambió el archivo mientras lo editabas, se te avisa antes de subirlo.",
+      "details": "Explora servidores desde el lateral y edita sus archivos como si fueran tuyos: al guardar, se suben solos.\n\n- **SFTP** con contraseña o clave privada. También salen los equipos de tu `~/.ssh/config`.\n- **FTP** y **FTPS**.\n- **S3**: Amazon, MinIO, Cloudflare R2, Backblaze… Con enlaces temporales para compartir.\n- **.** actualiza la carpeta y **..** sube a la de arriba. Con el botón derecho: ver solo una carpeta o ir a una ruta.\n- Subir y descargar carpetas enteras, crear, renombrar, borrar y cambiar permisos.\n- Por SSH: **Seguir en directo** un registro (`tail -f`) o ejecutar una orden y ver su salida.\n- **weterm:** si lo usas, conéctalo una vez y tus sesiones salen aquí, con sus carpetas y colores. Sus archivos se abren y se editan en WetNotes. Conecta weterm por detrás: las contraseñas no salen de él.\n\nLas contraseñas van al almacén de Windows. Antes de enviar la tuya a un servidor nuevo, se te enseña su huella. Si alguien cambió el archivo mientras lo editabas, se te avisa antes de subirlo.",
       "files": [
         {
           "path": "README.en.md",
-          "sha256": "ab1413108020df12944000b1bcfd5c403b2182007f6f727381499185d7c9ec33",
-          "size": 940
+          "sha256": "c870bf24a18959c7bd4c4bd1204193777db97571c272919fdd5aa6599609aa39",
+          "size": 1009
         },
         {
           "path": "README.md",
-          "sha256": "7f8cc6b1f67c83fa5751554e555649429ae500bb4622dec6361249c821c3aff7",
-          "size": 971
+          "sha256": "b3a5eb50a3abe49bd274e87feac4320604508ffe8593a0e33d0b13b7447c1c58",
+          "size": 1022
         },
         {
           "path": "icon.svg",
@@ -1251,18 +1251,18 @@
         },
         {
           "path": "main.js",
-          "sha256": "d77df09084af5b9e515b240ee928b16291d659977cb7518d2c2f6abef19914a5",
-          "size": 56147
+          "sha256": "e8e265e7613f88361c99d82c8e82da9f2f9f52aa40e4ce6ac760507bc4f602f9",
+          "size": 65088
         },
         {
           "path": "plugin.json",
-          "sha256": "dc2bf76b57c18810fae6c6d131629add334b9402fab260e3f8093cc8e8536aad",
+          "sha256": "64b825879692454853ad723969cc670f61cdd08b766720d4c78a7d8e5e93e0ca",
           "size": 1051
         },
         {
           "path": "style.css",
-          "sha256": "7a2effbb75a3ee86887a8e14056fa3065a8326f4fcf8efac8a198e0c1474d060",
-          "size": 1208
+          "sha256": "fb613e0bd0eb1e09f78ac81c8bf68c3288929c4ddc3d957a5a40c047ef27750f",
+          "size": 2251
         }
       ]
     },
