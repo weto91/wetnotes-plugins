@@ -6,5 +6,6 @@ Explora servidores desde el lateral y edita sus archivos como si fueran tuyos: a
 - **.** actualiza la carpeta y **..** sube a la de arriba. Con el botón derecho: ver solo una carpeta o ir a una ruta.
 - Subir y descargar carpetas enteras, crear, renombrar, borrar y cambiar permisos.
 - Por SSH: **Seguir en directo** un registro (`tail -f`) o ejecutar una orden y ver su salida.
+- **weterm:** si lo usas, conéctalo una vez y tus servidores guardados salen aquí. Al pulsar uno se abre su explorador. Las contraseñas no salen de weterm.
 
 Las contraseñas van al almacén de Windows. Antes de enviar la tuya a un servidor nuevo, se te enseña su huella. Si alguien cambió el archivo mientras lo editabas, se te avisa antes de subirlo.

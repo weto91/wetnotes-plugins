@@ -23,9 +23,9 @@
   "tools": [
     {
       "name": "puente",
-      "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.0.0/puente-1.0.0-windows-x64.zip",
-      "sha256": "2be3de7f572d517068f49f38cb977ad768e204590b403eb6ecd6658df9314313",
-      "size": 2994611
+      "url": "https://github.com/weto91/wetnotes-plugins/releases/download/puente-1.1.0/puente-1.1.0-windows-x64.zip",
+      "sha256": "02b01ae19c3597bbba8dd61fdcd3d317bc301afe6a07352e4bfc1b745fe7f518",
+      "size": 3072057
     }
   ],
   "minApp": "0.5.0"
